@@ -218,6 +218,159 @@
     });
   }
 
+  function isTouchFlags() {
+    try {
+      return window.matchMedia("(hover: none), (max-width: 640px)").matches;
+    } catch (e) {
+      return ("ontouchstart" in window) || (navigator.maxTouchPoints || 0) > 0;
+    }
+  }
+
+  function clearReveal(except) {
+    document.querySelectorAll(".bm-p.bm-reveal").forEach(function (p) {
+      if (p !== except) p.classList.remove("bm-reveal");
+    });
+  }
+
+  /* Cap deep outline indents (inline padding-left such as 20em on Mastricht
+     kazalo) so wrap cannot be panned sideways on a narrow screen. Only
+     reduces padding; never increases it. Files stay byte-exact. */
+  function capMobileIndents() {
+    if (!isTouchFlags()) return;
+    const root = document.querySelector("main.wrap");
+    if (!root) return;
+    const fs = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+    const cap = 4.5 * fs;
+    root.querySelectorAll("p, li, blockquote, .enote").forEach(function (el) {
+      const pl = parseFloat(getComputedStyle(el).paddingLeft) || 0;
+      if (pl > cap) el.style.paddingLeft = cap + "px";
+    });
+  }
+
+  /* Place each flag in the first-line indent, just left of the first word.
+     If there is no indent (heading-adjacent p, obj/ans, hanging enote/arg,
+     blockquote), add a small left gutter so the flag does not overlap text. */
+  function firstGlyphLeft(el) {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        if (n.parentElement && n.parentElement.closest("button.bm-flag")) return NodeFilter.FILTER_REJECT;
+        return /\S/.test(n.textContent) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+      }
+    });
+    const node = walker.nextNode();
+    if (!node) return null;
+    const range = document.createRange();
+    const s = node.textContent;
+    const i = s.search(/\S/);
+    range.setStart(node, Math.max(0, i));
+    range.setEnd(node, Math.min(s.length, Math.max(0, i) + 1));
+    const r = range.getBoundingClientRect();
+    return (r.width || r.height) ? r.left : null;
+  }
+
+  function layoutFlags() {
+    const rootFs = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+    document.querySelectorAll(".bm-p").forEach(function (el) {
+      const btn = el.querySelector(":scope > .bm-flag");
+      if (!btn) return;
+      const prev = parseFloat(el.style.getPropertyValue("--bm-gutter")) || 0;
+      if (prev) {
+        const cur = parseFloat(el.style.paddingLeft) || 0;
+        const next = cur - prev;
+        if (next <= 0.5) el.style.paddingLeft = "";
+        else el.style.paddingLeft = next + "px";
+        el.style.removeProperty("--bm-gutter");
+      }
+    });
+    document.querySelectorAll(".bm-p").forEach(function (el) {
+      const btn = el.querySelector(":scope > .bm-flag");
+      if (!btn) return;
+      const cs = getComputedStyle(el);
+      const fs = parseFloat(cs.fontSize) || rootFs;
+      const flagW = btn.getBoundingClientRect().width || 0.9 * rootFs;
+      const inset = Math.max(1.5, 0.06 * fs);
+      const gap = Math.max(1.5, 0.06 * fs);
+      const need = flagW + inset + gap;
+      const box = el.getBoundingClientRect();
+      const tl = firstGlyphLeft(el);
+      const align = (cs.textAlign || "").toLowerCase();
+      const centered = align === "center" || align === "right";
+      btn.style.left = inset + "px";
+      if (tl == null) {
+        el.classList.remove("bm-no-indent");
+        return;
+      }
+      const fromLeft = tl - box.left;
+      if (centered && fromLeft > need + 2 * fs) {
+        el.classList.remove("bm-no-indent");
+        return;
+      }
+      if (fromLeft >= need) {
+        el.classList.remove("bm-no-indent");
+        btn.style.left = (fromLeft - flagW - gap) + "px";
+        return;
+      }
+      el.classList.add("bm-no-indent");
+      const pad = parseFloat(cs.paddingLeft) || 0;
+      const extra = need - Math.max(fromLeft, 0);
+      el.style.paddingLeft = (pad + extra) + "px";
+      el.style.setProperty("--bm-gutter", extra + "px");
+      btn.style.left = inset + "px";
+    });
+    /* Second pass: hanging labels move with the extra padding; re-place flags. */
+    document.querySelectorAll(".bm-p.bm-no-indent").forEach(function (el) {
+      const btn = el.querySelector(":scope > .bm-flag");
+      if (!btn) return;
+      const cs = getComputedStyle(el);
+      const fs = parseFloat(cs.fontSize) || rootFs;
+      const flagW = btn.getBoundingClientRect().width || 0.9 * rootFs;
+      const inset = Math.max(1.5, 0.06 * fs);
+      const gap = Math.max(1.5, 0.06 * fs);
+      const box = el.getBoundingClientRect();
+      const tl = firstGlyphLeft(el);
+      if (tl == null) return;
+      const fromLeft = tl - box.left;
+      if (fromLeft > flagW + gap + inset) {
+        btn.style.left = (fromLeft - flagW - gap) + "px";
+      } else {
+        const more = flagW + gap + inset - Math.max(fromLeft, 0);
+        if (more > 0.25) {
+          const prev = parseFloat(el.style.getPropertyValue("--bm-gutter")) || 0;
+          const pad = parseFloat(cs.paddingLeft) || 0;
+          el.style.paddingLeft = (pad + more) + "px";
+          el.style.setProperty("--bm-gutter", (prev + more) + "px");
+        }
+        btn.style.left = inset + "px";
+      }
+    });
+  }
+
+  function revealTarget(ev) {
+    if (!isTouchFlags()) return;
+    const t = ev.target;
+    if (!t || !t.closest) return;
+    if (t.closest("button.bm-flag")) return;
+    if (t.closest("a, button, input, textarea, select, .tts-bar, .tts-toggle-fab, .tts-toggle-nav, .shelfbar, .topnav, .auth-modal, .notes-panel")) {
+      clearReveal();
+      return;
+    }
+    const sel = window.getSelection && window.getSelection();
+    if (sel && !sel.isCollapsed && String(sel).length > 0) return;
+    const para = t.closest(".bm-p");
+    if (para) {
+      clearReveal(para);
+      para.classList.add("bm-reveal");
+    } else {
+      clearReveal();
+    }
+  }
+
+  function bindReveal() {
+    if (bindReveal.bound) return;
+    bindReveal.bound = true;
+    document.addEventListener("click", revealTarget, false);
+  }
+
   function flash(el) {
     if (!el) return;
     el.classList.remove("bm-flash");
@@ -423,6 +576,17 @@
     if (!isHome()) {
       assignIds();
       placeFlags();
+      capMobileIndents();
+      layoutFlags();
+      bindReveal();
+      if (!layoutFlags.boundResize) {
+        layoutFlags.boundResize = true;
+        let rid = 0;
+        window.addEventListener("resize", function () {
+          clearTimeout(rid);
+          rid = setTimeout(function () { capMobileIndents(); layoutFlags(); }, 120);
+        });
+      }
       renderShelf();
       const hash = location.hash.replace(/^#/, "");
       if (hash) {

@@ -2103,3 +2103,82 @@ button.bm-flag.is-on svg path { fill-opacity: 0.85; }
   font-size: 0.88rem;
   font-style: italic;
 }
+
+/* ===== 2026-12-03: zastavice — dva stanja, uvlaka prvog retka, mobilni prikaz ===== */
+
+/* Unsaved flags stay the light outline even on hover, focus or 'selected'.
+   Only .is-on (saved) uses the filled, dark appearance. */
+button.bm-flag:hover,
+button.bm-flag:focus-visible {
+  color: var(--muted, #5a554e);
+}
+button.bm-flag.is-on,
+button.bm-flag.is-on:hover,
+button.bm-flag.is-on:focus-visible {
+  color: var(--accent, #3d3429);
+}
+
+/* Sit in the first-line indent (text-indent: 1.15em), never at a negative
+   left. Slightly narrower than the indent so the flag stays left of the
+   first word. JS (layoutFlags) places each flag exactly and adds a small
+   gutter on paragraphs that have no indent. */
+button.bm-flag {
+  left: 0.08em;
+  width: 0.9rem;
+  height: 1.05rem;
+}
+
+/* On touch, a paragraph :hover (sticky hover after a tap) must not count as a
+   third, darker state, and must not show every flag. Reveal is .bm-reveal. */
+@media (hover: none) {
+  .bm-p:hover > button.bm-flag {
+    opacity: 0;
+    pointer-events: none;
+    color: var(--muted, #5a554e);
+  }
+  .bm-p.bm-reveal > button.bm-flag,
+  .bm-p:hover > button.bm-flag.is-on,
+  button.bm-flag.is-on,
+  button.bm-flag:focus-visible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .bm-p:hover > button.bm-flag.is-on,
+  button.bm-flag.is-on,
+  button.bm-flag.is-on:hover,
+  button.bm-flag.is-on:focus-visible {
+    color: var(--accent, #3d3429);
+  }
+}
+
+@media (hover: none), (max-width: 640px) {
+  /* Clip sideways pan on the content container, not on body (sticky topnav
+     sits outside .wrap, in .stage). */
+  .wrap {
+    overflow-x: clip;
+  }
+  /* Deep outline / numbered lines use non-breaking spaces and hanging labels;
+     allow them to wrap so the clip does not hide text. */
+  .wrap p.o, .wrap p.num, .wrap p.numk, .wrap p.idx, .wrap p.li {
+    overflow-wrap: anywhere;
+  }
+  button.bm-flag {
+    left: 0.08em;
+    width: 0.9rem;
+    height: 1.05rem;
+    opacity: 0;
+    pointer-events: none;
+    color: var(--muted, #5a554e);
+  }
+  .bm-p.bm-reveal > button.bm-flag,
+  button.bm-flag.is-on,
+  button.bm-flag:focus-visible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  button.bm-flag.is-on,
+  button.bm-flag.is-on:hover,
+  button.bm-flag.is-on:focus-visible {
+    color: var(--accent, #3d3429);
+  }
+}
