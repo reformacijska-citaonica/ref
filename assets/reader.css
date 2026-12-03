@@ -2182,3 +2182,29 @@ button.bm-flag {
     color: var(--accent, #3d3429);
   }
 }
+
+/* ===== 2026-12-03: naslovni blok .titleblock — bez uvlake odlomka ===== */
+/* p.t-tr (Priredio / ime u dva retka) i ostali odlomci u .titleblock
+   nasljeđivali su text-indent 1.15em, pa je drugi redak izgledao
+   pomaknut ulijevo u odnosu na prvi. header.titlepage p već ima
+   text-indent: 0; .titleblock stoji izvan headera. */
+.titleblock p,
+.titleblock .t-tr,
+p.t-tr,
+.t-tr {
+  text-indent: 0;
+  text-align: center;
+}
+
+/* ===== 2026-12-03: jedna crta iza okvira licence ===== */
+/* Same weight and colour as header.titlepage's border-bottom.
+   A separate hr (not an extra border on the already-boxed aside)
+   so the box edge and this rule cannot stack into two lines. */
+aside.license + hr {
+  display: block;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 2rem 0;
+  height: 0;
+  background: none;
+}
