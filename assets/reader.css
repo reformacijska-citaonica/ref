@@ -2208,3 +2208,32 @@ aside.license + hr {
   height: 0;
   background: none;
 }
+
+/* ===== 2026-12-03: jedna crta iznad dijelova (Egzegetski/Dogmatski/…) ===== */
+/* h4.pars is Mastricht-only (hr and sr). Same weight and colour as
+   header.titlepage / h1.chap / h2.sec. Suppress when a rule already
+   sits immediately above the heading, so there is exactly one line. */
+h4.pars {
+  border-top: 1px solid var(--rule);
+  padding-top: 1.8rem;
+  margin-top: 2rem;
+}
+hr + h4.pars,
+.titlepage + h4.pars,
+h4.pars + h4.pars {
+  border-top: none;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+/* ===== 2026-12-03: veći potpis u Mastrichtovoj posveti ===== */
+/* .dhead is 0.92em; 1.47em here yields about 1.35em of the page font.
+   Same family as the dedication; still centered. */
+.dhead .dsig {
+  display: block;
+  font-family: inherit;
+  font-size: 1.47em;
+  letter-spacing: 0.1em;
+  text-align: center;
+  margin-top: 0.25em;
+}
