@@ -45,6 +45,22 @@ h3.theorema .ttl { font-size:1.02em; }
 .titleblock .t-sub { font-size:0.95em; color:var(--muted,#666); }
 aside.license { margin:1.6rem auto; max-width:42em; padding:1rem 1.2rem; border:1px solid var(--rule,#ddd); border-radius:6px; background:rgba(0,0,0,0.025); font-size:0.9em; line-height:1.5; }
 aside.license p { margin:0.5rem 0; }
+
+/* Metodički raspored: ugniježđene enumeracije (zadržani izvorni <p id="…" class="o …"> i spanovi oref/ilab) */
+.mraspored { --lw:1.95em; --step:1.05em; margin:1.2rem auto 2rem; max-width:44em; }
+.mraspored ol, .mraspored li { list-style:none; margin:0; padding:0; }
+.mraspored ol ol { padding-left:var(--step); }
+.mraspored p.o { margin:.22em 0; padding-left:calc(var(--lw) + 1.15em); text-indent:calc(-1 * var(--lw)); text-align:left; line-height:1.45; }
+.mraspored p.o::after { content:""; display:block; clear:both; }
+.mraspored .ilab { display:inline-block; width:var(--lw); box-sizing:border-box; padding-right:.4em; text-indent:0; margin:0; color:var(--muted,#666); }
+.mraspored .ilab.he { direction:ltr; unicode-bidi:isolate; }
+.mraspored .oref { float:right; margin:.12em 0 0 .9em; text-indent:0; white-space:nowrap; font-size:.78em; color:var(--muted,#666); }
+.mraspored ol.d0 > li > p.o { margin-top:1.1em; font-weight:600; }
+.mraspored ol.d0 > li > p.o > .ilab { color:var(--accent,#7a1f1f); font-weight:700; }
+.mraspored ol.d1 > li > p.o { margin-top:.6em; }
+.mraspored ol.d1 > li > p.o > .ilab { font-weight:700; color:inherit; }
+.mraspored ol.d2 > li > p.o > .ilab { font-weight:600; }
+@media (max-width:40em) { .mraspored { --step:.65em; --lw:1.8em; } }
 </style>
 
 </head>
@@ -501,767 +517,391 @@ aside.license p { margin:0.5rem 0; }
 
 <p id="k1-a208" class="outhead">Целокупна теологија довршава се:</p>
 
-<p id="k1-a209" class="o o0" style="padding-left:1.60em"><span class="ilab" style="color:#7a1f1f">I.</span>Трима уводним разматрањима, о:</p>
-
-<p id="k1-a210" class="o o1" style="padding-left:2.94em"><span class="oref">(књ. 1, погл. 1)</span><span class="ilab">A.</span>природи теологије.</p>
-
-<p id="k1-a211" class="o o1" style="padding-left:2.94em"><span class="oref">(погл. 2)</span><span class="ilab">B.</span>њеном начелу, односно Писму.</p>
-
-<p id="k1-a212" class="o o1" style="padding-left:2.94em"><span class="oref">(погл. 3)</span><span class="ilab">C.</span>подели на њене делове.</p>
-
-<p id="k1-a213" class="o o0" style="padding-left:1.60em"><span class="ilab" style="color:#7a1f1f">II.</span>Системом, у коме се тумачи:</p>
-
-<p id="k1-a214" class="o o1" style="padding-left:2.94em"><span class="ilab">A.</span>Вера, с обзиром на њену:</p>
-
-<p id="k1-a215" class="o o1" style="padding-left:4.28em"><span class="oref">(књ. 2, погл. 1)</span><span class="ilab">1.</span>природу.</p>
-
-<p id="k1-a216" class="o o1" style="padding-left:4.28em"><span class="ilab">2.</span>првотни предмет, Бога, с обзиром на његово:</p>
-
-<p id="k1-a217" class="o o1" style="padding-left:5.61em"><span class="oref">(погл. 2)</span><span class="ilab">a)</span>постојање и сазнање.</p>
-
-<p id="k1-a218" class="o o1 tw2" style="padding-left:5.61em"><span class="oref">(погл. 3)</span><span class="ilab">b)</span>недокучиву суштину, у независности, која се сазнаје:</p>
-
-<p id="k1-a219" class="o o1" style="padding-left:6.95em"><span class="oref">(погл. 4)</span><span class="ilab">α)</span>по Божјим именима.</p>
-
-<p id="k1-a220" class="o o1" style="padding-left:6.95em"><span class="ilab">β)</span>по својствима, о којима се расправља:</p>
-
-<p id="k1-a221" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 5)</span><span class="ilab he">א.</span>уопште.</p>
-
-<p id="k1-a222" class="o o1" style="padding-left:8.29em"><span class="ilab he">ב.</span>посебно, с обзиром на својства:</p>
-
-<p id="k1-a223" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>изворна, којима се представља:</p>
-
-<p id="k1-a224" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>шта је Бог, наиме Дух од себе; овде о:</p>
-
-<p id="k1-a225" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 6)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>Божјој духовности и једноставности.</p>
-
-<p id="k1-a226" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 7)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>непроменљивости.</p>
-
-<p id="k1-a227" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>колики је. Количином:</p>
-
-<p id="k1-a228" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 8)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>дискретном; овде Божја једност.</p>
-
-<p id="k1-a229" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>континуираном, која се посматра:</p>
-
-<p id="k1-a230" class="o o1" style="padding-left:13.64em"><span class="oref">(погл. 9)</span><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>апсолутно, у бесконачности.</p>
-
-<p id="k1-a231" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>релативно, с обзиром на:</p>
-
-<p id="k1-a232" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 10)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[1]</span>где, односно присутност; назива се неизмерност.</p>
-
-<p id="k1-a233" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 11)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[2]</span>трајање; назива се вечност.</p>
-
-<p id="k1-a234" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(c)</span>какав је Бог. Овде се тумачи:</p>
-
-<p id="k1-a235" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 12)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>Божји живот и бесмртност.</p>
-
-<p id="k1-a236" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 13–14)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>његов ум. И онде свезнање. Уз то Божја истинитост и верност.</p>
-
-<p id="k1-a237" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(γ)</span>воља. Њени се тумаче:</p>
-
-<p id="k1-a238" class="o o1" style="padding-left:13.64em"><span class="oref">(погл. 15)</span><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>чинови, међу којима су његова осећања.</p>
-
-<p id="k1-a239" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>врлине, по којима се посматра као:</p>
-
-<p id="k1-a240" class="o o1 tw2" style="padding-left:14.97em"><span class="oref">(погл. 16)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[1]</span>пожељан у себи. Овде доброта.</p>
-
-<p id="k1-a241" class="o o1" style="padding-left:14.97em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[2]</span>онај који себе саопштава, по чему је:</p>
-
-<p id="k1-a242" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 17)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[a]</span>наклоњен својима, у благодати, милосрђу, стрпљивости…</p>
-
-<p id="k1-a243" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 18)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[b]</span>онај који делује по правилу: праведност.</p>
-
-<p id="k1-a244" class="o o1 tw2" style="padding-left:16.31em"><span class="oref">(погл. 19)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[c]</span>чист у себи; то је светост.</p>
-
-<p id="k1-a245" class="o o1 tw2" style="padding-left:12.30em"><span class="oref">(погл. 20)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(δ)</span>власт и моћ, односно свемоћ.</p>
-
-<p id="k1-a246" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>изведена, наиме:</p>
-
-<p id="k1-a247" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 21)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>сведовољност и савршенство.</p>
-
-<p id="k1-a248" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 22)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>величанство и слава.</p>
-
-<p id="k1-a249" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 23)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(c)</span>блаженство.</p>
-
-<p id="k1-a250" class="o o1" style="padding-left:5.61em"><span class="ilab">c)</span>ипостасно постојање. Онде се расправља:</p>
-
-<p id="k1-a251" class="o o1" style="padding-left:6.95em"><span class="oref">(погл. 24)</span><span class="ilab">α)</span>о Тројству личности уопште.</p>
-
-<p id="k1-a252" class="o o1" style="padding-left:6.95em"><span class="ilab">β)</span>о личностима Тројства:</p>
-
-<p id="k1-a253" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 25)</span><span class="ilab he">א.</span>Оцу.</p>
-
-<p id="k1-a254" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 26)</span><span class="ilab he">ב.</span>Сину.</p>
-
-<p id="k1-a255" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 27)</span><span class="ilab he">ג.</span>Духу Светом.</p>
-
-<p id="k1-a256" class="o o1" style="padding-left:5.61em"><span class="ilab">d)</span>делотворност, о којој се расправља:</p>
-
-<p id="k1-a257" class="o o1" style="padding-left:6.95em"><span class="ilab">α)</span>уопште.</p>
-
-<p id="k1-a258" class="o o1" style="padding-left:6.95em"><span class="ilab">β)</span>посебно, о Божјим делањима:</p>
-
-<p id="k1-a259" class="o o1" style="padding-left:8.29em"><span class="ilab he">א.</span>унутрашњим, односно одлукама. Њихова се представља:</p>
-
-<p id="k1-a260" class="o o1" style="padding-left:9.63em"><span class="oref">(књ. 3, погл. 1)</span><span class="ilab">(1)</span>општа природа.</p>
-
-<p id="k1-a261" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>делови или врсте, наиме:</p>
-
-<p id="k1-a262" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 2)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">–</span>предодређење уопште.</p>
-
-<p id="k1-a263" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 3)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>избор.</p>
-
-<p id="k1-a264" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 4)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>одбацивање.</p>
-
-<p id="k1-a265" class="o o1" style="padding-left:8.29em"><span class="ilab he">ב.</span>спољашњим, међу којима је:</p>
-
-<p id="k1-a266" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>стварање. О њему се бележи:</p>
-
-<p id="k1-a267" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 5)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>опште произвођење, односно природа.</p>
-
-<p id="k1-a268" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>оно што је произведено, односно створења: и то</p>
-
-<p id="k1-a269" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 6)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>неразумна: прво, свет, друго, небеса, 3. земља.</p>
-
-<p id="k1-a270" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>разумна, наиме:</p>
-
-<p id="k1-a271" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>анђели:</p>
-
-<p id="k1-a272" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 7)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[1]</span>добри.</p>
-
-<p id="k1-a273" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 8)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[2]</span>зли.</p>
-
-<p id="k1-a274" class="o o1" style="padding-left:13.64em"><span class="oref">(погл. 9)</span><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>људи, и њихово: прво, стварање, друго, изврсност, у лику Божјем.</p>
-
-<p id="k1-a275" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>двоструки промисао:</p>
-
-<p id="k1-a276" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 10)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>физички, односно општи.</p>
-
-<p id="k1-a277" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 11)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>етички, односно посебни, с обзиром на човека у његовом троструком стању:</p>
-
-<p id="k1-a278" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 12)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>природе; онде савез дела.</p>
-
-<p id="k1-a279" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>греха; онде се бележи:</p>
-
-<p id="k1-a280" class="o o1" style="padding-left:13.64em"><span class="oref">(књ. 4, погл. 1)</span><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>кршење савеза дела.</p>
-
-<p id="k1-a281" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>последице кршења, наиме:</p>
-
-<p id="k1-a282" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 2–3)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[1]</span>грех: α. прародитељски, β. лични.</p>
-
-<p id="k1-a283" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 4)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[2]</span>казна и стање греха.</p>
-
-<p id="k1-a284" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(γ)</span>благодати; онде се расправља:</p>
-
-<p id="k1-a285" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>о откупљењу и његовој:</p>
-
-<p id="k1-a286" class="o o1" style="padding-left:14.97em"><span class="oref">(књ. 5, погл. 1)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[1]</span>норми, у савезу благодати.</p>
-
-<p id="k1-a287" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 2)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[2]</span>прибавитељу, Христу, с обзиром на његова:</p>
-
-<p id="k1-a288" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 3)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[a]</span>имена.</p>
-
-<p id="k1-a289" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 4)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[b]</span>личност.</p>
-
-<p id="k1-a290" class="o o1" style="padding-left:16.31em"><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[c]</span>службу, код које ваља држати:</p>
-
-<p id="k1-a291" class="o o1" style="padding-left:17.65em"><span class="oref">(погл. 5)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[α]</span>трострукост.</p>
-
-<p id="k1-a292" class="o o1" style="padding-left:17.65em"><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[β]</span>троструко вршење:</p>
-
-<p id="k1-a293" class="o o1" style="padding-left:18.98em"><span class="oref">(погл. 6)</span><span class="ilab" style="width:1.69em;margin-left:-1.69em;text-align:right;padding-right:0.32em;box-sizing:border-box">[A]</span>пророчко.</p>
-
-<p id="k1-a294" class="o o1" style="padding-left:18.98em"><span class="oref">(погл. 7)</span><span class="ilab" style="width:1.69em;margin-left:-1.69em;text-align:right;padding-right:0.32em;box-sizing:border-box">[B]</span>свештеничко.</p>
-
-<p id="k1-a295" class="o o1" style="padding-left:18.98em"><span class="oref">(погл. 8)</span><span class="ilab" style="width:1.69em;margin-left:-1.69em;text-align:right;padding-right:0.32em;box-sizing:border-box">[C]</span>царско.</p>
-
-<p id="k1-a296" class="o o1" style="padding-left:16.31em"><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[d]</span>двоструко стање:</p>
-
-<p id="k1-a297" class="o o1" style="padding-left:17.65em"><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[α]</span>понижења, о коме се излаже:</p>
-
-<p id="k1-a298" class="o o1" style="padding-left:18.98em"><span class="oref">(погл. 9)</span><span class="ilab" style="width:1.69em;margin-left:-1.69em;text-align:right;padding-right:0.32em;box-sizing:border-box">[A]</span>општа природа.</p>
-
-<p id="k1-a299" class="o o1" style="padding-left:18.98em"><span class="ilab" style="width:1.69em;margin-left:-1.69em;text-align:right;padding-right:0.32em;box-sizing:border-box">[B]</span>четири ступња:</p>
-
-<p id="k1-a300" class="o o1" style="padding-left:20.32em"><span class="oref">(погл. 10)</span><span class="ilab">i.</span>оваплоћење.</p>
-
-<p id="k1-a301" class="o o1" style="padding-left:20.32em"><span class="oref">(погл. 11)</span><span class="ilab">ii.</span>живот.</p>
-
-<p id="k1-a302" class="o o1" style="padding-left:20.32em"><span class="oref">(погл. 12)</span><span class="ilab">iii.</span>смрт.</p>
-
-<p id="k1-a303" class="o o1" style="padding-left:20.32em"><span class="oref">(погл. 13)</span><span class="ilab">iv.</span>силазак.</p>
-
-<p id="k1-a304" class="o o1" style="padding-left:17.65em"><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[β]</span>узвишења; о њему се излаже:</p>
-
-<p id="k1-a305" class="o o1" style="padding-left:18.98em"><span class="oref">(погл. 14)</span><span class="ilab" style="width:1.69em;margin-left:-1.69em;text-align:right;padding-right:0.32em;box-sizing:border-box">[A]</span>природа уопште.</p>
-
-<p id="k1-a306" class="o o1" style="padding-left:18.98em"><span class="ilab" style="width:1.69em;margin-left:-1.69em;text-align:right;padding-right:0.32em;box-sizing:border-box">[B]</span>ступњеви:</p>
-
-<p id="k1-a307" class="o o1" style="padding-left:20.32em"><span class="oref">(погл. 15)</span><span class="ilab">i.</span>васкрсење.</p>
-
-<p id="k1-a308" class="o o1" style="padding-left:20.32em"><span class="oref">(погл. 16)</span><span class="ilab">ii.</span>вазнесење.</p>
-
-<p id="k1-a309" class="o o1" style="padding-left:20.32em"><span class="oref">(погл. 17)</span><span class="ilab">iii.</span>седење с десне стране.</p>
-
-<p id="k1-a310" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 18)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[3]</span>прибављању, односно откупљењу.</p>
-
-<p id="k1-a311" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>о примени откупљења и њеној:</p>
-
-<p id="k1-a312" class="o o1" style="padding-left:14.97em"><span class="oref">(књ. 6, погл. 1)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[1]</span>природи уопште.</p>
-
-<p id="k1-a313" class="o o1" style="padding-left:14.97em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[2]</span>чиновима:</p>
-
-<p id="k1-a314" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 2)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[a]</span>позиву.</p>
-
-<p id="k1-a315" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 3)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[b]</span>новорођењу.</p>
-
-<p id="k1-a316" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 4)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[c]</span>обраћењу.</p>
-
-<p id="k1-a317" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 5)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[3]</span>темељу, сједињењу с Христом.</p>
-
-<p id="k1-a318" class="o o1" style="padding-left:14.97em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[4]</span>примењеним доброчинствима:</p>
-
-<p id="k1-a319" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 6)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[a]</span>оправдању.</p>
-
-<p id="k1-a320" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 7)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[b]</span>усиновљењу.</p>
-
-<p id="k1-a321" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 8)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[c]</span>посвећењу.</p>
-
-<p id="k1-a322" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 9)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[d]</span>прослављењу.</p>
-
-<p id="k1-a323" class="o o1" style="padding-left:14.97em"><span class="oref">(књ. 7, погл. 1)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[5]</span>субјекту, Цркви.</p>
-
-<p id="k1-a324" class="o o1" style="padding-left:14.97em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[6]</span>средствима примене, наиме:</p>
-
-<p id="k1-a325" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 2)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[a]</span>служби речи.</p>
-
-<p id="k1-a326" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 3)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[b]</span>сакраментима.</p>
-
-<p id="k1-a327" class="o o1" style="padding-left:17.65em"><span class="oref">(погл. 4)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[α]</span>духовног рађања.</p>
-
-<p id="k1-a328" class="o o1" style="padding-left:17.65em"><span class="oref">(погл. 5)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[β]</span>храњења.</p>
-
-<p id="k1-a329" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 6)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[c]</span>црквеној дисциплини.</p>
-
-<p id="k1-a330" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 7)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[d]</span>управљању Црквом.</p>
-
-<p id="k1-a331" class="o o1" style="padding-left:14.97em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[7]</span>различитој распоредби, наиме:</p>
-
-<p id="k1-a332" class="o o1" style="padding-left:16.31em"><span class="oref">(књ. 8, погл. 1)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[a]</span>под патријарсима.</p>
-
-<p id="k1-a333" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 2)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[b]</span>под Мојсијем.</p>
-
-<p id="k1-a334" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 3)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[c]</span>под Христом.</p>
-
-<p id="k1-a335" class="o o1" style="padding-left:16.31em"><span class="oref">(погл. 4)</span><span class="ilab" style="width:1.49em;margin-left:-1.49em;text-align:right;padding-right:0.32em;box-sizing:border-box">[d]</span>под вечношћу.</p>
-
-<p id="k1-a336" class="o o1" style="padding-left:2.94em"><span class="ilab">B.</span>Држање, које се бави:</p>
-
-<p id="k1-a337" class="o o1" style="padding-left:4.28em"><span class="ilab">1.</span>моралним стварима, о врлинама и њима супротним пороцима, у три књиге, наиме:</p>
-
-<p id="k1-a338" class="o o1" style="padding-left:5.61em"><span class="ilab">a)</span>уопште о држању вере, коме се тумачи:</p>
-
-<p id="k1-a339" class="o o1" style="padding-left:6.95em"><span class="oref">(мор. теол., књ. 1, погл. 1)</span><span class="ilab">α)</span>природа, с обзиром на:</p>
-
-<p id="k1-a340" class="o o1" style="padding-left:8.29em"><span class="ilab he">א.</span>послушност, и њену: а. дефиницију, б. поделу, в. својства, г. знаке, д. старање око ње, где ваља држати њен извор, добра, помагала.</p>
-
-<p id="k1-a341" class="o o1" style="padding-left:8.29em"><span class="ilab he">ב.</span>непослушност, и њену: а. природу и чинове, б. зла, в. лечење, које има г. узроке и д. лекове.</p>
-
-<p id="k1-a342" class="o o1" style="padding-left:6.95em"><span class="ilab">β)</span>двострука норма:</p>
-
-<p id="k1-a343" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 2)</span><span class="ilab he">א.</span>првотна, закон Божји, и његова:</p>
-
-<p id="k1-a344" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>употреба, и овде њена: а. природа, б. подела, в. обавеза, г. старање око ње, д. чинови, ђ. добра и е. својства.</p>
-
-<p id="k1-a345" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>занемаривање, и његова: а. природа, б. зла, в. узроци, г. лекови.</p>
-
-<p id="k1-a346" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 3)</span><span class="ilab he">ב.</span>друготна, савест, и:</p>
-
-<p id="k1-a347" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>брига за њу, и њена: а. природа, б. врсте, в. брига, г. чинови бриге, д. добра, ђ. помагала.</p>
-
-<p id="k1-a348" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>њено занемаривање, и његове: а. мане, б. зла, в. узроци, г. лекови.</p>
-
-<p id="k1-a349" class="o o1" style="padding-left:6.95em"><span class="ilab">γ)</span>својства, с обзиром на:</p>
-
-<p id="k1-a350" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 4)</span><span class="ilab he">א.</span>ум. Онде:</p>
-
-<p id="k1-a351" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о знању, и његовој: а. природи, б. подели, в. знацима, г. добрима, д. старању око њега.</p>
-
-<p id="k1-a352" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о незнању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a353" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 5)</span><span class="ilab he">ב.</span>вољу, у којој је:</p>
-
-<p id="k1-a354" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>смиреност пред Богом, и њена: а. природа, б. подела, в. знаци, г. добра, д. помагала.</p>
-
-<p id="k1-a355" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>охолост, и њена: а. природа, б. узроци, в. зла, г. лекови.</p>
-
-<p id="k1-a356" class="o o1" style="padding-left:8.29em"><span class="ilab he">ג.</span>осећања, где се расправља о:</p>
-
-<p id="k1-a357" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 6)</span><span class="ilab">(1)</span>страху Божјем и омаловажавању Бога, напосе о:</p>
-
-<p id="k1-a358" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>страху, и његовој: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a359" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>омаловажавању Бога, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a360" class="o o1 tw2" style="padding-left:9.63em"><span class="oref">(погл. 7)</span><span class="ilab">(2)</span>ревности и млакости. Овде се расправља о:</p>
-
-<p id="k1-a361" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>ревности, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a362" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>млакости, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a363" class="o o1 tw2" style="padding-left:8.29em"><span class="oref">(погл. 8)</span><span class="ilab he">ד.</span>целог човека, у искрености и лицемерју.</p>
-
-<p id="k1-a364" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>Искрености се предаје: а. природа, б. подела, в. знаци, г. добра, д. средства.</p>
-
-<p id="k1-a365" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>Лицемерја: а. природа, б. зла, в. узроци, г. лечење.</p>
-
-<p id="k1-a366" class="o o1" style="padding-left:6.95em"><span class="ilab">δ)</span>делови, наиме:</p>
-
-<p id="k1-a367" class="o o1 tw2" style="padding-left:8.29em"><span class="oref">(погл. 9)</span><span class="ilab he">א.</span>врлина и порок. Овде се појављује:</p>
-
-<p id="k1-a368" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>врлина, и њена: а. природа, б. подела, в. знаци, г. добра, д. средства.</p>
-
-<p id="k1-a369" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>порок, и његова: а. природа, б. зла, в. узроци, г. лекови.</p>
-
-<p id="k1-a370" class="o o1" style="padding-left:8.29em"><span class="ilab he">ב.</span>својства врлине, наиме:</p>
-
-<p id="k1-a371" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 10)</span><span class="ilab">(1)</span>разборитост и неразборитост. Овде се тумачи:</p>
-
-<p id="k1-a372" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>разборитост: а. природа, б. подела, в. добра, г. средства.</p>
-
-<p id="k1-a373" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>неразборитост: а. природа, б. знаци, в. зла, г. узроци, д. лекови.</p>
-
-<p id="k1-a374" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 11)</span><span class="ilab">(2)</span>будност и поспаност. Напосе:</p>
-
-<p id="k1-a375" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>будност, и њена: а. природа, б. подела, в. добра, г. помагала.</p>
-
-<p id="k1-a376" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>поспаност, и њена: а. природа, б. зла, в. узроци, г. лекови.</p>
-
-<p id="k1-a377" class="o o1" style="padding-left:9.63em"><span class="ilab">(3)</span>јакост; о њој се расправља:</p>
-
-<p id="k1-a378" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 12)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>уопште. И онде:</p>
-
-<p id="k1-a379" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>о јакости, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a380" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>о слабости, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a381" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>посебно, наиме о:</p>
-
-<p id="k1-a382" class="o o1 tw2" style="padding-left:12.30em"><span class="oref">(погл. 13)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>поуздању и бојажљивости. Овде о:</p>
-
-<p id="k1-a383" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>поуздању, и његовој: а. природи, б. подели, в. добрима, г. средствима.</p>
-
-<p id="k1-a384" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>бојажљивости, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a385" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 14)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>постојаности и непостојаности. Појединачно о:</p>
-
-<p id="k1-a386" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>постојаности, и њеној: а. природи, б. подели, в. добрима, г. средствима.</p>
-
-<p id="k1-a387" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>непостојаности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a388" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 15)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(γ)</span>стрпљивости и нестрпљивости. Поименце о:</p>
-
-<p id="k1-a389" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>стрпљивости, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a390" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>нестрпљивости, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a391" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 16)</span><span class="ilab">(4)</span>умереност и неумереност. Појединачно о:</p>
-
-<p id="k1-a392" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>умерености, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a393" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>неумерености, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a394" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 17)</span><span class="ilab">(5)</span>добро и зло делање. Поименце:</p>
-
-<p id="k1-a395" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>добро, и његова: а. природа, б. подела, в. добра, г. начин делања.</p>
-
-<p id="k1-a396" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>зло, односно грех, и његова: а. природа, б. зла, в. узроци, г. лекови.</p>
-
-<p id="k1-a397" class="o o1" style="padding-left:5.61em"><span class="ilab">b)</span>посебно, наиме о:</p>
-
-<p id="k1-a398" class="o o1" style="padding-left:6.95em"><span class="ilab">α)</span>религији. Поименце о:</p>
-
-<p id="k1-a399" class="o o1" style="padding-left:8.29em"><span class="oref">(мор. теол., књ. 2, погл. 1)</span><span class="ilab he">א.</span>побожности и безбожности. Појединачно о:</p>
-
-<p id="k1-a400" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>побожности, и њеној: а. природи, б. подели, в. добрима, г. средствима.</p>
-
-<p id="k1-a401" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>безбожности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a402" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 2)</span><span class="ilab he">ב.</span>вери и неверству. Поименце о:</p>
-
-<p id="k1-a403" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>вери, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a404" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>неверству, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a405" class="o o1 tw2" style="padding-left:8.29em"><span class="oref">(погл. 3)</span><span class="ilab he">ג.</span>исповедању и одрицању вере. Поименце о:</p>
-
-<p id="k1-a406" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>исповедању, и његовој: а. природи, б. подели, в. добрима, г. својствима.</p>
-
-<p id="k1-a407" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>одрицању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a408" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 4)</span><span class="ilab he">ד.</span>нади и очају. Поименце о:</p>
-
-<p id="k1-a409" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>нади, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a410" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>очају, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a411" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 5)</span><span class="ilab he">ה.</span>љубави према Богу и мржњи на Бога. Појединачно:</p>
-
-<p id="k1-a412" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о љубави, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a413" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о мржњи, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a414" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 6)</span><span class="ilab he">ו.</span>слушању и занемаривању божанске речи. Поименце о:</p>
-
-<p id="k1-a415" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>слушању, и његовој: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a416" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a417" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 7)</span><span class="ilab he">ז.</span>молитви и њеном занемаривању. Појединачно:</p>
-
-<p id="k1-a418" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о молитви, и њеној: а. природи, б. подели, в. добрима, г. начину, д. помагалима.</p>
-
-<p id="k1-a419" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a420" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 8)</span><span class="ilab he">ח.</span>признавању и прикривању греха. Поименце:</p>
-
-<p id="k1-a421" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о признавању, и његовој: а. природи, б. подели, в. добрима, г. својствима, д. помагалима.</p>
-
-<p id="k1-a422" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о прикривању греха, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a423" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 9)</span><span class="ilab he">ט.</span>употреби и злоупотреби завета. Појединачно:</p>
-
-<p id="k1-a424" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о употреби, и њеној: а. природи, б. подели, в. добрима, г. начину.</p>
-
-<p id="k1-a425" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о злоупотреби, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a426" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 10)</span><span class="ilab he">י.</span>заклетви и кривоклетству. Поименце:</p>
-
-<p id="k1-a427" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о заклетви, и њеној: а. природи, б. подели, в. употреби.</p>
-
-<p id="k1-a428" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о кривоклетству, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a429" class="o o1 tw3" style="padding-left:8.29em"><span class="oref">(погл. 11)</span><span class="ilab he">כ.</span>употреби и злоупотреби жреба. Поименце о:</p>
-
-<p id="k1-a430" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>жребу, и његовој: а. природи, б. подели, в. употреби.</p>
-
-<p id="k1-a431" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>злоупотреби, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a432" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 12)</span><span class="ilab he">ל.</span>заједништву с Богом и отуђењу од њега. Појединачно:</p>
-
-<p id="k1-a433" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о заједништву, и његовој: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a434" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о отуђењу, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a435" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 13)</span><span class="ilab he">מ.</span>установљеном богопоштовању и сујеверју. Појединачно:</p>
-
-<p id="k1-a436" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о богопоштовању, и његовој: а. природи, б. подели, в. добрима, г. вршењу.</p>
-
-<p id="k1-a437" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о сујеверју, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a438" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 14)</span><span class="ilab he">נ.</span>употреби и злоупотреби установљеног богопоштовања. Поименце:</p>
-
-<p id="k1-a439" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о употреби, и њеној: а. природи, б. подели, в. добрима.</p>
-
-<p id="k1-a440" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о злоупотреби, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a441" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 15)</span><span class="ilab he">ס.</span>светковању и скрнављењу суботе. Појединачно:</p>
-
-<p id="k1-a442" class="o o1 tw5" style="padding-left:9.63em"><span class="ilab">(1)</span>о светковању, и његовој: а. природи, б. подели, в. светковању, г. добрима.</p>
-
-<p id="k1-a443" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о скрнављењу, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a444" class="o o1" style="padding-left:6.95em"><span class="ilab">β)</span>праведности и неправди према ближњем. Поименце:</p>
-
-<p id="k1-a445" class="o o1" style="padding-left:8.29em"><span class="oref">(мор. теол., књ. 3, погл. 1)</span><span class="ilab he">א.</span>о праведности и неправди уопште. Појединачно:</p>
-
-<p id="k1-a446" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о праведности, и њеној: а. природи, б. подели, в. добрима.</p>
-
-<p id="k1-a447" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о неправди, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a448" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 2)</span><span class="ilab he">ב.</span>о љубави и злонамерности према ближњем. Поименце о:</p>
-
-<p id="k1-a449" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>љубави, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
-
-<p id="k1-a450" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>злонамерности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a451" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 3)</span><span class="ilab he">ג.</span>о поштовању и омаловажавању ближњег. Појединачно:</p>
-
-<p id="k1-a452" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о поштовању, и његовој: а. природи, б. подели, в. добрима, г. помагалима.</p>
-
-<p id="k1-a453" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о омаловажавању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a454" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 4)</span><span class="ilab he">ד.</span>о човечности и убиству. Поименце:</p>
-
-<p id="k1-a455" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о човечности, и њеној: а. природи, б. подели, в. добрима, г. помагалима.</p>
-
-<p id="k1-a456" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о убиству, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a457" class="o o1 tw2" style="padding-left:8.29em"><span class="oref">(погл. 5)</span><span class="ilab he">ה.</span>о чистоти и блудности. Појединачно о:</p>
-
-<p id="k1-a458" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>чистоти, и њеној: а. природи, б. подели, в. добрима, г. помагалима.</p>
-
-<p id="k1-a459" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>блудности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a460" class="o o1 tw2" style="padding-left:8.29em"><span class="oref">(погл. 6)</span><span class="ilab he">ו.</span>о разменској праведности и крађи. Поименце:</p>
-
-<p id="k1-a461" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о праведности, и њеној: а. природи, б. подели, в. добрима, г. помагалима.</p>
-
-<p id="k1-a462" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о крађи, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a463" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 7)</span><span class="ilab he">ז.</span>о истинољубивости и лажи. Појединачно:</p>
-
-<p id="k1-a464" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о истинољубивости, и њеној: а. природи, б. подели, в. добрима, г. средствима.</p>
-
-<p id="k1-a465" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о лажи, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a466" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 8)</span><span class="ilab he">ח.</span>о задовољству и пожуди. Поименце:</p>
-
-<p id="k1-a467" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о задовољству, и његовој: а. природи, б. подели, в. добрима, г. средствима.</p>
-
-<p id="k1-a468" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о пожуди, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a469" class="o o1" style="padding-left:4.28em"><span class="ilab">2.</span>аскетским стварима, о вежбању врлина, односно о пракси побожности и безбожности, у четири књиге. Наиме:</p>
-
-<p id="k1-a470" class="o o1" style="padding-left:5.61em"><span class="ilab">a)</span>уопште. Поименце:</p>
-
-<p id="k1-a471" class="o o1" style="padding-left:6.95em"><span class="oref">(аскет. теол., књ. 1, погл. 1)</span><span class="ilab">α)</span>о природи праксе побожности и о тромости. Појединачно:</p>
-
-<p id="k1-a472" class="o o1" style="padding-left:8.29em"><span class="ilab he">א.</span>о пракси побожности, и њеној: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a473" class="o o1" style="padding-left:8.29em"><span class="ilab he">ב.</span>о пракси безбожности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a474" class="o o1" style="padding-left:6.95em"><span class="oref">(погл. 2)</span><span class="ilab">β)</span>о напретку у пракси побожности и о засићености. Појединачно:</p>
-
-<p id="k1-a475" class="o o1" style="padding-left:8.29em"><span class="ilab he">א.</span>о напретку, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a476" class="o o1" style="padding-left:8.29em"><span class="ilab he">ב.</span>о духовној засићености, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a477" class="o o1" style="padding-left:6.95em"><span class="oref">(погл. 3)</span><span class="ilab">γ)</span>о пракси безбожности и њеном одрицању. Појединачно:</p>
-
-<p id="k1-a478" class="o o1" style="padding-left:8.29em"><span class="ilab he">א.</span>о пракси безбожности, и њеној: а. природи, б. злима, в. узроцима.</p>
-
-<p id="k1-a479" class="o o1" style="padding-left:8.29em"><span class="ilab he">ב.</span>о одрицању од безбожности.</p>
-
-<p id="k1-a480" class="o o1" style="padding-left:5.61em"><span class="ilab">b)</span>духовно: о пракси побожности:</p>
-
-<p id="k1-a481" class="o o1" style="padding-left:6.95em"><span class="ilab">α)</span>према Богу. Онде се расправља о:</p>
-
-<p id="k1-a482" class="o o1" style="padding-left:8.29em"><span class="oref">(аскет. теол., књ. 2, погл. 1)</span><span class="ilab he">א.</span>признавању и одбацивању Бога. Појединачно:</p>
-
-<p id="k1-a483" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о признавању, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a484" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о одбацивању Бога, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a485" class="o o1 tw2" style="padding-left:8.29em"><span class="oref">(погл. 2)</span><span class="ilab he">ב.</span>тражењу Бога и бегу од њега. Појединачно о:</p>
-
-<p id="k1-a486" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>тражењу, и његовој: а. природи, б. подели, в. добрима, г. начину и средствима.</p>
-
-<p id="k1-a487" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>бегу од Бога, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a488" class="o o1 tw2" style="padding-left:8.29em"><span class="oref">(погл. 3)</span><span class="ilab he">ג.</span>допадању и недопадању у Богу. Појединачно:</p>
-
-<p id="k1-a489" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о допадању, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a490" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о недопадању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a491" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 4)</span><span class="ilab he">ד.</span>ходу с Богом и застрањивању од њега. Појединачно:</p>
-
-<p id="k1-a492" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о ходу, и његовој: а. природи, б. знацима, в. добрима, г. начину, д. помагалима.</p>
-
-<p id="k1-a493" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о застрањивању од Бога, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a494" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 5)</span><span class="ilab he">ה.</span>доброхотности и злохотности према Богу. Поименце о:</p>
-
-<p id="k1-a495" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>доброхотности, и њеној: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a496" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>злохотности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a497" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 6)</span><span class="ilab he">ו.</span>приватном богопоштовању, у слављењу Бога.</p>
-
-<p id="k1-a498" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 7)</span><span class="ilab he">ז.</span>јавном или црквеном богопоштовању:</p>
-
-<p id="k1-a499" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>уопште, и његовим састојцима.</p>
-
-<p id="k1-a500" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>посебно, с обзиром на све његове дужности.</p>
-
-<p id="k1-a501" class="o o1" style="padding-left:9.63em"><span class="ilab">(3)</span>најпосебније, с обзиром на: а. слушање божанске речи, б. молитве, в. певање псалама, г. сакраменте уопште, д. крштење, ђ. Господњу вечеру, е. милостињу.</p>
-
-<p id="k1-a502" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 8)</span><span class="ilab he">ח.</span>кућном богопоштовању и његовом занемаривању. Појединачно:</p>
-
-<p id="k1-a503" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о кућном богопоштовању, и његовој: а. природи и састојцима, б. добрима, в. помагалима.</p>
-
-<p id="k1-a504" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a505" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 9)</span><span class="ilab he">ט.</span>свакодневном богопоштовању и његовом занемаривању. Појединачно:</p>
-
-<p id="k1-a506" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>о богопоштовању, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a507" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>о занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a508" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 10)</span><span class="ilab he">י.</span>богопоштовању у посту, и његовој: а. природи, б. добрима, в. начину.</p>
-
-<p id="k1-a509" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 11)</span><span class="ilab he">כ.</span>евхаристијском богопоштовању, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a510" class="o o1 tw2" style="padding-left:8.29em"><span class="oref">(погл. 12)</span><span class="ilab he">ל.</span>испитивању самог себе и његовом занемаривању. Појединачно о:</p>
-
-<p id="k1-a511" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>испитивању, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a512" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a513" class="o o1" style="padding-left:6.95em"><span class="ilab">β)</span>према ближњем. Онде о:</p>
-
-<p id="k1-a514" class="o o1" style="padding-left:8.29em"><span class="oref">(аскет. теол., књ. 3, погл. 1)</span><span class="ilab he">א.</span>употреби и злоупотреби самоће. Поименце о:</p>
-
-<p id="k1-a515" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>употреби, и њеној: а. природи, б. добрима, в. начину.</p>
-
-<p id="k1-a516" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>злоупотреби, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a517" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 2)</span><span class="ilab he">ב.</span>побожном и безбожном опхођењу с ближњим уопште. Појединачно о:</p>
-
-<p id="k1-a518" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>побожном, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a519" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>безбожном, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a520" class="o o1" style="padding-left:8.29em"><span class="ilab he">ג.</span>посебно, о опхођењу у:</p>
-
-<p id="k1-a521" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 3)</span><span class="ilab">(1)</span>гозбама, и њиховој:</p>
-
-<p id="k1-a522" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>употреби, и њеној: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a523" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>злоупотреби, с обзиром на: а. природу, б. зла, в. узроке, г. лекове.</p>
-
-<p id="k1-a524" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 4)</span><span class="ilab">(2)</span>трговини:</p>
-
-<p id="k1-a525" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>праведној, и њеној: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a526" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>неправедној, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a527" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 5)</span><span class="ilab">(3)</span>с невољницима, тешењем, и о тешењу се говори:</p>
-
-<p id="k1-a528" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>вршење, с обзиром на његову: а. природу, б. добра, в. помагала.</p>
-
-<p id="k1-a529" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>занемаривање, и његова: а. природа, б. зла, в. узроци, г. лекови.</p>
-
-<p id="k1-a530" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 6)</span><span class="ilab">(4)</span>с палима, њиховом укоравању и заједништву с њиховим гресима. Појединачно:</p>
-
-<p id="k1-a531" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>о укоравању, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a532" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>о заједништву с гресима, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a533" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 7)</span><span class="ilab">(5)</span>с добрима, љубављу и пријатељством. Тога се предаје: а. природа, б. добра, в. помагала.</p>
-
-<p id="k1-a534" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 8)</span><span class="ilab">(6)</span>са злима и непријатељима, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a535" class="o o1" style="padding-left:9.63em"><span class="oref">(погл. 9)</span><span class="ilab">(7)</span>с надређенима, подређенима и једнакима. Појединачно, међу:</p>
-
-<p id="k1-a536" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>једнакима.</p>
-
-<p id="k1-a537" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>неједнакима. У сталежу:</p>
-
-<p id="k1-a538" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>кућном, где о дужностима:</p>
-
-<p id="k1-a539" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>мужа према жени.</p>
-
-<p id="k1-a540" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>жене према мужу.</p>
-
-<p id="k1-a541" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(C)</span>родитеља према деци.</p>
-
-<p id="k1-a542" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(D)</span>деце према родитељима.</p>
-
-<p id="k1-a543" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(E)</span>господара према слугама.</p>
-
-<p id="k1-a544" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(F)</span>слугу према господарима.</p>
-
-<p id="k1-a545" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>политичком. Овде се расправља о дужностима:</p>
-
-<p id="k1-a546" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>власти према поданицима.</p>
-
-<p id="k1-a547" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>поданика према власти.</p>
-
-<p id="k1-a548" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(γ)</span>црквеном, наиме:</p>
-
-<p id="k1-a549" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>пастира према слушаоцима.</p>
-
-<p id="k1-a550" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>презвитера који управљају.</p>
-
-<p id="k1-a551" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(C)</span>слушалаца и потчињених. Томе се придодају: а. добра овог опхођења, б. помагала.</p>
-
-<p id="k1-a552" class="o o1" style="padding-left:6.95em"><span class="ilab">γ)</span>према нама самима, и то:</p>
-
-<p id="k1-a553" class="o o1" style="padding-left:8.29em"><span class="ilab he">א.</span>у животу. О његовим се дужностима расправља:</p>
-
-<p id="k1-a554" class="o o1" style="padding-left:9.63em"><span class="ilab">(1)</span>општије, с обзиром на његово:</p>
-
-<p id="k1-a555" class="o o1" style="padding-left:10.96em"><span class="oref">(аскет. теол., књ. 4, погл. 1)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>занимање и доколицу. Појединачно о:</p>
-
-<p id="k1-a556" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>животном позиву, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a557" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>доколици, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
-
-<p id="k1-a558" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 2)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>издржавање, односно хране:</p>
-
-<p id="k1-a559" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>употребу, и њену: а. природу, б. добра, в. помагала.</p>
-
-<p id="k1-a560" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
-
-<p id="k1-a561" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 3)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(c)</span>заштиту, одећом:</p>
-
-<p id="k1-a562" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>њену употребу, и њену: а. природу, б. добра, в. помагала.</p>
-
-<p id="k1-a563" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
-
-<p id="k1-a564" class="o o1" style="padding-left:10.96em"><span class="oref">(погл. 4)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(d)</span>окрепу, односно разоноде:</p>
-
-<p id="k1-a565" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>употребу, и њену: а. природу, б. добра.</p>
-
-<p id="k1-a566" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
-
-<p id="k1-a567" class="o o1" style="padding-left:9.63em"><span class="ilab">(2)</span>посебније, с обзиром на стање:</p>
-
-<p id="k1-a568" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(a)</span>срећно. Онде о благостању:</p>
-
-<p id="k1-a569" class="o o1 tw2" style="padding-left:12.30em"><span class="oref">(погл. 5)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>уопште, с обзиром на његову:</p>
-
-<p id="k1-a570" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>употребу, и њену: а. природу, б. добра, в. помагала.</p>
-
-<p id="k1-a571" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
-
-<p id="k1-a572" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>посебно, с обзиром на свет и световне ствари:</p>
-
-<p id="k1-a573" class="o o1" style="padding-left:13.64em"><span class="oref">(погл. 6)</span><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>употребу и злоупотребу. Појединачно света:</p>
-
-<p id="k1-a574" class="o o1" style="padding-left:14.97em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[1]</span>употребу, и њену: а. природу, б. добра, в. помагала.</p>
-
-<p id="k1-a575" class="o o1" style="padding-left:14.97em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[2]</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
-
-<p id="k1-a576" class="o o1" style="padding-left:13.64em"><span class="oref">(погл. 7)</span><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>испразност људских ствари, и њену: а. природу, б. употребу.</p>
-
-<p id="k1-a577" class="o o1" style="padding-left:10.96em"><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">(b)</span>несрећно, и његову:</p>
-
-<p id="k1-a578" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 8)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(α)</span>природу, где о подношењу крста, и његовој: а. природи, б. добрима, в. помагалима.</p>
-
-<p id="k1-a579" class="o o1" style="padding-left:12.30em"><span class="oref">(погл. 9)</span><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(β)</span>порекло, из искушења, којих се тумачи:</p>
-
-<p id="k1-a580" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>употреба, и њена: а. природа, б. утеха, в. помагала.</p>
-
-<p id="k1-a581" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>злоупотреба, и њена: а. природа, б. зла, в. узроци, г. лекови.</p>
-
-<p id="k1-a582" class="o o1" style="padding-left:12.30em"><span class="ilab" style="width:1.45em;margin-left:-1.45em;text-align:right;padding-right:0.32em;box-sizing:border-box">(γ)</span>врсте, где о крсту:</p>
-
-<p id="k1-a583" class="o o1" style="padding-left:13.64em"><span class="oref">(погл. 10)</span><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(A)</span>телесном, и његовој: а. природи, б. утешним разлозима, в. помагалима.</p>
-
-<p id="k1-a584" class="o o1" style="padding-left:13.64em"><span class="ilab" style="width:1.70em;margin-left:-1.70em;text-align:right;padding-right:0.32em;box-sizing:border-box">(B)</span>духовном, наиме о:</p>
-
-<p id="k1-a585" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 11)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[1]</span>смућеним и меланхоличним страховима, и њиховој: а. природи, б. узроцима, в. лековима.</p>
-
-<p id="k1-a586" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 12)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[2]</span>хулним искушењима, и њиховој: а. природи, б. утехама, в. лечењу или помагалима.</p>
-
-<p id="k1-a587" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 13)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[3]</span>духовној напуштености, и њеној: а. природи, б. лечењу, в. утехи.</p>
-
-<p id="k1-a588" class="o o1" style="padding-left:14.97em"><span class="oref">(погл. 14)</span><span class="ilab" style="width:1.46em;margin-left:-1.46em;text-align:right;padding-right:0.32em;box-sizing:border-box">[4]</span>недоумицама разних врста. Њихови су: а. општи лекови, б. врсте.</p>
-
-<p id="k1-a589" class="o o1" style="padding-left:8.29em"><span class="oref">(погл. 15)</span><span class="ilab he">ב.</span>у смрти, где о вештини добре смрти, и њеној: а. природи, б. добрима, в. помагалима.</p>
+<div class="mraspored">
+<ol class="d0">
+<li><p id="k1-a209" class="o o0"><span class="ilab">I.</span>Трима уводним разматрањима, о:</p>
+<ol class="d1"><li><p id="k1-a210" class="o o1"><span class="oref">(књ. 1, погл. 1)</span><span class="ilab">A.</span>природи теологије.</p>
+</li><li><p id="k1-a211" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab">B.</span>њеном начелу, односно Писму.</p>
+</li><li><p id="k1-a212" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab">C.</span>подели на њене делове.</p>
+</li></ol></li><li><p id="k1-a213" class="o o0"><span class="ilab">II.</span>Системом, у коме се тумачи:</p>
+<ol class="d1"><li><p id="k1-a214" class="o o1"><span class="ilab">A.</span>Вера, с обзиром на њену:</p>
+<ol class="d2"><li><p id="k1-a215" class="o o1"><span class="oref">(књ. 2, погл. 1)</span><span class="ilab">1.</span>природу.</p>
+</li><li><p id="k1-a216" class="o o1"><span class="ilab">2.</span>првотни предмет, Бога, с обзиром на његово:</p>
+<ol class="d3"><li><p id="k1-a217" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab">a)</span>постојање и сазнање.</p>
+</li><li><p id="k1-a218" class="o o1 tw2"><span class="oref">(погл. 3)</span><span class="ilab">b)</span>недокучиву суштину, у независности, која се сазнаје:</p>
+<ol class="d4"><li><p id="k1-a219" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab">α)</span>по Божјим именима.</p>
+</li><li><p id="k1-a220" class="o o1"><span class="ilab">β)</span>по својствима, о којима се расправља:</p>
+<ol class="d5"><li><p id="k1-a221" class="o o1"><span class="oref">(погл. 5)</span><span class="ilab he">א.</span>уопште.</p>
+</li><li><p id="k1-a222" class="o o1"><span class="ilab he">ב.</span>посебно, с обзиром на својства:</p>
+<ol class="d6"><li><p id="k1-a223" class="o o1"><span class="ilab">(1)</span>изворна, којима се представља:</p>
+<ol class="d7"><li><p id="k1-a224" class="o o1"><span class="ilab">(a)</span>шта је Бог, наиме Дух од себе; овде о:</p>
+<ol class="d8"><li><p id="k1-a225" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab">(α)</span>Божјој духовности и једноставности.</p>
+</li><li><p id="k1-a226" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab">(β)</span>непроменљивости.</p>
+</li></ol></li><li><p id="k1-a227" class="o o1"><span class="ilab">(b)</span>колики је. Количином:</p>
+<ol class="d8"><li><p id="k1-a228" class="o o1"><span class="oref">(погл. 8)</span><span class="ilab">(α)</span>дискретном; овде Божја једност.</p>
+</li><li><p id="k1-a229" class="o o1"><span class="ilab">(β)</span>континуираном, која се посматра:</p>
+<ol class="d9"><li><p id="k1-a230" class="o o1"><span class="oref">(погл. 9)</span><span class="ilab">(A)</span>апсолутно, у бесконачности.</p>
+</li><li><p id="k1-a231" class="o o1"><span class="ilab">(B)</span>релативно, с обзиром на:</p>
+<ol class="d10"><li><p id="k1-a232" class="o o1"><span class="oref">(погл. 10)</span><span class="ilab">[1]</span>где, односно присутност; назива се неизмерност.</p>
+</li><li><p id="k1-a233" class="o o1"><span class="oref">(погл. 11)</span><span class="ilab">[2]</span>трајање; назива се вечност.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a234" class="o o1"><span class="ilab">(c)</span>какав је Бог. Овде се тумачи:</p>
+<ol class="d8"><li><p id="k1-a235" class="o o1"><span class="oref">(погл. 12)</span><span class="ilab">(α)</span>Божји живот и бесмртност.</p>
+</li><li><p id="k1-a236" class="o o1"><span class="oref">(погл. 13–14)</span><span class="ilab">(β)</span>његов ум. И онде свезнање. Уз то Божја истинитост и верност.</p>
+</li><li><p id="k1-a237" class="o o1"><span class="ilab">(γ)</span>воља. Њени се тумаче:</p>
+<ol class="d9"><li><p id="k1-a238" class="o o1"><span class="oref">(погл. 15)</span><span class="ilab">(A)</span>чинови, међу којима су његова осећања.</p>
+</li><li><p id="k1-a239" class="o o1"><span class="ilab">(B)</span>врлине, по којима се посматра као:</p>
+<ol class="d10"><li><p id="k1-a240" class="o o1 tw2"><span class="oref">(погл. 16)</span><span class="ilab">[1]</span>пожељан у себи. Овде доброта.</p>
+</li><li><p id="k1-a241" class="o o1"><span class="ilab">[2]</span>онај који себе саопштава, по чему је:</p>
+<ol class="d11"><li><p id="k1-a242" class="o o1"><span class="oref">(погл. 17)</span><span class="ilab">[a]</span>наклоњен својима, у благодати, милосрђу, стрпљивости…</p>
+</li><li><p id="k1-a243" class="o o1"><span class="oref">(погл. 18)</span><span class="ilab">[b]</span>онај који делује по правилу: праведност.</p>
+</li><li><p id="k1-a244" class="o o1 tw2"><span class="oref">(погл. 19)</span><span class="ilab">[c]</span>чист у себи; то је светост.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a245" class="o o1 tw2"><span class="oref">(погл. 20)</span><span class="ilab">(δ)</span>власт и моћ, односно свемоћ.</p>
+</li></ol></li></ol></li><li><p id="k1-a246" class="o o1"><span class="ilab">(2)</span>изведена, наиме:</p>
+<ol class="d7"><li><p id="k1-a247" class="o o1"><span class="oref">(погл. 21)</span><span class="ilab">(a)</span>сведовољност и савршенство.</p>
+</li><li><p id="k1-a248" class="o o1"><span class="oref">(погл. 22)</span><span class="ilab">(b)</span>величанство и слава.</p>
+</li><li><p id="k1-a249" class="o o1"><span class="oref">(погл. 23)</span><span class="ilab">(c)</span>блаженство.</p>
+</li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a250" class="o o1"><span class="ilab">c)</span>ипостасно постојање. Онде се расправља:</p>
+<ol class="d4"><li><p id="k1-a251" class="o o1"><span class="oref">(погл. 24)</span><span class="ilab">α)</span>о Тројству личности уопште.</p>
+</li><li><p id="k1-a252" class="o o1"><span class="ilab">β)</span>о личностима Тројства:</p>
+<ol class="d5"><li><p id="k1-a253" class="o o1"><span class="oref">(погл. 25)</span><span class="ilab he">א.</span>Оцу.</p>
+</li><li><p id="k1-a254" class="o o1"><span class="oref">(погл. 26)</span><span class="ilab he">ב.</span>Сину.</p>
+</li><li><p id="k1-a255" class="o o1"><span class="oref">(погл. 27)</span><span class="ilab he">ג.</span>Духу Светом.</p>
+</li></ol></li></ol></li><li><p id="k1-a256" class="o o1"><span class="ilab">d)</span>делотворност, о којој се расправља:</p>
+<ol class="d4"><li><p id="k1-a257" class="o o1"><span class="ilab">α)</span>уопште.</p>
+</li><li><p id="k1-a258" class="o o1"><span class="ilab">β)</span>посебно, о Божјим делањима:</p>
+<ol class="d5"><li><p id="k1-a259" class="o o1"><span class="ilab he">א.</span>унутрашњим, односно одлукама. Њихова се представља:</p>
+<ol class="d6"><li><p id="k1-a260" class="o o1"><span class="oref">(књ. 3, погл. 1)</span><span class="ilab">(1)</span>општа природа.</p>
+</li><li><p id="k1-a261" class="o o1"><span class="ilab">(2)</span>делови или врсте, наиме:</p>
+<ol class="d7"><li><p id="k1-a262" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab">–</span>предодређење уопште.</p>
+<ol class="d8"><li><p id="k1-a263" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab">(α)</span>избор.</p>
+</li><li><p id="k1-a264" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab">(β)</span>одбацивање.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a265" class="o o1"><span class="ilab he">ב.</span>спољашњим, међу којима је:</p>
+<ol class="d6"><li><p id="k1-a266" class="o o1"><span class="ilab">(1)</span>стварање. О њему се бележи:</p>
+<ol class="d7"><li><p id="k1-a267" class="o o1"><span class="oref">(погл. 5)</span><span class="ilab">(a)</span>опште произвођење, односно природа.</p>
+</li><li><p id="k1-a268" class="o o1"><span class="ilab">(b)</span>оно што је произведено, односно створења: и то</p>
+<ol class="d8"><li><p id="k1-a269" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab">(α)</span>неразумна: прво, свет, друго, небеса, 3. земља.</p>
+</li><li><p id="k1-a270" class="o o1"><span class="ilab">(β)</span>разумна, наиме:</p>
+<ol class="d9"><li><p id="k1-a271" class="o o1"><span class="ilab">(A)</span>анђели:</p>
+<ol class="d10"><li><p id="k1-a272" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab">[1]</span>добри.</p>
+</li><li><p id="k1-a273" class="o o1"><span class="oref">(погл. 8)</span><span class="ilab">[2]</span>зли.</p>
+</li></ol></li><li><p id="k1-a274" class="o o1"><span class="oref">(погл. 9)</span><span class="ilab">(B)</span>људи, и њихово: прво, стварање, друго, изврсност, у лику Божјем.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a275" class="o o1"><span class="ilab">(2)</span>двоструки промисао:</p>
+<ol class="d7"><li><p id="k1-a276" class="o o1"><span class="oref">(погл. 10)</span><span class="ilab">(a)</span>физички, односно општи.</p>
+</li><li><p id="k1-a277" class="o o1"><span class="oref">(погл. 11)</span><span class="ilab">(b)</span>етички, односно посебни, с обзиром на човека у његовом троструком стању:</p>
+<ol class="d8"><li><p id="k1-a278" class="o o1"><span class="oref">(погл. 12)</span><span class="ilab">(α)</span>природе; онде савез дела.</p>
+</li><li><p id="k1-a279" class="o o1"><span class="ilab">(β)</span>греха; онде се бележи:</p>
+<ol class="d9"><li><p id="k1-a280" class="o o1"><span class="oref">(књ. 4, погл. 1)</span><span class="ilab">(A)</span>кршење савеза дела.</p>
+</li><li><p id="k1-a281" class="o o1"><span class="ilab">(B)</span>последице кршења, наиме:</p>
+<ol class="d10"><li><p id="k1-a282" class="o o1"><span class="oref">(погл. 2–3)</span><span class="ilab">[1]</span>грех: α. прародитељски, β. лични.</p>
+</li><li><p id="k1-a283" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab">[2]</span>казна и стање греха.</p>
+</li></ol></li></ol></li><li><p id="k1-a284" class="o o1"><span class="ilab">(γ)</span>благодати; онде се расправља:</p>
+<ol class="d9"><li><p id="k1-a285" class="o o1"><span class="ilab">(A)</span>о откупљењу и његовој:</p>
+<ol class="d10"><li><p id="k1-a286" class="o o1"><span class="oref">(књ. 5, погл. 1)</span><span class="ilab">[1]</span>норми, у савезу благодати.</p>
+</li><li><p id="k1-a287" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab">[2]</span>прибавитељу, Христу, с обзиром на његова:</p>
+<ol class="d11"><li><p id="k1-a288" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab">[a]</span>имена.</p>
+</li><li><p id="k1-a289" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab">[b]</span>личност.</p>
+</li><li><p id="k1-a290" class="o o1"><span class="ilab">[c]</span>службу, код које ваља држати:</p>
+<ol class="d12"><li><p id="k1-a291" class="o o1"><span class="oref">(погл. 5)</span><span class="ilab">[α]</span>трострукост.</p>
+</li><li><p id="k1-a292" class="o o1"><span class="ilab">[β]</span>троструко вршење:</p>
+<ol class="d13"><li><p id="k1-a293" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab">[A]</span>пророчко.</p>
+</li><li><p id="k1-a294" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab">[B]</span>свештеничко.</p>
+</li><li><p id="k1-a295" class="o o1"><span class="oref">(погл. 8)</span><span class="ilab">[C]</span>царско.</p>
+</li></ol></li></ol></li><li><p id="k1-a296" class="o o1"><span class="ilab">[d]</span>двоструко стање:</p>
+<ol class="d12"><li><p id="k1-a297" class="o o1"><span class="ilab">[α]</span>понижења, о коме се излаже:</p>
+<ol class="d13"><li><p id="k1-a298" class="o o1"><span class="oref">(погл. 9)</span><span class="ilab">[A]</span>општа природа.</p>
+</li><li><p id="k1-a299" class="o o1"><span class="ilab">[B]</span>четири ступња:</p>
+<ol class="d14"><li><p id="k1-a300" class="o o1"><span class="oref">(погл. 10)</span><span class="ilab">i.</span>оваплоћење.</p>
+</li><li><p id="k1-a301" class="o o1"><span class="oref">(погл. 11)</span><span class="ilab">ii.</span>живот.</p>
+</li><li><p id="k1-a302" class="o o1"><span class="oref">(погл. 12)</span><span class="ilab">iii.</span>смрт.</p>
+</li><li><p id="k1-a303" class="o o1"><span class="oref">(погл. 13)</span><span class="ilab">iv.</span>силазак.</p>
+</li></ol></li></ol></li><li><p id="k1-a304" class="o o1"><span class="ilab">[β]</span>узвишења; о њему се излаже:</p>
+<ol class="d13"><li><p id="k1-a305" class="o o1"><span class="oref">(погл. 14)</span><span class="ilab">[A]</span>природа уопште.</p>
+</li><li><p id="k1-a306" class="o o1"><span class="ilab">[B]</span>ступњеви:</p>
+<ol class="d14"><li><p id="k1-a307" class="o o1"><span class="oref">(погл. 15)</span><span class="ilab">i.</span>васкрсење.</p>
+</li><li><p id="k1-a308" class="o o1"><span class="oref">(погл. 16)</span><span class="ilab">ii.</span>вазнесење.</p>
+</li><li><p id="k1-a309" class="o o1"><span class="oref">(погл. 17)</span><span class="ilab">iii.</span>седење с десне стране.</p>
+</li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a310" class="o o1"><span class="oref">(погл. 18)</span><span class="ilab">[3]</span>прибављању, односно откупљењу.</p>
+</li></ol></li><li><p id="k1-a311" class="o o1"><span class="ilab">(B)</span>о примени откупљења и њеној:</p>
+<ol class="d10"><li><p id="k1-a312" class="o o1"><span class="oref">(књ. 6, погл. 1)</span><span class="ilab">[1]</span>природи уопште.</p>
+</li><li><p id="k1-a313" class="o o1"><span class="ilab">[2]</span>чиновима:</p>
+<ol class="d11"><li><p id="k1-a314" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab">[a]</span>позиву.</p>
+</li><li><p id="k1-a315" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab">[b]</span>новорођењу.</p>
+</li><li><p id="k1-a316" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab">[c]</span>обраћењу.</p>
+</li></ol></li><li><p id="k1-a317" class="o o1"><span class="oref">(погл. 5)</span><span class="ilab">[3]</span>темељу, сједињењу с Христом.</p>
+</li><li><p id="k1-a318" class="o o1"><span class="ilab">[4]</span>примењеним доброчинствима:</p>
+<ol class="d11"><li><p id="k1-a319" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab">[a]</span>оправдању.</p>
+</li><li><p id="k1-a320" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab">[b]</span>усиновљењу.</p>
+</li><li><p id="k1-a321" class="o o1"><span class="oref">(погл. 8)</span><span class="ilab">[c]</span>посвећењу.</p>
+</li><li><p id="k1-a322" class="o o1"><span class="oref">(погл. 9)</span><span class="ilab">[d]</span>прослављењу.</p>
+</li></ol></li><li><p id="k1-a323" class="o o1"><span class="oref">(књ. 7, погл. 1)</span><span class="ilab">[5]</span>субјекту, Цркви.</p>
+</li><li><p id="k1-a324" class="o o1"><span class="ilab">[6]</span>средствима примене, наиме:</p>
+<ol class="d11"><li><p id="k1-a325" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab">[a]</span>служби речи.</p>
+</li><li><p id="k1-a326" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab">[b]</span>сакраментима.</p>
+<ol class="d12"><li><p id="k1-a327" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab">[α]</span>духовног рађања.</p>
+</li><li><p id="k1-a328" class="o o1"><span class="oref">(погл. 5)</span><span class="ilab">[β]</span>храњења.</p>
+</li></ol></li><li><p id="k1-a329" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab">[c]</span>црквеној дисциплини.</p>
+</li><li><p id="k1-a330" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab">[d]</span>управљању Црквом.</p>
+</li></ol></li><li><p id="k1-a331" class="o o1"><span class="ilab">[7]</span>различитој распоредби, наиме:</p>
+<ol class="d11"><li><p id="k1-a332" class="o o1"><span class="oref">(књ. 8, погл. 1)</span><span class="ilab">[a]</span>под патријарсима.</p>
+</li><li><p id="k1-a333" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab">[b]</span>под Мојсијем.</p>
+</li><li><p id="k1-a334" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab">[c]</span>под Христом.</p>
+</li><li><p id="k1-a335" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab">[d]</span>под вечношћу.</p>
+</li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a336" class="o o1"><span class="ilab">B.</span>Држање, које се бави:</p>
+<ol class="d2"><li><p id="k1-a337" class="o o1"><span class="ilab">1.</span>моралним стварима, о врлинама и њима супротним пороцима, у три књиге, наиме:</p>
+<ol class="d3"><li><p id="k1-a338" class="o o1"><span class="ilab">a)</span>уопште о држању вере, коме се тумачи:</p>
+<ol class="d4"><li><p id="k1-a339" class="o o1"><span class="oref">(мор. теол., књ. 1, погл. 1)</span><span class="ilab">α)</span>природа, с обзиром на:</p>
+<ol class="d5"><li><p id="k1-a340" class="o o1"><span class="ilab he">א.</span>послушност, и њену: а. дефиницију, б. поделу, в. својства, г. знаке, д. старање око ње, где ваља држати њен извор, добра, помагала.</p>
+</li><li><p id="k1-a341" class="o o1"><span class="ilab he">ב.</span>непослушност, и њену: а. природу и чинове, б. зла, в. лечење, које има г. узроке и д. лекове.</p>
+</li></ol></li><li><p id="k1-a342" class="o o1"><span class="ilab">β)</span>двострука норма:</p>
+<ol class="d5"><li><p id="k1-a343" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab he">א.</span>првотна, закон Божји, и његова:</p>
+<ol class="d6"><li><p id="k1-a344" class="o o1"><span class="ilab">(1)</span>употреба, и овде њена: а. природа, б. подела, в. обавеза, г. старање око ње, д. чинови, ђ. добра и е. својства.</p>
+</li><li><p id="k1-a345" class="o o1"><span class="ilab">(2)</span>занемаривање, и његова: а. природа, б. зла, в. узроци, г. лекови.</p>
+</li></ol></li><li><p id="k1-a346" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab he">ב.</span>друготна, савест, и:</p>
+<ol class="d6"><li><p id="k1-a347" class="o o1"><span class="ilab">(1)</span>брига за њу, и њена: а. природа, б. врсте, в. брига, г. чинови бриге, д. добра, ђ. помагала.</p>
+</li><li><p id="k1-a348" class="o o1"><span class="ilab">(2)</span>њено занемаривање, и његове: а. мане, б. зла, в. узроци, г. лекови.</p>
+</li></ol></li></ol></li><li><p id="k1-a349" class="o o1"><span class="ilab">γ)</span>својства, с обзиром на:</p>
+<ol class="d5"><li><p id="k1-a350" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab he">א.</span>ум. Онде:</p>
+<ol class="d6"><li><p id="k1-a351" class="o o1"><span class="ilab">(1)</span>о знању, и његовој: а. природи, б. подели, в. знацима, г. добрима, д. старању око њега.</p>
+</li><li><p id="k1-a352" class="o o1"><span class="ilab">(2)</span>о незнању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a353" class="o o1"><span class="oref">(погл. 5)</span><span class="ilab he">ב.</span>вољу, у којој је:</p>
+<ol class="d6"><li><p id="k1-a354" class="o o1"><span class="ilab">(1)</span>смиреност пред Богом, и њена: а. природа, б. подела, в. знаци, г. добра, д. помагала.</p>
+</li><li><p id="k1-a355" class="o o1"><span class="ilab">(2)</span>охолост, и њена: а. природа, б. узроци, в. зла, г. лекови.</p>
+</li></ol></li><li><p id="k1-a356" class="o o1"><span class="ilab he">ג.</span>осећања, где се расправља о:</p>
+<ol class="d6"><li><p id="k1-a357" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab">(1)</span>страху Божјем и омаловажавању Бога, напосе о:</p>
+<ol class="d7"><li><p id="k1-a358" class="o o1"><span class="ilab">(a)</span>страху, и његовој: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a359" class="o o1"><span class="ilab">(b)</span>омаловажавању Бога, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a360" class="o o1 tw2"><span class="oref">(погл. 7)</span><span class="ilab">(2)</span>ревности и млакости. Овде се расправља о:</p>
+<ol class="d7"><li><p id="k1-a361" class="o o1"><span class="ilab">(a)</span>ревности, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a362" class="o o1"><span class="ilab">(b)</span>млакости, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li></ol></li><li><p id="k1-a363" class="o o1 tw2"><span class="oref">(погл. 8)</span><span class="ilab he">ד.</span>целог човека, у искрености и лицемерју.</p>
+<ol class="d6"><li><p id="k1-a364" class="o o1"><span class="ilab">(1)</span>Искрености се предаје: а. природа, б. подела, в. знаци, г. добра, д. средства.</p>
+</li><li><p id="k1-a365" class="o o1"><span class="ilab">(2)</span>Лицемерја: а. природа, б. зла, в. узроци, г. лечење.</p>
+</li></ol></li></ol></li><li><p id="k1-a366" class="o o1"><span class="ilab">δ)</span>делови, наиме:</p>
+<ol class="d5"><li><p id="k1-a367" class="o o1 tw2"><span class="oref">(погл. 9)</span><span class="ilab he">א.</span>врлина и порок. Овде се појављује:</p>
+<ol class="d6"><li><p id="k1-a368" class="o o1"><span class="ilab">(1)</span>врлина, и њена: а. природа, б. подела, в. знаци, г. добра, д. средства.</p>
+</li><li><p id="k1-a369" class="o o1"><span class="ilab">(2)</span>порок, и његова: а. природа, б. зла, в. узроци, г. лекови.</p>
+</li></ol></li><li><p id="k1-a370" class="o o1"><span class="ilab he">ב.</span>својства врлине, наиме:</p>
+<ol class="d6"><li><p id="k1-a371" class="o o1"><span class="oref">(погл. 10)</span><span class="ilab">(1)</span>разборитост и неразборитост. Овде се тумачи:</p>
+<ol class="d7"><li><p id="k1-a372" class="o o1"><span class="ilab">(a)</span>разборитост: а. природа, б. подела, в. добра, г. средства.</p>
+</li><li><p id="k1-a373" class="o o1"><span class="ilab">(b)</span>неразборитост: а. природа, б. знаци, в. зла, г. узроци, д. лекови.</p>
+</li></ol></li><li><p id="k1-a374" class="o o1"><span class="oref">(погл. 11)</span><span class="ilab">(2)</span>будност и поспаност. Напосе:</p>
+<ol class="d7"><li><p id="k1-a375" class="o o1"><span class="ilab">(a)</span>будност, и њена: а. природа, б. подела, в. добра, г. помагала.</p>
+</li><li><p id="k1-a376" class="o o1"><span class="ilab">(b)</span>поспаност, и њена: а. природа, б. зла, в. узроци, г. лекови.</p>
+</li></ol></li><li><p id="k1-a377" class="o o1"><span class="ilab">(3)</span>јакост; о њој се расправља:</p>
+<ol class="d7"><li><p id="k1-a378" class="o o1"><span class="oref">(погл. 12)</span><span class="ilab">(a)</span>уопште. И онде:</p>
+<ol class="d8"><li><p id="k1-a379" class="o o1"><span class="ilab">(α)</span>о јакости, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a380" class="o o1"><span class="ilab">(β)</span>о слабости, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a381" class="o o1"><span class="ilab">(b)</span>посебно, наиме о:</p>
+<ol class="d8"><li><p id="k1-a382" class="o o1 tw2"><span class="oref">(погл. 13)</span><span class="ilab">(α)</span>поуздању и бојажљивости. Овде о:</p>
+<ol class="d9"><li><p id="k1-a383" class="o o1"><span class="ilab">(A)</span>поуздању, и његовој: а. природи, б. подели, в. добрима, г. средствима.</p>
+</li><li><p id="k1-a384" class="o o1"><span class="ilab">(B)</span>бојажљивости, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a385" class="o o1"><span class="oref">(погл. 14)</span><span class="ilab">(β)</span>постојаности и непостојаности. Појединачно о:</p>
+<ol class="d9"><li><p id="k1-a386" class="o o1"><span class="ilab">(A)</span>постојаности, и њеној: а. природи, б. подели, в. добрима, г. средствима.</p>
+</li><li><p id="k1-a387" class="o o1"><span class="ilab">(B)</span>непостојаности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a388" class="o o1"><span class="oref">(погл. 15)</span><span class="ilab">(γ)</span>стрпљивости и нестрпљивости. Поименце о:</p>
+<ol class="d9"><li><p id="k1-a389" class="o o1"><span class="ilab">(A)</span>стрпљивости, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a390" class="o o1"><span class="ilab">(B)</span>нестрпљивости, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a391" class="o o1"><span class="oref">(погл. 16)</span><span class="ilab">(4)</span>умереност и неумереност. Појединачно о:</p>
+<ol class="d7"><li><p id="k1-a392" class="o o1"><span class="ilab">(a)</span>умерености, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a393" class="o o1"><span class="ilab">(b)</span>неумерености, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a394" class="o o1"><span class="oref">(погл. 17)</span><span class="ilab">(5)</span>добро и зло делање. Поименце:</p>
+<ol class="d7"><li><p id="k1-a395" class="o o1"><span class="ilab">(a)</span>добро, и његова: а. природа, б. подела, в. добра, г. начин делања.</p>
+</li><li><p id="k1-a396" class="o o1"><span class="ilab">(b)</span>зло, односно грех, и његова: а. природа, б. зла, в. узроци, г. лекови.</p>
+</li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a397" class="o o1"><span class="ilab">b)</span>посебно, наиме о:</p>
+<ol class="d4"><li><p id="k1-a398" class="o o1"><span class="ilab">α)</span>религији. Поименце о:</p>
+<ol class="d5"><li><p id="k1-a399" class="o o1"><span class="oref">(мор. теол., књ. 2, погл. 1)</span><span class="ilab he">א.</span>побожности и безбожности. Појединачно о:</p>
+<ol class="d6"><li><p id="k1-a400" class="o o1"><span class="ilab">(1)</span>побожности, и њеној: а. природи, б. подели, в. добрима, г. средствима.</p>
+</li><li><p id="k1-a401" class="o o1"><span class="ilab">(2)</span>безбожности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a402" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab he">ב.</span>вери и неверству. Поименце о:</p>
+<ol class="d6"><li><p id="k1-a403" class="o o1"><span class="ilab">(1)</span>вери, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a404" class="o o1"><span class="ilab">(2)</span>неверству, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a405" class="o o1 tw2"><span class="oref">(погл. 3)</span><span class="ilab he">ג.</span>исповедању и одрицању вере. Поименце о:</p>
+<ol class="d6"><li><p id="k1-a406" class="o o1"><span class="ilab">(1)</span>исповедању, и његовој: а. природи, б. подели, в. добрима, г. својствима.</p>
+</li><li><p id="k1-a407" class="o o1"><span class="ilab">(2)</span>одрицању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a408" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab he">ד.</span>нади и очају. Поименце о:</p>
+<ol class="d6"><li><p id="k1-a409" class="o o1"><span class="ilab">(1)</span>нади, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a410" class="o o1"><span class="ilab">(2)</span>очају, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a411" class="o o1"><span class="oref">(погл. 5)</span><span class="ilab he">ה.</span>љубави према Богу и мржњи на Бога. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a412" class="o o1"><span class="ilab">(1)</span>о љубави, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a413" class="o o1"><span class="ilab">(2)</span>о мржњи, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a414" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab he">ו.</span>слушању и занемаривању божанске речи. Поименце о:</p>
+<ol class="d6"><li><p id="k1-a415" class="o o1"><span class="ilab">(1)</span>слушању, и његовој: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a416" class="o o1"><span class="ilab">(2)</span>занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a417" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab he">ז.</span>молитви и њеном занемаривању. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a418" class="o o1"><span class="ilab">(1)</span>о молитви, и њеној: а. природи, б. подели, в. добрима, г. начину, д. помагалима.</p>
+</li><li><p id="k1-a419" class="o o1"><span class="ilab">(2)</span>о занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a420" class="o o1"><span class="oref">(погл. 8)</span><span class="ilab he">ח.</span>признавању и прикривању греха. Поименце:</p>
+<ol class="d6"><li><p id="k1-a421" class="o o1"><span class="ilab">(1)</span>о признавању, и његовој: а. природи, б. подели, в. добрима, г. својствима, д. помагалима.</p>
+</li><li><p id="k1-a422" class="o o1"><span class="ilab">(2)</span>о прикривању греха, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a423" class="o o1"><span class="oref">(погл. 9)</span><span class="ilab he">ט.</span>употреби и злоупотреби завета. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a424" class="o o1"><span class="ilab">(1)</span>о употреби, и њеној: а. природи, б. подели, в. добрима, г. начину.</p>
+</li><li><p id="k1-a425" class="o o1"><span class="ilab">(2)</span>о злоупотреби, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a426" class="o o1"><span class="oref">(погл. 10)</span><span class="ilab he">י.</span>заклетви и кривоклетству. Поименце:</p>
+<ol class="d6"><li><p id="k1-a427" class="o o1"><span class="ilab">(1)</span>о заклетви, и њеној: а. природи, б. подели, в. употреби.</p>
+</li><li><p id="k1-a428" class="o o1"><span class="ilab">(2)</span>о кривоклетству, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a429" class="o o1 tw3"><span class="oref">(погл. 11)</span><span class="ilab he">כ.</span>употреби и злоупотреби жреба. Поименце о:</p>
+<ol class="d6"><li><p id="k1-a430" class="o o1"><span class="ilab">(1)</span>жребу, и његовој: а. природи, б. подели, в. употреби.</p>
+</li><li><p id="k1-a431" class="o o1"><span class="ilab">(2)</span>злоупотреби, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a432" class="o o1"><span class="oref">(погл. 12)</span><span class="ilab he">ל.</span>заједништву с Богом и отуђењу од њега. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a433" class="o o1"><span class="ilab">(1)</span>о заједништву, и његовој: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a434" class="o o1"><span class="ilab">(2)</span>о отуђењу, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a435" class="o o1"><span class="oref">(погл. 13)</span><span class="ilab he">מ.</span>установљеном богопоштовању и сујеверју. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a436" class="o o1"><span class="ilab">(1)</span>о богопоштовању, и његовој: а. природи, б. подели, в. добрима, г. вршењу.</p>
+</li><li><p id="k1-a437" class="o o1"><span class="ilab">(2)</span>о сујеверју, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a438" class="o o1"><span class="oref">(погл. 14)</span><span class="ilab he">נ.</span>употреби и злоупотреби установљеног богопоштовања. Поименце:</p>
+<ol class="d6"><li><p id="k1-a439" class="o o1"><span class="ilab">(1)</span>о употреби, и њеној: а. природи, б. подели, в. добрима.</p>
+</li><li><p id="k1-a440" class="o o1"><span class="ilab">(2)</span>о злоупотреби, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a441" class="o o1"><span class="oref">(погл. 15)</span><span class="ilab he">ס.</span>светковању и скрнављењу суботе. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a442" class="o o1 tw5"><span class="ilab">(1)</span>о светковању, и његовој: а. природи, б. подели, в. светковању, г. добрима.</p>
+</li><li><p id="k1-a443" class="o o1"><span class="ilab">(2)</span>о скрнављењу, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li></ol></li><li><p id="k1-a444" class="o o1"><span class="ilab">β)</span>праведности и неправди према ближњем. Поименце:</p>
+<ol class="d5"><li><p id="k1-a445" class="o o1"><span class="oref">(мор. теол., књ. 3, погл. 1)</span><span class="ilab he">א.</span>о праведности и неправди уопште. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a446" class="o o1"><span class="ilab">(1)</span>о праведности, и њеној: а. природи, б. подели, в. добрима.</p>
+</li><li><p id="k1-a447" class="o o1"><span class="ilab">(2)</span>о неправди, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a448" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab he">ב.</span>о љубави и злонамерности према ближњем. Поименце о:</p>
+<ol class="d6"><li><p id="k1-a449" class="o o1"><span class="ilab">(1)</span>љубави, и њеној: а. природи, б. подели, в. знацима, г. добрима, д. средствима.</p>
+</li><li><p id="k1-a450" class="o o1"><span class="ilab">(2)</span>злонамерности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a451" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab he">ג.</span>о поштовању и омаловажавању ближњег. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a452" class="o o1"><span class="ilab">(1)</span>о поштовању, и његовој: а. природи, б. подели, в. добрима, г. помагалима.</p>
+</li><li><p id="k1-a453" class="o o1"><span class="ilab">(2)</span>о омаловажавању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a454" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab he">ד.</span>о човечности и убиству. Поименце:</p>
+<ol class="d6"><li><p id="k1-a455" class="o o1"><span class="ilab">(1)</span>о човечности, и њеној: а. природи, б. подели, в. добрима, г. помагалима.</p>
+</li><li><p id="k1-a456" class="o o1"><span class="ilab">(2)</span>о убиству, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a457" class="o o1 tw2"><span class="oref">(погл. 5)</span><span class="ilab he">ה.</span>о чистоти и блудности. Појединачно о:</p>
+<ol class="d6"><li><p id="k1-a458" class="o o1"><span class="ilab">(1)</span>чистоти, и њеној: а. природи, б. подели, в. добрима, г. помагалима.</p>
+</li><li><p id="k1-a459" class="o o1"><span class="ilab">(2)</span>блудности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a460" class="o o1 tw2"><span class="oref">(погл. 6)</span><span class="ilab he">ו.</span>о разменској праведности и крађи. Поименце:</p>
+<ol class="d6"><li><p id="k1-a461" class="o o1"><span class="ilab">(1)</span>о праведности, и њеној: а. природи, б. подели, в. добрима, г. помагалима.</p>
+</li><li><p id="k1-a462" class="o o1"><span class="ilab">(2)</span>о крађи, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a463" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab he">ז.</span>о истинољубивости и лажи. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a464" class="o o1"><span class="ilab">(1)</span>о истинољубивости, и њеној: а. природи, б. подели, в. добрима, г. средствима.</p>
+</li><li><p id="k1-a465" class="o o1"><span class="ilab">(2)</span>о лажи, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a466" class="o o1"><span class="oref">(погл. 8)</span><span class="ilab he">ח.</span>о задовољству и пожуди. Поименце:</p>
+<ol class="d6"><li><p id="k1-a467" class="o o1"><span class="ilab">(1)</span>о задовољству, и његовој: а. природи, б. подели, в. добрима, г. средствима.</p>
+</li><li><p id="k1-a468" class="o o1"><span class="ilab">(2)</span>о пожуди, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a469" class="o o1"><span class="ilab">2.</span>аскетским стварима, о вежбању врлина, односно о пракси побожности и безбожности, у четири књиге. Наиме:</p>
+<ol class="d3"><li><p id="k1-a470" class="o o1"><span class="ilab">a)</span>уопште. Поименце:</p>
+<ol class="d4"><li><p id="k1-a471" class="o o1"><span class="oref">(аскет. теол., књ. 1, погл. 1)</span><span class="ilab">α)</span>о природи праксе побожности и о тромости. Појединачно:</p>
+<ol class="d5"><li><p id="k1-a472" class="o o1"><span class="ilab he">א.</span>о пракси побожности, и њеној: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a473" class="o o1"><span class="ilab he">ב.</span>о пракси безбожности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a474" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab">β)</span>о напретку у пракси побожности и о засићености. Појединачно:</p>
+<ol class="d5"><li><p id="k1-a475" class="o o1"><span class="ilab he">א.</span>о напретку, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a476" class="o o1"><span class="ilab he">ב.</span>о духовној засићености, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a477" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab">γ)</span>о пракси безбожности и њеном одрицању. Појединачно:</p>
+<ol class="d5"><li><p id="k1-a478" class="o o1"><span class="ilab he">א.</span>о пракси безбожности, и њеној: а. природи, б. злима, в. узроцима.</p>
+</li><li><p id="k1-a479" class="o o1"><span class="ilab he">ב.</span>о одрицању од безбожности.</p>
+</li></ol></li></ol></li><li><p id="k1-a480" class="o o1"><span class="ilab">b)</span>духовно: о пракси побожности:</p>
+<ol class="d4"><li><p id="k1-a481" class="o o1"><span class="ilab">α)</span>према Богу. Онде се расправља о:</p>
+<ol class="d5"><li><p id="k1-a482" class="o o1"><span class="oref">(аскет. теол., књ. 2, погл. 1)</span><span class="ilab he">א.</span>признавању и одбацивању Бога. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a483" class="o o1"><span class="ilab">(1)</span>о признавању, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a484" class="o o1"><span class="ilab">(2)</span>о одбацивању Бога, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a485" class="o o1 tw2"><span class="oref">(погл. 2)</span><span class="ilab he">ב.</span>тражењу Бога и бегу од њега. Појединачно о:</p>
+<ol class="d6"><li><p id="k1-a486" class="o o1"><span class="ilab">(1)</span>тражењу, и његовој: а. природи, б. подели, в. добрима, г. начину и средствима.</p>
+</li><li><p id="k1-a487" class="o o1"><span class="ilab">(2)</span>бегу од Бога, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a488" class="o o1 tw2"><span class="oref">(погл. 3)</span><span class="ilab he">ג.</span>допадању и недопадању у Богу. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a489" class="o o1"><span class="ilab">(1)</span>о допадању, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a490" class="o o1"><span class="ilab">(2)</span>о недопадању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a491" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab he">ד.</span>ходу с Богом и застрањивању од њега. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a492" class="o o1"><span class="ilab">(1)</span>о ходу, и његовој: а. природи, б. знацима, в. добрима, г. начину, д. помагалима.</p>
+</li><li><p id="k1-a493" class="o o1"><span class="ilab">(2)</span>о застрањивању од Бога, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a494" class="o o1"><span class="oref">(погл. 5)</span><span class="ilab he">ה.</span>доброхотности и злохотности према Богу. Поименце о:</p>
+<ol class="d6"><li><p id="k1-a495" class="o o1"><span class="ilab">(1)</span>доброхотности, и њеној: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a496" class="o o1"><span class="ilab">(2)</span>злохотности, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a497" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab he">ו.</span>приватном богопоштовању, у слављењу Бога.</p>
+</li><li><p id="k1-a498" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab he">ז.</span>јавном или црквеном богопоштовању:</p>
+<ol class="d6"><li><p id="k1-a499" class="o o1"><span class="ilab">(1)</span>уопште, и његовим састојцима.</p>
+</li><li><p id="k1-a500" class="o o1"><span class="ilab">(2)</span>посебно, с обзиром на све његове дужности.</p>
+</li><li><p id="k1-a501" class="o o1"><span class="ilab">(3)</span>најпосебније, с обзиром на: а. слушање божанске речи, б. молитве, в. певање псалама, г. сакраменте уопште, д. крштење, ђ. Господњу вечеру, е. милостињу.</p>
+</li></ol></li><li><p id="k1-a502" class="o o1"><span class="oref">(погл. 8)</span><span class="ilab he">ח.</span>кућном богопоштовању и његовом занемаривању. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a503" class="o o1"><span class="ilab">(1)</span>о кућном богопоштовању, и његовој: а. природи и састојцима, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a504" class="o o1"><span class="ilab">(2)</span>о занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a505" class="o o1"><span class="oref">(погл. 9)</span><span class="ilab he">ט.</span>свакодневном богопоштовању и његовом занемаривању. Појединачно:</p>
+<ol class="d6"><li><p id="k1-a506" class="o o1"><span class="ilab">(1)</span>о богопоштовању, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a507" class="o o1"><span class="ilab">(2)</span>о занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a508" class="o o1"><span class="oref">(погл. 10)</span><span class="ilab he">י.</span>богопоштовању у посту, и његовој: а. природи, б. добрима, в. начину.</p>
+</li><li><p id="k1-a509" class="o o1"><span class="oref">(погл. 11)</span><span class="ilab he">כ.</span>евхаристијском богопоштовању, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a510" class="o o1 tw2"><span class="oref">(погл. 12)</span><span class="ilab he">ל.</span>испитивању самог себе и његовом занемаривању. Појединачно о:</p>
+<ol class="d6"><li><p id="k1-a511" class="o o1"><span class="ilab">(1)</span>испитивању, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a512" class="o o1"><span class="ilab">(2)</span>занемаривању, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li></ol></li><li><p id="k1-a513" class="o o1"><span class="ilab">β)</span>према ближњем. Онде о:</p>
+<ol class="d5"><li><p id="k1-a514" class="o o1"><span class="oref">(аскет. теол., књ. 3, погл. 1)</span><span class="ilab he">א.</span>употреби и злоупотреби самоће. Поименце о:</p>
+<ol class="d6"><li><p id="k1-a515" class="o o1"><span class="ilab">(1)</span>употреби, и њеној: а. природи, б. добрима, в. начину.</p>
+</li><li><p id="k1-a516" class="o o1"><span class="ilab">(2)</span>злоупотреби, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a517" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab he">ב.</span>побожном и безбожном опхођењу с ближњим уопште. Појединачно о:</p>
+<ol class="d6"><li><p id="k1-a518" class="o o1"><span class="ilab">(1)</span>побожном, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a519" class="o o1"><span class="ilab">(2)</span>безбожном, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a520" class="o o1"><span class="ilab he">ג.</span>посебно, о опхођењу у:</p>
+<ol class="d6"><li><p id="k1-a521" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab">(1)</span>гозбама, и њиховој:</p>
+<ol class="d7"><li><p id="k1-a522" class="o o1"><span class="ilab">(a)</span>употреби, и њеној: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a523" class="o o1"><span class="ilab">(b)</span>злоупотреби, с обзиром на: а. природу, б. зла, в. узроке, г. лекове.</p>
+</li></ol></li><li><p id="k1-a524" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab">(2)</span>трговини:</p>
+<ol class="d7"><li><p id="k1-a525" class="o o1"><span class="ilab">(a)</span>праведној, и њеној: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a526" class="o o1"><span class="ilab">(b)</span>неправедној, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a527" class="o o1"><span class="oref">(погл. 5)</span><span class="ilab">(3)</span>с невољницима, тешењем, и о тешењу се говори:</p>
+<ol class="d7"><li><p id="k1-a528" class="o o1"><span class="ilab">(a)</span>вршење, с обзиром на његову: а. природу, б. добра, в. помагала.</p>
+</li><li><p id="k1-a529" class="o o1"><span class="ilab">(b)</span>занемаривање, и његова: а. природа, б. зла, в. узроци, г. лекови.</p>
+</li></ol></li><li><p id="k1-a530" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab">(4)</span>с палима, њиховом укоравању и заједништву с њиховим гресима. Појединачно:</p>
+<ol class="d7"><li><p id="k1-a531" class="o o1"><span class="ilab">(a)</span>о укоравању, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a532" class="o o1"><span class="ilab">(b)</span>о заједништву с гресима, и његовој: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a533" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab">(5)</span>с добрима, љубављу и пријатељством. Тога се предаје: а. природа, б. добра, в. помагала.</p>
+</li><li><p id="k1-a534" class="o o1"><span class="oref">(погл. 8)</span><span class="ilab">(6)</span>са злима и непријатељима, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a535" class="o o1"><span class="oref">(погл. 9)</span><span class="ilab">(7)</span>с надређенима, подређенима и једнакима. Појединачно, међу:</p>
+<ol class="d7"><li><p id="k1-a536" class="o o1"><span class="ilab">(a)</span>једнакима.</p>
+</li><li><p id="k1-a537" class="o o1"><span class="ilab">(b)</span>неједнакима. У сталежу:</p>
+<ol class="d8"><li><p id="k1-a538" class="o o1"><span class="ilab">(α)</span>кућном, где о дужностима:</p>
+<ol class="d9"><li><p id="k1-a539" class="o o1"><span class="ilab">(A)</span>мужа према жени.</p>
+</li><li><p id="k1-a540" class="o o1"><span class="ilab">(B)</span>жене према мужу.</p>
+</li><li><p id="k1-a541" class="o o1"><span class="ilab">(C)</span>родитеља према деци.</p>
+</li><li><p id="k1-a542" class="o o1"><span class="ilab">(D)</span>деце према родитељима.</p>
+</li><li><p id="k1-a543" class="o o1"><span class="ilab">(E)</span>господара према слугама.</p>
+</li><li><p id="k1-a544" class="o o1"><span class="ilab">(F)</span>слугу према господарима.</p>
+</li></ol></li><li><p id="k1-a545" class="o o1"><span class="ilab">(β)</span>политичком. Овде се расправља о дужностима:</p>
+<ol class="d9"><li><p id="k1-a546" class="o o1"><span class="ilab">(A)</span>власти према поданицима.</p>
+</li><li><p id="k1-a547" class="o o1"><span class="ilab">(B)</span>поданика према власти.</p>
+</li></ol></li><li><p id="k1-a548" class="o o1"><span class="ilab">(γ)</span>црквеном, наиме:</p>
+<ol class="d9"><li><p id="k1-a549" class="o o1"><span class="ilab">(A)</span>пастира према слушаоцима.</p>
+</li><li><p id="k1-a550" class="o o1"><span class="ilab">(B)</span>презвитера који управљају.</p>
+</li><li><p id="k1-a551" class="o o1"><span class="ilab">(C)</span>слушалаца и потчињених. Томе се придодају: а. добра овог опхођења, б. помагала.</p>
+</li></ol></li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a552" class="o o1"><span class="ilab">γ)</span>према нама самима, и то:</p>
+<ol class="d5"><li><p id="k1-a553" class="o o1"><span class="ilab he">א.</span>у животу. О његовим се дужностима расправља:</p>
+<ol class="d6"><li><p id="k1-a554" class="o o1"><span class="ilab">(1)</span>општије, с обзиром на његово:</p>
+<ol class="d7"><li><p id="k1-a555" class="o o1"><span class="oref">(аскет. теол., књ. 4, погл. 1)</span><span class="ilab">(a)</span>занимање и доколицу. Појединачно о:</p>
+<ol class="d8"><li><p id="k1-a556" class="o o1"><span class="ilab">(α)</span>животном позиву, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a557" class="o o1"><span class="ilab">(β)</span>доколици, и њеној: а. природи, б. злима, в. узроцима, г. лековима.</p>
+</li></ol></li><li><p id="k1-a558" class="o o1"><span class="oref">(погл. 2)</span><span class="ilab">(b)</span>издржавање, односно хране:</p>
+<ol class="d8"><li><p id="k1-a559" class="o o1"><span class="ilab">(α)</span>употребу, и њену: а. природу, б. добра, в. помагала.</p>
+</li><li><p id="k1-a560" class="o o1"><span class="ilab">(β)</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
+</li></ol></li><li><p id="k1-a561" class="o o1"><span class="oref">(погл. 3)</span><span class="ilab">(c)</span>заштиту, одећом:</p>
+<ol class="d8"><li><p id="k1-a562" class="o o1"><span class="ilab">(α)</span>њену употребу, и њену: а. природу, б. добра, в. помагала.</p>
+</li><li><p id="k1-a563" class="o o1"><span class="ilab">(β)</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
+</li></ol></li><li><p id="k1-a564" class="o o1"><span class="oref">(погл. 4)</span><span class="ilab">(d)</span>окрепу, односно разоноде:</p>
+<ol class="d8"><li><p id="k1-a565" class="o o1"><span class="ilab">(α)</span>употребу, и њену: а. природу, б. добра.</p>
+</li><li><p id="k1-a566" class="o o1"><span class="ilab">(β)</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
+</li></ol></li></ol></li><li><p id="k1-a567" class="o o1"><span class="ilab">(2)</span>посебније, с обзиром на стање:</p>
+<ol class="d7"><li><p id="k1-a568" class="o o1"><span class="ilab">(a)</span>срећно. Онде о благостању:</p>
+<ol class="d8"><li><p id="k1-a569" class="o o1 tw2"><span class="oref">(погл. 5)</span><span class="ilab">(α)</span>уопште, с обзиром на његову:</p>
+<ol class="d9"><li><p id="k1-a570" class="o o1"><span class="ilab">(A)</span>употребу, и њену: а. природу, б. добра, в. помагала.</p>
+</li><li><p id="k1-a571" class="o o1"><span class="ilab">(B)</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
+</li></ol></li><li><p id="k1-a572" class="o o1"><span class="ilab">(β)</span>посебно, с обзиром на свет и световне ствари:</p>
+<ol class="d9"><li><p id="k1-a573" class="o o1"><span class="oref">(погл. 6)</span><span class="ilab">(A)</span>употребу и злоупотребу. Појединачно света:</p>
+<ol class="d10"><li><p id="k1-a574" class="o o1"><span class="ilab">[1]</span>употребу, и њену: а. природу, б. добра, в. помагала.</p>
+</li><li><p id="k1-a575" class="o o1"><span class="ilab">[2]</span>злоупотребу, и њену: а. природу, б. зла, в. узроке, г. лекове.</p>
+</li></ol></li><li><p id="k1-a576" class="o o1"><span class="oref">(погл. 7)</span><span class="ilab">(B)</span>испразност људских ствари, и њену: а. природу, б. употребу.</p>
+</li></ol></li></ol></li><li><p id="k1-a577" class="o o1"><span class="ilab">(b)</span>несрећно, и његову:</p>
+<ol class="d8"><li><p id="k1-a578" class="o o1"><span class="oref">(погл. 8)</span><span class="ilab">(α)</span>природу, где о подношењу крста, и његовој: а. природи, б. добрима, в. помагалима.</p>
+</li><li><p id="k1-a579" class="o o1"><span class="oref">(погл. 9)</span><span class="ilab">(β)</span>порекло, из искушења, којих се тумачи:</p>
+<ol class="d9"><li><p id="k1-a580" class="o o1"><span class="ilab">(A)</span>употреба, и њена: а. природа, б. утеха, в. помагала.</p>
+</li><li><p id="k1-a581" class="o o1"><span class="ilab">(B)</span>злоупотреба, и њена: а. природа, б. зла, в. узроци, г. лекови.</p>
+</li></ol></li><li><p id="k1-a582" class="o o1"><span class="ilab">(γ)</span>врсте, где о крсту:</p>
+<ol class="d9"><li><p id="k1-a583" class="o o1"><span class="oref">(погл. 10)</span><span class="ilab">(A)</span>телесном, и његовој: а. природи, б. утешним разлозима, в. помагалима.</p>
+</li><li><p id="k1-a584" class="o o1"><span class="ilab">(B)</span>духовном, наиме о:</p>
+<ol class="d10"><li><p id="k1-a585" class="o o1"><span class="oref">(погл. 11)</span><span class="ilab">[1]</span>смућеним и меланхоличним страховима, и њиховој: а. природи, б. узроцима, в. лековима.</p>
+</li><li><p id="k1-a586" class="o o1"><span class="oref">(погл. 12)</span><span class="ilab">[2]</span>хулним искушењима, и њиховој: а. природи, б. утехама, в. лечењу или помагалима.</p>
+</li><li><p id="k1-a587" class="o o1"><span class="oref">(погл. 13)</span><span class="ilab">[3]</span>духовној напуштености, и њеној: а. природи, б. лечењу, в. утехи.</p>
+</li><li><p id="k1-a588" class="o o1"><span class="oref">(погл. 14)</span><span class="ilab">[4]</span>недоумицама разних врста. Њихови су: а. општи лекови, б. врсте.</p>
+</li></ol></li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a589" class="o o1"><span class="oref">(погл. 15)</span><span class="ilab he">ב.</span>у смрти, где о вештини добре смрти, и њеној: а. природи, б. добрима, в. помагалима.</p>
+</li></ol></li></ol></li></ol></li></ol></li></ol></li></ol>
+</div>
 
 <p id="k1-a590">Подробнији распоред црквене историје налази се на почетку осме књиге.</p>
 <h2 class="noteshead" id="notes" class="chap">Белешке уз уводне делове</h2>

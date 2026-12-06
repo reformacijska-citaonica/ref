@@ -46,20 +46,20 @@ h3.theorema .ttl { font-size:1.02em; }
 aside.license { margin:1.6rem auto; max-width:42em; padding:1rem 1.2rem; border:1px solid var(--rule,#ddd); border-radius:6px; background:rgba(0,0,0,0.025); font-size:0.9em; line-height:1.5; }
 aside.license p { margin:0.5rem 0; }
 
-/* Metodički raspored: ugniježđene enumeracije */
+/* Metodički raspored: ugniježđene enumeracije (zadržani izvorni <p id="…" class="o …"> i spanovi oref/ilab) */
 .mraspored { --lw:1.95em; --step:1.05em; margin:1.2rem auto 2rem; max-width:44em; }
-.mraspored ol, .mraspored li { list-style:none; margin:0; padding:0; text-indent:0; }
+.mraspored ol, .mraspored li { list-style:none; margin:0; padding:0; }
 .mraspored ol ol { padding-left:var(--step); }
-.mraspored .r { padding-left:var(--lw); text-indent:calc(-1 * var(--lw)); margin:.22em 0; text-align:left; line-height:1.45; hyphens:auto; }
-.mraspored .r::after { content:""; display:block; clear:both; }
-.mraspored .lb { display:inline-block; width:var(--lw); box-sizing:border-box; padding-right:.4em; text-indent:0; color:var(--muted,#666); }
-.mraspored .lb.he { direction:ltr; unicode-bidi:isolate; }
-.mraspored .rf { float:right; margin:.12em 0 0 .9em; text-indent:0; white-space:nowrap; font-size:.78em; color:var(--muted,#666); }
-.mraspored ol.d0 > li > .r { margin-top:1.1em; font-weight:600; }
-.mraspored ol.d0 > li > .r > .lb { color:var(--accent,#7a1f1f); font-weight:700; }
-.mraspored ol.d1 > li > .r { margin-top:.6em; }
-.mraspored ol.d1 > li > .r > .lb { font-weight:700; color:inherit; }
-.mraspored ol.d2 > li > .r > .lb { font-weight:600; }
+.mraspored p.o { margin:.22em 0; padding-left:calc(var(--lw) + 1.15em); text-indent:calc(-1 * var(--lw)); text-align:left; line-height:1.45; }
+.mraspored p.o::after { content:""; display:block; clear:both; }
+.mraspored .ilab { display:inline-block; width:var(--lw); box-sizing:border-box; padding-right:.4em; text-indent:0; margin:0; color:var(--muted,#666); }
+.mraspored .ilab.he { direction:ltr; unicode-bidi:isolate; }
+.mraspored .oref { float:right; margin:.12em 0 0 .9em; text-indent:0; white-space:nowrap; font-size:.78em; color:var(--muted,#666); }
+.mraspored ol.d0 > li > p.o { margin-top:1.1em; font-weight:600; }
+.mraspored ol.d0 > li > p.o > .ilab { color:var(--accent,#7a1f1f); font-weight:700; }
+.mraspored ol.d1 > li > p.o { margin-top:.6em; }
+.mraspored ol.d1 > li > p.o > .ilab { font-weight:700; color:inherit; }
+.mraspored ol.d2 > li > p.o > .ilab { font-weight:600; }
 @media (max-width:40em) { .mraspored { --step:.65em; --lw:1.8em; } }
 </style>
 
@@ -518,916 +518,388 @@ aside.license p { margin:0.5rem 0; }
 
 <div class="mraspored">
 <ol class="d0">
-<li id="k1-a209"><div class="r"><span class="lb">I.</span>Trima uvodnim razmatranjima, o:</div>
-<ol class="d1">
-<li id="k1-a210"><div class="r"><span class="rf">(knj. 1, pogl. 1)</span><span class="lb">A.</span>naravi teologije.</div>
-</li>
-<li id="k1-a211"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb">B.</span>njezinu načelu, odnosno Pismu.</div>
-</li>
-<li id="k1-a212"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">C.</span>razdiobi na njezine dijelove.</div>
-</li>
-</ol></li>
-<li id="k1-a213"><div class="r"><span class="lb">II.</span>Sustavom, u kojemu se tumači:</div>
-<ol class="d1">
-<li id="k1-a214"><div class="r"><span class="lb">A.</span>Vjera, s obzirom na njezinu:</div>
-<ol class="d2">
-<li id="k1-a215"><div class="r"><span class="rf">(knj. 2, pogl. 1)</span><span class="lb">1.</span>narav.</div>
-</li>
-<li id="k1-a216"><div class="r"><span class="lb">2.</span>prvotni predmet, Boga, s obzirom na njegovo:</div>
-<ol class="d3">
-<li id="k1-a217"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb">a)</span>postojanje i spoznaju.</div>
-</li>
-<li id="k1-a218"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">b)</span>nedokučivu bit, u neovisnosti, koja se spoznaje:</div>
-<ol class="d4">
-<li id="k1-a219"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb">α)</span>po Božjim imenima.</div>
-</li>
-<li id="k1-a220"><div class="r"><span class="lb">β)</span>po svojstvima, o kojima se raspravlja:</div>
-<ol class="d5">
-<li id="k1-a221"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb he">א.</span>općenito.</div>
-</li>
-<li id="k1-a222"><div class="r"><span class="lb he">ב.</span>posebno, s obzirom na svojstva:</div>
-<ol class="d6">
-<li id="k1-a223"><div class="r"><span class="lb">(1)</span>izvorna, kojima se predočuje:</div>
-<ol class="d7">
-<li id="k1-a224"><div class="r"><span class="lb">(a)</span>što je Bog, naime Duh od sebe; ovdje o:</div>
-<ol class="d8">
-<li id="k1-a225"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb">(α)</span>Božjoj duhovnosti i jednostavnosti.</div>
-</li>
-<li id="k1-a226"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb">(β)</span>nepromjenjivosti.</div>
-</li>
-</ol></li>
-<li id="k1-a227"><div class="r"><span class="lb">(b)</span>kolik je. Količinom:</div>
-<ol class="d8">
-<li id="k1-a228"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb">(α)</span>diskretnom; ovdje Božja jednost.</div>
-</li>
-<li id="k1-a229"><div class="r"><span class="lb">(β)</span>kontinuiranom, koja se promatra:</div>
-<ol class="d9">
-<li id="k1-a230"><div class="r"><span class="rf">(pogl. 9)</span><span class="lb">(A)</span>apsolutno, u beskonačnosti.</div>
-</li>
-<li id="k1-a231"><div class="r"><span class="lb">(B)</span>relativno, s obzirom na:</div>
-<ol class="d10">
-<li id="k1-a232"><div class="r"><span class="rf">(pogl. 10)</span><span class="lb">[1]</span>gdje, odnosno prisutnost; naziva se neizmjernost.</div>
-</li>
-<li id="k1-a233"><div class="r"><span class="rf">(pogl. 11)</span><span class="lb">[2]</span>trajanje; naziva se vječnost.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a234"><div class="r"><span class="lb">(c)</span>kakav je Bog. Ovdje se tumači:</div>
-<ol class="d8">
-<li id="k1-a235"><div class="r"><span class="rf">(pogl. 12)</span><span class="lb">(α)</span>Božji život i besmrtnost.</div>
-</li>
-<li id="k1-a236"><div class="r"><span class="rf">(pogl. 13–14)</span><span class="lb">(β)</span>njegov um. I ondje sveznanje. Uz to Božja istinitost i vjernost.</div>
-</li>
-<li id="k1-a237"><div class="r"><span class="lb">(γ)</span>volja. Njezini se tumače:</div>
-<ol class="d9">
-<li id="k1-a238"><div class="r"><span class="rf">(pogl. 15)</span><span class="lb">(A)</span>činovi, među kojima su njegova čuvstva.</div>
-</li>
-<li id="k1-a239"><div class="r"><span class="lb">(B)</span>kreposti, po kojima se promatra kao:</div>
-<ol class="d10">
-<li id="k1-a240"><div class="r"><span class="rf">(pogl. 16)</span><span class="lb">[1]</span>poželjan u sebi. Ovdje dobrota.</div>
-</li>
-<li id="k1-a241"><div class="r"><span class="lb">[2]</span>onaj koji sebe priopćuje, po čemu je:</div>
-<ol class="d11">
-<li id="k1-a242"><div class="r"><span class="rf">(pogl. 17)</span><span class="lb">[a]</span>sklon svojima, u milosti, milosrđu, strpljivosti…</div>
-</li>
-<li id="k1-a243"><div class="r"><span class="rf">(pogl. 18)</span><span class="lb">[b]</span>onaj koji djeluje po pravilu: pravednost.</div>
-</li>
-<li id="k1-a244"><div class="r"><span class="rf">(pogl. 19)</span><span class="lb">[c]</span>čist u sebi; to je svetost.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a245"><div class="r"><span class="rf">(pogl. 20)</span><span class="lb">(δ)</span>vlast i moć, odnosno svemoć.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a246"><div class="r"><span class="lb">(2)</span>izvedena, naime:</div>
-<ol class="d7">
-<li id="k1-a247"><div class="r"><span class="rf">(pogl. 21)</span><span class="lb">(a)</span>svedostatnost i savršenost.</div>
-</li>
-<li id="k1-a248"><div class="r"><span class="rf">(pogl. 22)</span><span class="lb">(b)</span>veličanstvo i slava.</div>
-</li>
-<li id="k1-a249"><div class="r"><span class="rf">(pogl. 23)</span><span class="lb">(c)</span>blaženstvo.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a250"><div class="r"><span class="lb">c)</span>opstojnost. Ondje se raspravlja:</div>
-<ol class="d4">
-<li id="k1-a251"><div class="r"><span class="rf">(pogl. 24)</span><span class="lb">α)</span>o Trojstvu osoba općenito.</div>
-</li>
-<li id="k1-a252"><div class="r"><span class="lb">β)</span>o osobama Trojstva:</div>
-<ol class="d5">
-<li id="k1-a253"><div class="r"><span class="rf">(pogl. 25)</span><span class="lb he">א.</span>Ocu.</div>
-</li>
-<li id="k1-a254"><div class="r"><span class="rf">(pogl. 26)</span><span class="lb he">ב.</span>Sinu.</div>
-</li>
-<li id="k1-a255"><div class="r"><span class="rf">(pogl. 27)</span><span class="lb he">ג.</span>Duhu Svetom.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a256"><div class="r"><span class="lb">d)</span>djelotvornost, o kojoj se raspravlja:</div>
-<ol class="d4">
-<li id="k1-a257"><div class="r"><span class="lb">α)</span>općenito.</div>
-</li>
-<li id="k1-a258"><div class="r"><span class="lb">β)</span>posebno, o Božjim djelovanjima:</div>
-<ol class="d5">
-<li id="k1-a259"><div class="r"><span class="lb he">א.</span>unutarnjim, odnosno odlukama. Njihova se predočuje:</div>
-<ol class="d6">
-<li id="k1-a260"><div class="r"><span class="rf">(knj. 3, pogl. 1)</span><span class="lb">(1)</span>opća narav.</div>
-</li>
-<li id="k1-a261"><div class="r"><span class="lb">(2)</span>dijelovi ili vrste, naime:</div>
-<ol class="d7">
-<li id="k1-a262"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb">–</span>predodređenje općenito.</div>
-<ol class="d8">
-<li id="k1-a263"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">(α)</span>izabranje.</div>
-</li>
-<li id="k1-a264"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb">(β)</span>odbacivanje.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a265"><div class="r"><span class="lb he">ב.</span>vanjskim, među kojima je:</div>
-<ol class="d6">
-<li id="k1-a266"><div class="r"><span class="lb">(1)</span>stvaranje. O njemu se bilježi:</div>
-<ol class="d7">
-<li id="k1-a267"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb">(a)</span>opće proizvođenje, odnosno narav.</div>
-</li>
-<li id="k1-a268"><div class="r"><span class="lb">(b)</span>ono što je proizvedeno, odnosno stvorenja: i to</div>
-<ol class="d8">
-<li id="k1-a269"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb">(α)</span>nerazumna: prvo, svijet, drugo, nebesa, 3. zemlja.</div>
-</li>
-<li id="k1-a270"><div class="r"><span class="lb">(β)</span>razumna, naime:</div>
-<ol class="d9">
-<li id="k1-a271"><div class="r"><span class="lb">(A)</span>anđeli:</div>
-<ol class="d10">
-<li id="k1-a272"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb">[1]</span>dobri.</div>
-</li>
-<li id="k1-a273"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb">[2]</span>zli.</div>
-</li>
-</ol></li>
-<li id="k1-a274"><div class="r"><span class="rf">(pogl. 9)</span><span class="lb">(B)</span>ljudi, i njihovo: prvo, stvaranje, drugo, izvrsnost, u slici Božjoj.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a275"><div class="r"><span class="lb">(2)</span>dvostruka providnost:</div>
-<ol class="d7">
-<li id="k1-a276"><div class="r"><span class="rf">(pogl. 10)</span><span class="lb">(a)</span>fizička, odnosno opća.</div>
-</li>
-<li id="k1-a277"><div class="r"><span class="rf">(pogl. 11)</span><span class="lb">(b)</span>etička, odnosno posebna, s obzirom na čovjeka u njegovu trostrukom stanju:</div>
-<ol class="d8">
-<li id="k1-a278"><div class="r"><span class="rf">(pogl. 12)</span><span class="lb">(α)</span>naravi; ondje savez djela.</div>
-</li>
-<li id="k1-a279"><div class="r"><span class="lb">(β)</span>grijeha; ondje se bilježi:</div>
-<ol class="d9">
-<li id="k1-a280"><div class="r"><span class="rf">(knj. 4, pogl. 1)</span><span class="lb">(A)</span>kršenje saveza djela.</div>
-</li>
-<li id="k1-a281"><div class="r"><span class="lb">(B)</span>posljedice kršenja, naime:</div>
-<ol class="d10">
-<li id="k1-a282"><div class="r"><span class="rf">(pogl. 2–3)</span><span class="lb">[1]</span>grijeh: α. istočni, β. osobni.</div>
-</li>
-<li id="k1-a283"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb">[2]</span>kazna i stanje grijeha.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a284"><div class="r"><span class="lb">(γ)</span>milosti; ondje se raspravlja:</div>
-<ol class="d9">
-<li id="k1-a285"><div class="r"><span class="lb">(A)</span>o otkupljenju i njegovoj:</div>
-<ol class="d10">
-<li id="k1-a286"><div class="r"><span class="rf">(knj. 5, pogl. 1)</span><span class="lb">[1]</span>normi, u savezu milosti.</div>
-</li>
-<li id="k1-a287"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb">[2]</span>pribavitelju, Kristu, s obzirom na njegova:</div>
-<ol class="d11">
-<li id="k1-a288"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">[a]</span>imena.</div>
-</li>
-<li id="k1-a289"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb">[b]</span>osobu.</div>
-</li>
-<li id="k1-a290"><div class="r"><span class="lb">[c]</span>službu, kod koje valja držati:</div>
-<ol class="d12">
-<li id="k1-a291"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb">[α]</span>trojstvenost.</div>
-</li>
-<li id="k1-a292"><div class="r"><span class="lb">[β]</span>trostruko vršenje:</div>
-<ol class="d13">
-<li id="k1-a293"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb">[A]</span>proročko.</div>
-</li>
-<li id="k1-a294"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb">[B]</span>svećeničko.</div>
-</li>
-<li id="k1-a295"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb">[C]</span>kraljevsko.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a296"><div class="r"><span class="lb">[d]</span>dvostruko stanje:</div>
-<ol class="d12">
-<li id="k1-a297"><div class="r"><span class="lb">[α]</span>poniženja, o kojemu se izlaže:</div>
-<ol class="d13">
-<li id="k1-a298"><div class="r"><span class="rf">(pogl. 9)</span><span class="lb">[A]</span>opća narav.</div>
-</li>
-<li id="k1-a299"><div class="r"><span class="lb">[B]</span>četiri stupnja:</div>
-<ol class="d14">
-<li id="k1-a300"><div class="r"><span class="rf">(pogl. 10)</span><span class="lb">i.</span>utjelovljenje.</div>
-</li>
-<li id="k1-a301"><div class="r"><span class="rf">(pogl. 11)</span><span class="lb">ii.</span>život.</div>
-</li>
-<li id="k1-a302"><div class="r"><span class="rf">(pogl. 12)</span><span class="lb">iii.</span>smrt.</div>
-</li>
-<li id="k1-a303"><div class="r"><span class="rf">(pogl. 13)</span><span class="lb">iv.</span>silazak.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a304"><div class="r"><span class="lb">[β]</span>uzvišenja; o njemu se izlaže:</div>
-<ol class="d13">
-<li id="k1-a305"><div class="r"><span class="rf">(pogl. 14)</span><span class="lb">[A]</span>narav općenito.</div>
-</li>
-<li id="k1-a306"><div class="r"><span class="lb">[B]</span>stupnjevi:</div>
-<ol class="d14">
-<li id="k1-a307"><div class="r"><span class="rf">(pogl. 15)</span><span class="lb">i.</span>uskrsnuće.</div>
-</li>
-<li id="k1-a308"><div class="r"><span class="rf">(pogl. 16)</span><span class="lb">ii.</span>uzašašće.</div>
-</li>
-<li id="k1-a309"><div class="r"><span class="rf">(pogl. 17)</span><span class="lb">iii.</span>sjedenje zdesna.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a310"><div class="r"><span class="rf">(pogl. 18)</span><span class="lb">[3]</span>pribavljanju, odnosno otkupljenju.</div>
-</li>
-</ol></li>
-<li id="k1-a311"><div class="r"><span class="lb">(B)</span>o primjeni otkupljenja i njezinoj:</div>
-<ol class="d10">
-<li id="k1-a312"><div class="r"><span class="rf">(knj. 6, pogl. 1)</span><span class="lb">[1]</span>naravi općenito.</div>
-</li>
-<li id="k1-a313"><div class="r"><span class="lb">[2]</span>činovima:</div>
-<ol class="d11">
-<li id="k1-a314"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb">[a]</span>pozivu.</div>
-</li>
-<li id="k1-a315"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">[b]</span>novorođenju.</div>
-</li>
-<li id="k1-a316"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb">[c]</span>obraćenju.</div>
-</li>
-</ol></li>
-<li id="k1-a317"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb">[3]</span>temelju, sjedinjenju s Kristom.</div>
-</li>
-<li id="k1-a318"><div class="r"><span class="lb">[4]</span>primijenjenim dobročinstvima:</div>
-<ol class="d11">
-<li id="k1-a319"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb">[a]</span>opravdanju.</div>
-</li>
-<li id="k1-a320"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb">[b]</span>posinjenju.</div>
-</li>
-<li id="k1-a321"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb">[c]</span>posvećenju.</div>
-</li>
-<li id="k1-a322"><div class="r"><span class="rf">(pogl. 9)</span><span class="lb">[d]</span>proslavljenju.</div>
-</li>
-</ol></li>
-<li id="k1-a323"><div class="r"><span class="rf">(knj. 7, pogl. 1)</span><span class="lb">[5]</span>subjektu, Crkvi.</div>
-</li>
-<li id="k1-a324"><div class="r"><span class="lb">[6]</span>sredstvima primjene, naime:</div>
-<ol class="d11">
-<li id="k1-a325"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb">[a]</span>službi riječi.</div>
-</li>
-<li id="k1-a326"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">[b]</span>sakramentima.</div>
-<ol class="d12">
-<li id="k1-a327"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb">[α]</span>duhovnoga rađanja.</div>
-</li>
-<li id="k1-a328"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb">[β]</span>hranjenja.</div>
-</li>
-</ol></li>
-<li id="k1-a329"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb">[c]</span>crkvenoj stezi.</div>
-</li>
-<li id="k1-a330"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb">[d]</span>upravljanju Crkvom.</div>
-</li>
-</ol></li>
-<li id="k1-a331"><div class="r"><span class="lb">[7]</span>različitoj rasporedbi, naime:</div>
-<ol class="d11">
-<li id="k1-a332"><div class="r"><span class="rf">(knj. 8, pogl. 1)</span><span class="lb">[a]</span>pod patrijarsima.</div>
-</li>
-<li id="k1-a333"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb">[b]</span>pod Mojsijem.</div>
-</li>
-<li id="k1-a334"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">[c]</span>pod Kristom.</div>
-</li>
-<li id="k1-a335"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb">[d]</span>pod vječnošću.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a336"><div class="r"><span class="lb">B.</span>Obdržavanje, koje se bavi:</div>
-<ol class="d2">
-<li id="k1-a337"><div class="r"><span class="lb">1.</span>moralnim stvarima, o krepostima i njima suprotnim porocima, u tri knjige, naime:</div>
-<ol class="d3">
-<li id="k1-a338"><div class="r"><span class="lb">a)</span>općenito o obdržavanju vjere, kojemu se tumači:</div>
-<ol class="d4">
-<li id="k1-a339"><div class="r"><span class="rf">(mor. teol., knj. 1, pogl. 1)</span><span class="lb">α)</span>narav, s obzirom na:</div>
-<ol class="d5">
-<li id="k1-a340"><div class="r"><span class="lb he">א.</span>poslušnost, i njezinu: a. definiciju, b. razdiobu, c. svojstva, d. znakove, e. nastojanje oko nje, gdje valja držati njezin izvor, dobra, pomagala.</div>
-</li>
-<li id="k1-a341"><div class="r"><span class="lb he">ב.</span>neposlušnost, i njezinu: a. narav i čine, b. zla, c. liječenje, koje ima d. uzroke i e. lijekove.</div>
-</li>
-</ol></li>
-<li id="k1-a342"><div class="r"><span class="lb">β)</span>dvostruka norma:</div>
-<ol class="d5">
-<li id="k1-a343"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb he">א.</span>prvotna, zakon Božji, i njegova:</div>
-<ol class="d6">
-<li id="k1-a344"><div class="r"><span class="lb">(1)</span>uporaba, i ovdje njezina: a. narav, b. razdioba, c. obveza, d. nastojanje oko nje, e. čini, f. dobra i g. svojstva.</div>
-</li>
-<li id="k1-a345"><div class="r"><span class="lb">(2)</span>zanemarivanje, i njegova: a. narav, b. zla, c. uzroci, d. lijekovi.</div>
-</li>
-</ol></li>
-<li id="k1-a346"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb he">ב.</span>drugotna, savjest, i:</div>
-<ol class="d6">
-<li id="k1-a347"><div class="r"><span class="lb">(1)</span>briga za nju, i njezina: a. narav, b. vrste, c. briga, d. čini brige, e. dobra, f. pomagala.</div>
-</li>
-<li id="k1-a348"><div class="r"><span class="lb">(2)</span>njezino zanemarivanje, i njegove: a. mane, b. zla, c. uzroci, d. lijekovi.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a349"><div class="r"><span class="lb">γ)</span>svojstva, s obzirom na:</div>
-<ol class="d5">
-<li id="k1-a350"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb he">א.</span>um. Ondje:</div>
-<ol class="d6">
-<li id="k1-a351"><div class="r"><span class="lb">(1)</span>o znanju, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. nastojanju oko njega.</div>
-</li>
-<li id="k1-a352"><div class="r"><span class="lb">(2)</span>o neznanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a353"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb he">ב.</span>volju, u kojoj je:</div>
-<ol class="d6">
-<li id="k1-a354"><div class="r"><span class="lb">(1)</span>poniznost prema Bogu, i njezina: a. narav, b. razdioba, c. znakovi, d. dobra, e. pomagala.</div>
-</li>
-<li id="k1-a355"><div class="r"><span class="lb">(2)</span>oholost, i njezina: a. narav, b. uzroci, c. zla, d. lijekovi.</div>
-</li>
-</ol></li>
-<li id="k1-a356"><div class="r"><span class="lb he">ג.</span>čuvstva, gdje se raspravlja o:</div>
-<ol class="d6">
-<li id="k1-a357"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb">(1)</span>strahu Božjem i omalovažavanju Boga, napose o:</div>
-<ol class="d7">
-<li id="k1-a358"><div class="r"><span class="lb">(a)</span>strahu, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a359"><div class="r"><span class="lb">(b)</span>omalovažavanju Boga, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a360"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb">(2)</span>revnosti i mlakosti. Ovdje se raspravlja o:</div>
-<ol class="d7">
-<li id="k1-a361"><div class="r"><span class="lb">(a)</span>revnosti, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a362"><div class="r"><span class="lb">(b)</span>mlakosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a363"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb he">ד.</span>cijeloga čovjeka, u iskrenosti i licemjerju.</div>
-<ol class="d6">
-<li id="k1-a364"><div class="r"><span class="lb">(1)</span>Iskrenosti se predaje: a. narav, b. razdioba, c. znakovi, d. dobra, e. sredstva.</div>
-</li>
-<li id="k1-a365"><div class="r"><span class="lb">(2)</span>Licemjerja: a. narav, b. zla, c. uzroci, d. liječenje.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a366"><div class="r"><span class="lb">δ)</span>dijelovi, naime:</div>
-<ol class="d5">
-<li id="k1-a367"><div class="r"><span class="rf">(pogl. 9)</span><span class="lb he">א.</span>krepost i porok. Ovdje se pojavljuje:</div>
-<ol class="d6">
-<li id="k1-a368"><div class="r"><span class="lb">(1)</span>krepost, i njezina: a. narav, b. razdioba, c. znakovi, d. dobra, e. sredstva.</div>
-</li>
-<li id="k1-a369"><div class="r"><span class="lb">(2)</span>porok, i njegova: a. narav, b. zla, c. uzroci, d. lijekovi.</div>
-</li>
-</ol></li>
-<li id="k1-a370"><div class="r"><span class="lb he">ב.</span>svojstva kreposti, naime:</div>
-<ol class="d6">
-<li id="k1-a371"><div class="r"><span class="rf">(pogl. 10)</span><span class="lb">(1)</span>razboritost i nerazboritost. Ovdje se tumači:</div>
-<ol class="d7">
-<li id="k1-a372"><div class="r"><span class="lb">(a)</span>razboritost: a. narav, b. razdioba, c. dobra, d. sredstva.</div>
-</li>
-<li id="k1-a373"><div class="r"><span class="lb">(b)</span>nerazboritost: a. narav, b. znakovi, c. zla, d. uzroci, e. lijekovi.</div>
-</li>
-</ol></li>
-<li id="k1-a374"><div class="r"><span class="rf">(pogl. 11)</span><span class="lb">(2)</span>budnost i pospanost. Napose:</div>
-<ol class="d7">
-<li id="k1-a375"><div class="r"><span class="lb">(a)</span>budnost, i njezina: a. narav, b. razdioba, c. dobra, d. pomagala.</div>
-</li>
-<li id="k1-a376"><div class="r"><span class="lb">(b)</span>pospanost, i njezina: a. narav, b. zla, c. uzroci, d. lijekovi.</div>
-</li>
-</ol></li>
-<li id="k1-a377"><div class="r"><span class="lb">(3)</span>jakost; o njoj se raspravlja:</div>
-<ol class="d7">
-<li id="k1-a378"><div class="r"><span class="rf">(pogl. 12)</span><span class="lb">(a)</span>općenito. I ondje:</div>
-<ol class="d8">
-<li id="k1-a379"><div class="r"><span class="lb">(α)</span>o jakosti, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a380"><div class="r"><span class="lb">(β)</span>o slabosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a381"><div class="r"><span class="lb">(b)</span>posebno, naime o:</div>
-<ol class="d8">
-<li id="k1-a382"><div class="r"><span class="rf">(pogl. 13)</span><span class="lb">(α)</span>pouzdanju i bojažljivosti. Ovdje o:</div>
-<ol class="d9">
-<li id="k1-a383"><div class="r"><span class="lb">(A)</span>pouzdanju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</div>
-</li>
-<li id="k1-a384"><div class="r"><span class="lb">(B)</span>bojažljivosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a385"><div class="r"><span class="rf">(pogl. 14)</span><span class="lb">(β)</span>postojanosti i nestalnosti. Pojedinačno o:</div>
-<ol class="d9">
-<li id="k1-a386"><div class="r"><span class="lb">(A)</span>postojanosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</div>
-</li>
-<li id="k1-a387"><div class="r"><span class="lb">(B)</span>nestalnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a388"><div class="r"><span class="rf">(pogl. 15)</span><span class="lb">(γ)</span>strpljivosti i nestrpljivosti. Poimence o:</div>
-<ol class="d9">
-<li id="k1-a389"><div class="r"><span class="lb">(A)</span>strpljivosti, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a390"><div class="r"><span class="lb">(B)</span>nestrpljivosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a391"><div class="r"><span class="rf">(pogl. 16)</span><span class="lb">(4)</span>umjerenost i neumjerenost. Pojedinačno o:</div>
-<ol class="d7">
-<li id="k1-a392"><div class="r"><span class="lb">(a)</span>umjerenosti, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a393"><div class="r"><span class="lb">(b)</span>neumjerenosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a394"><div class="r"><span class="rf">(pogl. 17)</span><span class="lb">(5)</span>dobro i zlo djelovanje. Poimence:</div>
-<ol class="d7">
-<li id="k1-a395"><div class="r"><span class="lb">(a)</span>dobro, i njegova: a. narav, b. razdioba, c. dobra, d. način djelovanja.</div>
-</li>
-<li id="k1-a396"><div class="r"><span class="lb">(b)</span>zlo, odnosno grijeh, i njegova: a. narav, b. zla, c. uzroci, d. lijekovi.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a397"><div class="r"><span class="lb">b)</span>posebno, naime o:</div>
-<ol class="d4">
-<li id="k1-a398"><div class="r"><span class="lb">α)</span>religiji. Poimence o:</div>
-<ol class="d5">
-<li id="k1-a399"><div class="r"><span class="rf">(mor. teol., knj. 2, pogl. 1)</span><span class="lb he">א.</span>pobožnosti i bezbožnosti. Pojedinačno o:</div>
-<ol class="d6">
-<li id="k1-a400"><div class="r"><span class="lb">(1)</span>pobožnosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</div>
-</li>
-<li id="k1-a401"><div class="r"><span class="lb">(2)</span>bezbožnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a402"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb he">ב.</span>vjeri i nevjeri. Poimence o:</div>
-<ol class="d6">
-<li id="k1-a403"><div class="r"><span class="lb">(1)</span>vjeri, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a404"><div class="r"><span class="lb">(2)</span>nevjeri, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a405"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb he">ג.</span>ispovijedanju i zatajivanju vjere. Poimence o:</div>
-<ol class="d6">
-<li id="k1-a406"><div class="r"><span class="lb">(1)</span>ispovijedanju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. svojstvima.</div>
-</li>
-<li id="k1-a407"><div class="r"><span class="lb">(2)</span>zatajivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a408"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb he">ד.</span>ufanju i očaju. Poimence o:</div>
-<ol class="d6">
-<li id="k1-a409"><div class="r"><span class="lb">(1)</span>ufanju, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a410"><div class="r"><span class="lb">(2)</span>očaju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a411"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb he">ה.</span>ljubavi prema Bogu i mržnji na Boga. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a412"><div class="r"><span class="lb">(1)</span>o ljubavi, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a413"><div class="r"><span class="lb">(2)</span>o mržnji, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a414"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb he">ו.</span>slušanju i zanemarivanju božanske riječi. Poimence o:</div>
-<ol class="d6">
-<li id="k1-a415"><div class="r"><span class="lb">(1)</span>slušanju, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a416"><div class="r"><span class="lb">(2)</span>zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a417"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb he">ז.</span>molitvi i njezinu zanemarivanju. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a418"><div class="r"><span class="lb">(1)</span>o molitvi, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. načinu, e. pomagalima.</div>
-</li>
-<li id="k1-a419"><div class="r"><span class="lb">(2)</span>o zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a420"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb he">ח.</span>priznavanju i prikrivanju grijeha. Poimence:</div>
-<ol class="d6">
-<li id="k1-a421"><div class="r"><span class="lb">(1)</span>o priznavanju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. svojstvima, e. pomagalima.</div>
-</li>
-<li id="k1-a422"><div class="r"><span class="lb">(2)</span>o prikrivanju grijeha, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a423"><div class="r"><span class="rf">(pogl. 9)</span><span class="lb he">ט.</span>uporabi i zloupotrebi zavjeta. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a424"><div class="r"><span class="lb">(1)</span>o uporabi, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. načinu.</div>
-</li>
-<li id="k1-a425"><div class="r"><span class="lb">(2)</span>o zloupotrebi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a426"><div class="r"><span class="rf">(pogl. 10)</span><span class="lb he">י.</span>prisezi i krivokletstvu. Poimence:</div>
-<ol class="d6">
-<li id="k1-a427"><div class="r"><span class="lb">(1)</span>o prisezi, i njezinoj: a. naravi, b. razdiobi, c. uporabi.</div>
-</li>
-<li id="k1-a428"><div class="r"><span class="lb">(2)</span>o krivokletstvu, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a429"><div class="r"><span class="rf">(pogl. 11)</span><span class="lb he">כ.</span>uporabi i zloupotrebi ždrijeba. Poimence o:</div>
-<ol class="d6">
-<li id="k1-a430"><div class="r"><span class="lb">(1)</span>ždrijebu, i njegovoj: a. naravi, b. razdiobi, c. uporabi.</div>
-</li>
-<li id="k1-a431"><div class="r"><span class="lb">(2)</span>zloupotrebi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a432"><div class="r"><span class="rf">(pogl. 12)</span><span class="lb he">ל.</span>zajedništvu s Bogom i otuđenju od njega. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a433"><div class="r"><span class="lb">(1)</span>o zajedništvu, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a434"><div class="r"><span class="lb">(2)</span>o otuđenju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a435"><div class="r"><span class="rf">(pogl. 13)</span><span class="lb he">מ.</span>ustanovljenom bogoštovlju i praznovjerju. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a436"><div class="r"><span class="lb">(1)</span>o bogoštovlju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. vršenju.</div>
-</li>
-<li id="k1-a437"><div class="r"><span class="lb">(2)</span>o praznovjerju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a438"><div class="r"><span class="rf">(pogl. 14)</span><span class="lb he">נ.</span>uporabi i zloupotrebi ustanovljenoga bogoštovlja. Poimence:</div>
-<ol class="d6">
-<li id="k1-a439"><div class="r"><span class="lb">(1)</span>o uporabi, i njezinoj: a. naravi, b. razdiobi, c. dobrima.</div>
-</li>
-<li id="k1-a440"><div class="r"><span class="lb">(2)</span>o zloupotrebi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a441"><div class="r"><span class="rf">(pogl. 15)</span><span class="lb he">ס.</span>posvećivanju i oskvrnjivanju subote. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a442"><div class="r"><span class="lb">(1)</span>o posvećivanju, i njegovoj: a. naravi, b. razdiobi, c. posvećivanju, d. dobrima.</div>
-</li>
-<li id="k1-a443"><div class="r"><span class="lb">(2)</span>o oskvrnjivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a444"><div class="r"><span class="lb">β)</span>pravednosti i nepravdi prema bližnjemu. Poimence:</div>
-<ol class="d5">
-<li id="k1-a445"><div class="r"><span class="rf">(mor. teol., knj. 3, pogl. 1)</span><span class="lb he">א.</span>o pravednosti i nepravdi općenito. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a446"><div class="r"><span class="lb">(1)</span>o pravednosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima.</div>
-</li>
-<li id="k1-a447"><div class="r"><span class="lb">(2)</span>o nepravdi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a448"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb he">ב.</span>o ljubavi i zlonamjernosti prema bližnjemu. Poimence o:</div>
-<ol class="d6">
-<li id="k1-a449"><div class="r"><span class="lb">(1)</span>ljubavi, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</div>
-</li>
-<li id="k1-a450"><div class="r"><span class="lb">(2)</span>zlonamjernosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a451"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb he">ג.</span>o poštovanju i omalovažavanju bližnjega. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a452"><div class="r"><span class="lb">(1)</span>o poštovanju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. pomagalima.</div>
-</li>
-<li id="k1-a453"><div class="r"><span class="lb">(2)</span>o omalovažavanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a454"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb he">ד.</span>o čovječnosti i ubojstvu. Poimence:</div>
-<ol class="d6">
-<li id="k1-a455"><div class="r"><span class="lb">(1)</span>o čovječnosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. pomagalima.</div>
-</li>
-<li id="k1-a456"><div class="r"><span class="lb">(2)</span>o ubojstvu, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a457"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb he">ה.</span>o čistoći i bludnosti. Pojedinačno o:</div>
-<ol class="d6">
-<li id="k1-a458"><div class="r"><span class="lb">(1)</span>čistoći, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. pomagalima.</div>
-</li>
-<li id="k1-a459"><div class="r"><span class="lb">(2)</span>bludnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a460"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb he">ו.</span>o razmjenskoj pravednosti i krađi. Poimence:</div>
-<ol class="d6">
-<li id="k1-a461"><div class="r"><span class="lb">(1)</span>o pravednosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. pomagalima.</div>
-</li>
-<li id="k1-a462"><div class="r"><span class="lb">(2)</span>o krađi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a463"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb he">ז.</span>o istinoljubivosti i laži. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a464"><div class="r"><span class="lb">(1)</span>o istinoljubivosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</div>
-</li>
-<li id="k1-a465"><div class="r"><span class="lb">(2)</span>o laži, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a466"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb he">ח.</span>o zadovoljstvu i požudi. Poimence:</div>
-<ol class="d6">
-<li id="k1-a467"><div class="r"><span class="lb">(1)</span>o zadovoljstvu, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</div>
-</li>
-<li id="k1-a468"><div class="r"><span class="lb">(2)</span>o požudi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a469"><div class="r"><span class="lb">2.</span>asketskim stvarima, o vježbanju kreposti, odnosno o praksi pobožnosti i bezbožnosti, u četiri knjige. Naime:</div>
-<ol class="d3">
-<li id="k1-a470"><div class="r"><span class="lb">a)</span>općenito. Poimence:</div>
-<ol class="d4">
-<li id="k1-a471"><div class="r"><span class="rf">(asket. teol., knj. 1, pogl. 1)</span><span class="lb">α)</span>o naravi prakse pobožnosti i o tromosti. Pojedinačno:</div>
-<ol class="d5">
-<li id="k1-a472"><div class="r"><span class="lb he">א.</span>o praksi pobožnosti, i njezinoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a473"><div class="r"><span class="lb he">ב.</span>o praksi bezbožnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a474"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb">β)</span>o napretku u praksi pobožnosti i o zasićenosti. Pojedinačno:</div>
-<ol class="d5">
-<li id="k1-a475"><div class="r"><span class="lb he">א.</span>o napretku, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a476"><div class="r"><span class="lb he">ב.</span>o duhovnoj zasićenosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a477"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">γ)</span>o praksi bezbožnosti i njezinu odricanju. Pojedinačno:</div>
-<ol class="d5">
-<li id="k1-a478"><div class="r"><span class="lb he">א.</span>o praksi bezbožnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima.</div>
-</li>
-<li id="k1-a479"><div class="r"><span class="lb he">ב.</span>o odricanju od bezbožnosti.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a480"><div class="r"><span class="lb">b)</span>duhovno: o praksi pobožnosti:</div>
-<ol class="d4">
-<li id="k1-a481"><div class="r"><span class="lb">α)</span>prema Bogu. Ondje se raspravlja o:</div>
-<ol class="d5">
-<li id="k1-a482"><div class="r"><span class="rf">(asket. teol., knj. 2, pogl. 1)</span><span class="lb he">א.</span>priznavanju i odbacivanju Boga. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a483"><div class="r"><span class="lb">(1)</span>o priznavanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a484"><div class="r"><span class="lb">(2)</span>o odbacivanju Boga, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a485"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb he">ב.</span>traženju Boga i bijegu od njega. Pojedinačno o:</div>
-<ol class="d6">
-<li id="k1-a486"><div class="r"><span class="lb">(1)</span>traženju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. načinu i sredstvima.</div>
-</li>
-<li id="k1-a487"><div class="r"><span class="lb">(2)</span>bijegu od Boga, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a488"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb he">ג.</span>sviđanju i nesviđanju u Bogu. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a489"><div class="r"><span class="lb">(1)</span>o sviđanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a490"><div class="r"><span class="lb">(2)</span>o nesviđanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a491"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb he">ד.</span>hodu s Bogom i zastranjivanju od njega. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a492"><div class="r"><span class="lb">(1)</span>o hodu, i njegovoj: a. naravi, b. znakovima, c. dobrima, d. načinu, e. pomagalima.</div>
-</li>
-<li id="k1-a493"><div class="r"><span class="lb">(2)</span>o zastranjivanju od Boga, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a494"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb he">ה.</span>dobrohotnosti i zlohotnosti prema Bogu. Poimence o:</div>
-<ol class="d6">
-<li id="k1-a495"><div class="r"><span class="lb">(1)</span>dobrohotnosti, i njezinoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a496"><div class="r"><span class="lb">(2)</span>zlohotnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a497"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb he">ו.</span>privatnom bogoštovlju, u slavljenju Boga.</div>
-</li>
-<li id="k1-a498"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb he">ז.</span>javnom ili crkvenom bogoštovlju:</div>
-<ol class="d6">
-<li id="k1-a499"><div class="r"><span class="lb">(1)</span>općenito, i njegovim sastojcima.</div>
-</li>
-<li id="k1-a500"><div class="r"><span class="lb">(2)</span>posebno, s obzirom na sve njegove dužnosti.</div>
-</li>
-<li id="k1-a501"><div class="r"><span class="lb">(3)</span>najposebnije, s obzirom na: a. slušanje božanske riječi, b. molitve, c. pjevanje psalama, d. sakramente općenito, e. krštenje, f. Gospodnju večeru, g. milostinju.</div>
-</li>
-</ol></li>
-<li id="k1-a502"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb he">ח.</span>kućnom bogoštovlju i njegovu zanemarivanju. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a503"><div class="r"><span class="lb">(1)</span>o kućnom bogoštovlju, i njegovoj: a. naravi i sastojcima, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a504"><div class="r"><span class="lb">(2)</span>o zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a505"><div class="r"><span class="rf">(pogl. 9)</span><span class="lb he">ט.</span>svakodnevnom bogoštovlju i njegovu zanemarivanju. Pojedinačno:</div>
-<ol class="d6">
-<li id="k1-a506"><div class="r"><span class="lb">(1)</span>o bogoštovlju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a507"><div class="r"><span class="lb">(2)</span>o zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a508"><div class="r"><span class="rf">(pogl. 10)</span><span class="lb he">י.</span>bogoštovlju u postu, i njegovoj: a. naravi, b. dobrima, c. načinu.</div>
-</li>
-<li id="k1-a509"><div class="r"><span class="rf">(pogl. 11)</span><span class="lb he">כ.</span>euharistijskom bogoštovlju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a510"><div class="r"><span class="rf">(pogl. 12)</span><span class="lb he">ל.</span>ispitivanju samoga sebe i njegovu zanemarivanju. Pojedinačno o:</div>
-<ol class="d6">
-<li id="k1-a511"><div class="r"><span class="lb">(1)</span>ispitivanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a512"><div class="r"><span class="lb">(2)</span>zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a513"><div class="r"><span class="lb">β)</span>prema bližnjemu. Ondje o:</div>
-<ol class="d5">
-<li id="k1-a514"><div class="r"><span class="rf">(asket. teol., knj. 3, pogl. 1)</span><span class="lb he">א.</span>uporabi i zloupotrebi samoće. Poimence o:</div>
-<ol class="d6">
-<li id="k1-a515"><div class="r"><span class="lb">(1)</span>uporabi, i njezinoj: a. naravi, b. dobrima, c. načinu.</div>
-</li>
-<li id="k1-a516"><div class="r"><span class="lb">(2)</span>zloupotrebi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a517"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb he">ב.</span>pobožnom i bezbožnom ophođenju s bližnjim općenito. Pojedinačno o:</div>
-<ol class="d6">
-<li id="k1-a518"><div class="r"><span class="lb">(1)</span>pobožnom, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a519"><div class="r"><span class="lb">(2)</span>bezbožnom, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a520"><div class="r"><span class="lb he">ג.</span>posebno, o ophođenju u:</div>
-<ol class="d6">
-<li id="k1-a521"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">(1)</span>gozbama, i njihovoj:</div>
-<ol class="d7">
-<li id="k1-a522"><div class="r"><span class="lb">(a)</span>uporabi, i njezinoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a523"><div class="r"><span class="lb">(b)</span>zloupotrebi, s obzirom na: a. narav, b. zla, c. uzroke, d. lijekove.</div>
-</li>
-</ol></li>
-<li id="k1-a524"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb">(2)</span>trgovini:</div>
-<ol class="d7">
-<li id="k1-a525"><div class="r"><span class="lb">(a)</span>pravednoj, i njezinoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a526"><div class="r"><span class="lb">(b)</span>nepravednoj, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a527"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb">(3)</span>s nevoljnicima, tješenjem, te se o tješenju govori:</div>
-<ol class="d7">
-<li id="k1-a528"><div class="r"><span class="lb">(a)</span>vršenje, s obzirom na njegovu: a. narav, b. dobra, c. pomagala.</div>
-</li>
-<li id="k1-a529"><div class="r"><span class="lb">(b)</span>zanemarivanje, i njegova: a. narav, b. zla, c. uzroci, d. lijekovi.</div>
-</li>
-</ol></li>
-<li id="k1-a530"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb">(4)</span>s palima, njihovu ukoravanju i zajedništvu s njihovim grijesima. Pojedinačno:</div>
-<ol class="d7">
-<li id="k1-a531"><div class="r"><span class="lb">(a)</span>o ukoravanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a532"><div class="r"><span class="lb">(b)</span>o zajedništvu s grijesima, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a533"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb">(5)</span>s dobrima, ljubavlju i prijateljstvom. Toga se predaje: a. narav, b. dobra, c. pomagala.</div>
-</li>
-<li id="k1-a534"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb">(6)</span>sa zlima i neprijateljima, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a535"><div class="r"><span class="rf">(pogl. 9)</span><span class="lb">(7)</span>s nadređenima, podređenima i jednakima. Pojedinačno, među:</div>
-<ol class="d7">
-<li id="k1-a536"><div class="r"><span class="lb">(a)</span>jednakima.</div>
-</li>
-<li id="k1-a537"><div class="r"><span class="lb">(b)</span>nejednakima. U staležu:</div>
-<ol class="d8">
-<li id="k1-a538"><div class="r"><span class="lb">(α)</span>kućnom, gdje o dužnostima:</div>
-<ol class="d9">
-<li id="k1-a539"><div class="r"><span class="lb">(A)</span>muža prema ženi.</div>
-</li>
-<li id="k1-a540"><div class="r"><span class="lb">(B)</span>žene prema mužu.</div>
-</li>
-<li id="k1-a541"><div class="r"><span class="lb">(C)</span>roditelja prema djeci.</div>
-</li>
-<li id="k1-a542"><div class="r"><span class="lb">(D)</span>djece prema roditeljima.</div>
-</li>
-<li id="k1-a543"><div class="r"><span class="lb">(E)</span>gospodara prema slugama.</div>
-</li>
-<li id="k1-a544"><div class="r"><span class="lb">(F)</span>slugu prema gospodarima.</div>
-</li>
-</ol></li>
-<li id="k1-a545"><div class="r"><span class="lb">(β)</span>političkom. Ovdje se raspravlja o dužnostima:</div>
-<ol class="d9">
-<li id="k1-a546"><div class="r"><span class="lb">(A)</span>vlasti prema podanicima.</div>
-</li>
-<li id="k1-a547"><div class="r"><span class="lb">(B)</span>podanika prema vlasti.</div>
-</li>
-</ol></li>
-<li id="k1-a548"><div class="r"><span class="lb">(γ)</span>crkvenom, naime:</div>
-<ol class="d9">
-<li id="k1-a549"><div class="r"><span class="lb">(A)</span>pastira prema slušateljima.</div>
-</li>
-<li id="k1-a550"><div class="r"><span class="lb">(B)</span>prezbitera koji upravljaju.</div>
-</li>
-<li id="k1-a551"><div class="r"><span class="lb">(C)</span>slušatelja i podložnih. Tome se pridodaju: a. dobra ovoga ophođenja, b. pomagala.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a552"><div class="r"><span class="lb">γ)</span>prema nama samima, i to:</div>
-<ol class="d5">
-<li id="k1-a553"><div class="r"><span class="lb he">א.</span>u životu. O njegovim se dužnostima raspravlja:</div>
-<ol class="d6">
-<li id="k1-a554"><div class="r"><span class="lb">(1)</span>općenitije, s obzirom na njegovo:</div>
-<ol class="d7">
-<li id="k1-a555"><div class="r"><span class="rf">(asket. teol., knj. 4, pogl. 1)</span><span class="lb">(a)</span>zanimanje i dokolicu. Pojedinačno o:</div>
-<ol class="d8">
-<li id="k1-a556"><div class="r"><span class="lb">(α)</span>životnom zanimanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a557"><div class="r"><span class="lb">(β)</span>dokolici, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</div>
-</li>
-</ol></li>
-<li id="k1-a558"><div class="r"><span class="rf">(pogl. 2)</span><span class="lb">(b)</span>uzdržavanje, odnosno hrane:</div>
-<ol class="d8">
-<li id="k1-a559"><div class="r"><span class="lb">(α)</span>uporabu, i njezinu: a. narav, b. dobra, c. pomagala.</div>
-</li>
-<li id="k1-a560"><div class="r"><span class="lb">(β)</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</div>
-</li>
-</ol></li>
-<li id="k1-a561"><div class="r"><span class="rf">(pogl. 3)</span><span class="lb">(c)</span>zaštitu, odjećom:</div>
-<ol class="d8">
-<li id="k1-a562"><div class="r"><span class="lb">(α)</span>njezinu uporabu, i njezinu: a. narav, b. dobra, c. pomagala.</div>
-</li>
-<li id="k1-a563"><div class="r"><span class="lb">(β)</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</div>
-</li>
-</ol></li>
-<li id="k1-a564"><div class="r"><span class="rf">(pogl. 4)</span><span class="lb">(d)</span>okrepu, odnosno razonode:</div>
-<ol class="d8">
-<li id="k1-a565"><div class="r"><span class="lb">(α)</span>uporabu, i njezinu: a. narav, b. dobra.</div>
-</li>
-<li id="k1-a566"><div class="r"><span class="lb">(β)</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a567"><div class="r"><span class="lb">(2)</span>posebnije, s obzirom na stanje:</div>
-<ol class="d7">
-<li id="k1-a568"><div class="r"><span class="lb">(a)</span>sretno. Ondje o blagostanju:</div>
-<ol class="d8">
-<li id="k1-a569"><div class="r"><span class="rf">(pogl. 5)</span><span class="lb">(α)</span>općenito, s obzirom na njegovu:</div>
-<ol class="d9">
-<li id="k1-a570"><div class="r"><span class="lb">(A)</span>uporabu, i njezinu: a. narav, b. dobra, c. pomagala.</div>
-</li>
-<li id="k1-a571"><div class="r"><span class="lb">(B)</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</div>
-</li>
-</ol></li>
-<li id="k1-a572"><div class="r"><span class="lb">(β)</span>posebno, s obzirom na svijet i svjetovne stvari:</div>
-<ol class="d9">
-<li id="k1-a573"><div class="r"><span class="rf">(pogl. 6)</span><span class="lb">(A)</span>uporabu i zloupotrebu. Pojedinačno svijeta:</div>
-<ol class="d10">
-<li id="k1-a574"><div class="r"><span class="lb">[1]</span>uporabu, i njezinu: a. narav, b. dobra, c. pomagala.</div>
-</li>
-<li id="k1-a575"><div class="r"><span class="lb">[2]</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</div>
-</li>
-</ol></li>
-<li id="k1-a576"><div class="r"><span class="rf">(pogl. 7)</span><span class="lb">(B)</span>ispraznost ljudskih stvari, i njezinu: a. narav, b. uporabu.</div>
-</li>
-</ol></li>
-</ol></li>
-<li id="k1-a577"><div class="r"><span class="lb">(b)</span>nesretno, i njegovu:</div>
-<ol class="d8">
-<li id="k1-a578"><div class="r"><span class="rf">(pogl. 8)</span><span class="lb">(α)</span>narav, gdje o podnošenju križa, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-<li id="k1-a579"><div class="r"><span class="rf">(pogl. 9)</span><span class="lb">(β)</span>podrijetlo, iz kušnji, kojih se tumači:</div>
-<ol class="d9">
-<li id="k1-a580"><div class="r"><span class="lb">(A)</span>uporaba, i njezina: a. narav, b. utjeha, c. pomagala.</div>
-</li>
-<li id="k1-a581"><div class="r"><span class="lb">(B)</span>zloupotreba, i njezina: a. narav, b. zla, c. uzroci, d. lijekovi.</div>
-</li>
-</ol></li>
-<li id="k1-a582"><div class="r"><span class="lb">(γ)</span>vrste, gdje o križu:</div>
-<ol class="d9">
-<li id="k1-a583"><div class="r"><span class="rf">(pogl. 10)</span><span class="lb">(A)</span>tjelesnom, i njegovoj: a. naravi, b. utješnim razlozima, c. pomagalima.</div>
-</li>
-<li id="k1-a584"><div class="r"><span class="lb">(B)</span>duhovnom, naime o:</div>
-<ol class="d10">
-<li id="k1-a585"><div class="r"><span class="rf">(pogl. 11)</span><span class="lb">[1]</span>smetenim i melankoličnim strahovima, i njihovoj: a. naravi, b. uzrocima, c. lijekovima.</div>
-</li>
-<li id="k1-a586"><div class="r"><span class="rf">(pogl. 12)</span><span class="lb">[2]</span>hulnim napastima, i njihovoj: a. naravi, b. utjehama, c. liječenju ili pomagalima.</div>
-</li>
-<li id="k1-a587"><div class="r"><span class="rf">(pogl. 13)</span><span class="lb">[3]</span>duhovnoj napuštenosti, i njezinoj: a. naravi, b. liječenju, c. utjesi.</div>
-</li>
-<li id="k1-a588"><div class="r"><span class="rf">(pogl. 14)</span><span class="lb">[4]</span>dvojbama raznih vrsta. Njihovi su: a. opći lijekovi, b. vrste.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-<li id="k1-a589"><div class="r"><span class="rf">(pogl. 15)</span><span class="lb he">ב.</span>u smrti, gdje o umijeću dobre smrti, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</div>
-</li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol></li>
-</ol>
+<li><p id="k1-a209" class="o o0"><span class="ilab">I.</span>Trima uvodnim razmatranjima, o:</p>
+<ol class="d1"><li><p id="k1-a210" class="o o1"><span class="oref">(knj. 1, pogl. 1)</span><span class="ilab">A.</span>naravi teologije.</p>
+</li><li><p id="k1-a211" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab">B.</span>njezinu načelu, odnosno Pismu.</p>
+</li><li><p id="k1-a212" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab">C.</span>razdiobi na njezine dijelove.</p>
+</li></ol></li><li><p id="k1-a213" class="o o0"><span class="ilab">II.</span>Sustavom, u kojemu se tumači:</p>
+<ol class="d1"><li><p id="k1-a214" class="o o1"><span class="ilab">A.</span>Vjera, s obzirom na njezinu:</p>
+<ol class="d2"><li><p id="k1-a215" class="o o1"><span class="oref">(knj. 2, pogl. 1)</span><span class="ilab">1.</span>narav.</p>
+</li><li><p id="k1-a216" class="o o1"><span class="ilab">2.</span>prvotni predmet, Boga, s obzirom na njegovo:</p>
+<ol class="d3"><li><p id="k1-a217" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab">a)</span>postojanje i spoznaju.</p>
+</li><li><p id="k1-a218" class="o o1 tw2"><span class="oref">(pogl. 3)</span><span class="ilab">b)</span>nedokučivu bit, u neovisnosti, koja se spoznaje:</p>
+<ol class="d4"><li><p id="k1-a219" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab">α)</span>po Božjim imenima.</p>
+</li><li><p id="k1-a220" class="o o1"><span class="ilab">β)</span>po svojstvima, o kojima se raspravlja:</p>
+<ol class="d5"><li><p id="k1-a221" class="o o1"><span class="oref">(pogl. 5)</span><span class="ilab he">א.</span>općenito.</p>
+</li><li><p id="k1-a222" class="o o1"><span class="ilab he">ב.</span>posebno, s obzirom na svojstva:</p>
+<ol class="d6"><li><p id="k1-a223" class="o o1"><span class="ilab">(1)</span>izvorna, kojima se predočuje:</p>
+<ol class="d7"><li><p id="k1-a224" class="o o1"><span class="ilab">(a)</span>što je Bog, naime Duh od sebe; ovdje o:</p>
+<ol class="d8"><li><p id="k1-a225" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab">(α)</span>Božjoj duhovnosti i jednostavnosti.</p>
+</li><li><p id="k1-a226" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab">(β)</span>nepromjenjivosti.</p>
+</li></ol></li><li><p id="k1-a227" class="o o1"><span class="ilab">(b)</span>kolik je. Količinom:</p>
+<ol class="d8"><li><p id="k1-a228" class="o o1"><span class="oref">(pogl. 8)</span><span class="ilab">(α)</span>diskretnom; ovdje Božja jednost.</p>
+</li><li><p id="k1-a229" class="o o1"><span class="ilab">(β)</span>kontinuiranom, koja se promatra:</p>
+<ol class="d9"><li><p id="k1-a230" class="o o1"><span class="oref">(pogl. 9)</span><span class="ilab">(A)</span>apsolutno, u beskonačnosti.</p>
+</li><li><p id="k1-a231" class="o o1"><span class="ilab">(B)</span>relativno, s obzirom na:</p>
+<ol class="d10"><li><p id="k1-a232" class="o o1"><span class="oref">(pogl. 10)</span><span class="ilab">[1]</span>gdje, odnosno prisutnost; naziva se neizmjernost.</p>
+</li><li><p id="k1-a233" class="o o1"><span class="oref">(pogl. 11)</span><span class="ilab">[2]</span>trajanje; naziva se vječnost.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a234" class="o o1"><span class="ilab">(c)</span>kakav je Bog. Ovdje se tumači:</p>
+<ol class="d8"><li><p id="k1-a235" class="o o1"><span class="oref">(pogl. 12)</span><span class="ilab">(α)</span>Božji život i besmrtnost.</p>
+</li><li><p id="k1-a236" class="o o1"><span class="oref">(pogl. 13–14)</span><span class="ilab">(β)</span>njegov um. I ondje sveznanje. Uz to Božja istinitost i vjernost.</p>
+</li><li><p id="k1-a237" class="o o1"><span class="ilab">(γ)</span>volja. Njezini se tumače:</p>
+<ol class="d9"><li><p id="k1-a238" class="o o1"><span class="oref">(pogl. 15)</span><span class="ilab">(A)</span>činovi, među kojima su njegova čuvstva.</p>
+</li><li><p id="k1-a239" class="o o1"><span class="ilab">(B)</span>kreposti, po kojima se promatra kao:</p>
+<ol class="d10"><li><p id="k1-a240" class="o o1 tw2"><span class="oref">(pogl. 16)</span><span class="ilab">[1]</span>poželjan u sebi. Ovdje dobrota.</p>
+</li><li><p id="k1-a241" class="o o1"><span class="ilab">[2]</span>onaj koji sebe priopćuje, po čemu je:</p>
+<ol class="d11"><li><p id="k1-a242" class="o o1"><span class="oref">(pogl. 17)</span><span class="ilab">[a]</span>sklon svojima, u milosti, milosrđu, strpljivosti…</p>
+</li><li><p id="k1-a243" class="o o1"><span class="oref">(pogl. 18)</span><span class="ilab">[b]</span>onaj koji djeluje po pravilu: pravednost.</p>
+</li><li><p id="k1-a244" class="o o1 tw2"><span class="oref">(pogl. 19)</span><span class="ilab">[c]</span>čist u sebi; to je svetost.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a245" class="o o1 tw2"><span class="oref">(pogl. 20)</span><span class="ilab">(δ)</span>vlast i moć, odnosno svemoć.</p>
+</li></ol></li></ol></li><li><p id="k1-a246" class="o o1"><span class="ilab">(2)</span>izvedena, naime:</p>
+<ol class="d7"><li><p id="k1-a247" class="o o1"><span class="oref">(pogl. 21)</span><span class="ilab">(a)</span>svedostatnost i savršenost.</p>
+</li><li><p id="k1-a248" class="o o1"><span class="oref">(pogl. 22)</span><span class="ilab">(b)</span>veličanstvo i slava.</p>
+</li><li><p id="k1-a249" class="o o1"><span class="oref">(pogl. 23)</span><span class="ilab">(c)</span>blaženstvo.</p>
+</li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a250" class="o o1"><span class="ilab">c)</span>opstojnost. Ondje se raspravlja:</p>
+<ol class="d4"><li><p id="k1-a251" class="o o1"><span class="oref">(pogl. 24)</span><span class="ilab">α)</span>o Trojstvu osoba općenito.</p>
+</li><li><p id="k1-a252" class="o o1"><span class="ilab">β)</span>o osobama Trojstva:</p>
+<ol class="d5"><li><p id="k1-a253" class="o o1"><span class="oref">(pogl. 25)</span><span class="ilab he">א.</span>Ocu.</p>
+</li><li><p id="k1-a254" class="o o1"><span class="oref">(pogl. 26)</span><span class="ilab he">ב.</span>Sinu.</p>
+</li><li><p id="k1-a255" class="o o1"><span class="oref">(pogl. 27)</span><span class="ilab he">ג.</span>Duhu Svetom.</p>
+</li></ol></li></ol></li><li><p id="k1-a256" class="o o1"><span class="ilab">d)</span>djelotvornost, o kojoj se raspravlja:</p>
+<ol class="d4"><li><p id="k1-a257" class="o o1"><span class="ilab">α)</span>općenito.</p>
+</li><li><p id="k1-a258" class="o o1"><span class="ilab">β)</span>posebno, o Božjim djelovanjima:</p>
+<ol class="d5"><li><p id="k1-a259" class="o o1"><span class="ilab he">א.</span>unutarnjim, odnosno odlukama. Njihova se predočuje:</p>
+<ol class="d6"><li><p id="k1-a260" class="o o1"><span class="oref">(knj. 3, pogl. 1)</span><span class="ilab">(1)</span>opća narav.</p>
+</li><li><p id="k1-a261" class="o o1"><span class="ilab">(2)</span>dijelovi ili vrste, naime:</p>
+<ol class="d7"><li><p id="k1-a262" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab">–</span>predodređenje općenito.</p>
+<ol class="d8"><li><p id="k1-a263" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab">(α)</span>izabranje.</p>
+</li><li><p id="k1-a264" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab">(β)</span>odbacivanje.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a265" class="o o1"><span class="ilab he">ב.</span>vanjskim, među kojima je:</p>
+<ol class="d6"><li><p id="k1-a266" class="o o1"><span class="ilab">(1)</span>stvaranje. O njemu se bilježi:</p>
+<ol class="d7"><li><p id="k1-a267" class="o o1"><span class="oref">(pogl. 5)</span><span class="ilab">(a)</span>opće proizvođenje, odnosno narav.</p>
+</li><li><p id="k1-a268" class="o o1"><span class="ilab">(b)</span>ono što je proizvedeno, odnosno stvorenja: i to</p>
+<ol class="d8"><li><p id="k1-a269" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab">(α)</span>nerazumna: prvo, svijet, drugo, nebesa, 3. zemlja.</p>
+</li><li><p id="k1-a270" class="o o1"><span class="ilab">(β)</span>razumna, naime:</p>
+<ol class="d9"><li><p id="k1-a271" class="o o1"><span class="ilab">(A)</span>anđeli:</p>
+<ol class="d10"><li><p id="k1-a272" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab">[1]</span>dobri.</p>
+</li><li><p id="k1-a273" class="o o1"><span class="oref">(pogl. 8)</span><span class="ilab">[2]</span>zli.</p>
+</li></ol></li><li><p id="k1-a274" class="o o1"><span class="oref">(pogl. 9)</span><span class="ilab">(B)</span>ljudi, i njihovo: prvo, stvaranje, drugo, izvrsnost, u slici Božjoj.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a275" class="o o1"><span class="ilab">(2)</span>dvostruka providnost:</p>
+<ol class="d7"><li><p id="k1-a276" class="o o1"><span class="oref">(pogl. 10)</span><span class="ilab">(a)</span>fizička, odnosno opća.</p>
+</li><li><p id="k1-a277" class="o o1"><span class="oref">(pogl. 11)</span><span class="ilab">(b)</span>etička, odnosno posebna, s obzirom na čovjeka u njegovu trostrukom stanju:</p>
+<ol class="d8"><li><p id="k1-a278" class="o o1"><span class="oref">(pogl. 12)</span><span class="ilab">(α)</span>naravi; ondje savez djela.</p>
+</li><li><p id="k1-a279" class="o o1"><span class="ilab">(β)</span>grijeha; ondje se bilježi:</p>
+<ol class="d9"><li><p id="k1-a280" class="o o1"><span class="oref">(knj. 4, pogl. 1)</span><span class="ilab">(A)</span>kršenje saveza djela.</p>
+</li><li><p id="k1-a281" class="o o1"><span class="ilab">(B)</span>posljedice kršenja, naime:</p>
+<ol class="d10"><li><p id="k1-a282" class="o o1 tw2"><span class="oref">(pogl. 2–3)</span><span class="ilab">[1]</span>grijeh: α. istočni, β. osobni.</p>
+</li><li><p id="k1-a283" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab">[2]</span>kazna i stanje grijeha.</p>
+</li></ol></li></ol></li><li><p id="k1-a284" class="o o1"><span class="ilab">(γ)</span>milosti; ondje se raspravlja:</p>
+<ol class="d9"><li><p id="k1-a285" class="o o1"><span class="ilab">(A)</span>o otkupljenju i njegovoj:</p>
+<ol class="d10"><li><p id="k1-a286" class="o o1"><span class="oref">(knj. 5, pogl. 1)</span><span class="ilab">[1]</span>normi, u savezu milosti.</p>
+</li><li><p id="k1-a287" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab">[2]</span>pribavitelju, Kristu, s obzirom na njegova:</p>
+<ol class="d11"><li><p id="k1-a288" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab">[a]</span>imena.</p>
+</li><li><p id="k1-a289" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab">[b]</span>osobu.</p>
+</li><li><p id="k1-a290" class="o o1"><span class="ilab">[c]</span>službu, kod koje valja držati:</p>
+<ol class="d12"><li><p id="k1-a291" class="o o1"><span class="oref">(pogl. 5)</span><span class="ilab">[α]</span>trojstvenost.</p>
+</li><li><p id="k1-a292" class="o o1"><span class="ilab">[β]</span>trostruko vršenje:</p>
+<ol class="d13"><li><p id="k1-a293" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab">[A]</span>proročko.</p>
+</li><li><p id="k1-a294" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab">[B]</span>svećeničko.</p>
+</li><li><p id="k1-a295" class="o o1"><span class="oref">(pogl. 8)</span><span class="ilab">[C]</span>kraljevsko.</p>
+</li></ol></li></ol></li><li><p id="k1-a296" class="o o1"><span class="ilab">[d]</span>dvostruko stanje:</p>
+<ol class="d12"><li><p id="k1-a297" class="o o1"><span class="ilab">[α]</span>poniženja, o kojemu se izlaže:</p>
+<ol class="d13"><li><p id="k1-a298" class="o o1"><span class="oref">(pogl. 9)</span><span class="ilab">[A]</span>opća narav.</p>
+</li><li><p id="k1-a299" class="o o1"><span class="ilab">[B]</span>četiri stupnja:</p>
+<ol class="d14"><li><p id="k1-a300" class="o o1"><span class="oref">(pogl. 10)</span><span class="ilab">i.</span>utjelovljenje.</p>
+</li><li><p id="k1-a301" class="o o1"><span class="oref">(pogl. 11)</span><span class="ilab">ii.</span>život.</p>
+</li><li><p id="k1-a302" class="o o1"><span class="oref">(pogl. 12)</span><span class="ilab">iii.</span>smrt.</p>
+</li><li><p id="k1-a303" class="o o1"><span class="oref">(pogl. 13)</span><span class="ilab">iv.</span>silazak.</p>
+</li></ol></li></ol></li><li><p id="k1-a304" class="o o1"><span class="ilab">[β]</span>uzvišenja; o njemu se izlaže:</p>
+<ol class="d13"><li><p id="k1-a305" class="o o1"><span class="oref">(pogl. 14)</span><span class="ilab">[A]</span>narav općenito.</p>
+</li><li><p id="k1-a306" class="o o1"><span class="ilab">[B]</span>stupnjevi:</p>
+<ol class="d14"><li><p id="k1-a307" class="o o1"><span class="oref">(pogl. 15)</span><span class="ilab">i.</span>uskrsnuće.</p>
+</li><li><p id="k1-a308" class="o o1"><span class="oref">(pogl. 16)</span><span class="ilab">ii.</span>uzašašće.</p>
+</li><li><p id="k1-a309" class="o o1"><span class="oref">(pogl. 17)</span><span class="ilab">iii.</span>sjedenje zdesna.</p>
+</li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a310" class="o o1"><span class="oref">(pogl. 18)</span><span class="ilab">[3]</span>pribavljanju, odnosno otkupljenju.</p>
+</li></ol></li><li><p id="k1-a311" class="o o1"><span class="ilab">(B)</span>o primjeni otkupljenja i njezinoj:</p>
+<ol class="d10"><li><p id="k1-a312" class="o o1"><span class="oref">(knj. 6, pogl. 1)</span><span class="ilab">[1]</span>naravi općenito.</p>
+</li><li><p id="k1-a313" class="o o1"><span class="ilab">[2]</span>činovima:</p>
+<ol class="d11"><li><p id="k1-a314" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab">[a]</span>pozivu.</p>
+</li><li><p id="k1-a315" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab">[b]</span>novorođenju.</p>
+</li><li><p id="k1-a316" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab">[c]</span>obraćenju.</p>
+</li></ol></li><li><p id="k1-a317" class="o o1"><span class="oref">(pogl. 5)</span><span class="ilab">[3]</span>temelju, sjedinjenju s Kristom.</p>
+</li><li><p id="k1-a318" class="o o1"><span class="ilab">[4]</span>primijenjenim dobročinstvima:</p>
+<ol class="d11"><li><p id="k1-a319" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab">[a]</span>opravdanju.</p>
+</li><li><p id="k1-a320" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab">[b]</span>posinjenju.</p>
+</li><li><p id="k1-a321" class="o o1"><span class="oref">(pogl. 8)</span><span class="ilab">[c]</span>posvećenju.</p>
+</li><li><p id="k1-a322" class="o o1"><span class="oref">(pogl. 9)</span><span class="ilab">[d]</span>proslavljenju.</p>
+</li></ol></li><li><p id="k1-a323" class="o o1"><span class="oref">(knj. 7, pogl. 1)</span><span class="ilab">[5]</span>subjektu, Crkvi.</p>
+</li><li><p id="k1-a324" class="o o1"><span class="ilab">[6]</span>sredstvima primjene, naime:</p>
+<ol class="d11"><li><p id="k1-a325" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab">[a]</span>službi riječi.</p>
+</li><li><p id="k1-a326" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab">[b]</span>sakramentima.</p>
+<ol class="d12"><li><p id="k1-a327" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab">[α]</span>duhovnoga rađanja.</p>
+</li><li><p id="k1-a328" class="o o1"><span class="oref">(pogl. 5)</span><span class="ilab">[β]</span>hranjenja.</p>
+</li></ol></li><li><p id="k1-a329" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab">[c]</span>crkvenoj stezi.</p>
+</li><li><p id="k1-a330" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab">[d]</span>upravljanju Crkvom.</p>
+</li></ol></li><li><p id="k1-a331" class="o o1"><span class="ilab">[7]</span>različitoj rasporedbi, naime:</p>
+<ol class="d11"><li><p id="k1-a332" class="o o1"><span class="oref">(knj. 8, pogl. 1)</span><span class="ilab">[a]</span>pod patrijarsima.</p>
+</li><li><p id="k1-a333" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab">[b]</span>pod Mojsijem.</p>
+</li><li><p id="k1-a334" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab">[c]</span>pod Kristom.</p>
+</li><li><p id="k1-a335" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab">[d]</span>pod vječnošću.</p>
+</li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a336" class="o o1"><span class="ilab">B.</span>Obdržavanje, koje se bavi:</p>
+<ol class="d2"><li><p id="k1-a337" class="o o1"><span class="ilab">1.</span>moralnim stvarima, o krepostima i njima suprotnim porocima, u tri knjige, naime:</p>
+<ol class="d3"><li><p id="k1-a338" class="o o1"><span class="ilab">a)</span>općenito o obdržavanju vjere, kojemu se tumači:</p>
+<ol class="d4"><li><p id="k1-a339" class="o o1"><span class="oref">(mor. teol., knj. 1, pogl. 1)</span><span class="ilab">α)</span>narav, s obzirom na:</p>
+<ol class="d5"><li><p id="k1-a340" class="o o1"><span class="ilab he">א.</span>poslušnost, i njezinu: a. definiciju, b. razdiobu, c. svojstva, d. znakove, e. nastojanje oko nje, gdje valja držati njezin izvor, dobra, pomagala.</p>
+</li><li><p id="k1-a341" class="o o1"><span class="ilab he">ב.</span>neposlušnost, i njezinu: a. narav i čine, b. zla, c. liječenje, koje ima d. uzroke i e. lijekove.</p>
+</li></ol></li><li><p id="k1-a342" class="o o1"><span class="ilab">β)</span>dvostruka norma:</p>
+<ol class="d5"><li><p id="k1-a343" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab he">א.</span>prvotna, zakon Božji, i njegova:</p>
+<ol class="d6"><li><p id="k1-a344" class="o o1"><span class="ilab">(1)</span>uporaba, i ovdje njezina: a. narav, b. razdioba, c. obveza, d. nastojanje oko nje, e. čini, f. dobra i g. svojstva.</p>
+</li><li><p id="k1-a345" class="o o1"><span class="ilab">(2)</span>zanemarivanje, i njegova: a. narav, b. zla, c. uzroci, d. lijekovi.</p>
+</li></ol></li><li><p id="k1-a346" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab he">ב.</span>drugotna, savjest, i:</p>
+<ol class="d6"><li><p id="k1-a347" class="o o1"><span class="ilab">(1)</span>briga za nju, i njezina: a. narav, b. vrste, c. briga, d. čini brige, e. dobra, f. pomagala.</p>
+</li><li><p id="k1-a348" class="o o1"><span class="ilab">(2)</span>njezino zanemarivanje, i njegove: a. mane, b. zla, c. uzroci, d. lijekovi.</p>
+</li></ol></li></ol></li><li><p id="k1-a349" class="o o1"><span class="ilab">γ)</span>svojstva, s obzirom na:</p>
+<ol class="d5"><li><p id="k1-a350" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab he">א.</span>um. Ondje:</p>
+<ol class="d6"><li><p id="k1-a351" class="o o1"><span class="ilab">(1)</span>o znanju, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. nastojanju oko njega.</p>
+</li><li><p id="k1-a352" class="o o1"><span class="ilab">(2)</span>o neznanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a353" class="o o1"><span class="oref">(pogl. 5)</span><span class="ilab he">ב.</span>volju, u kojoj je:</p>
+<ol class="d6"><li><p id="k1-a354" class="o o1"><span class="ilab">(1)</span>poniznost prema Bogu, i njezina: a. narav, b. razdioba, c. znakovi, d. dobra, e. pomagala.</p>
+</li><li><p id="k1-a355" class="o o1"><span class="ilab">(2)</span>oholost, i njezina: a. narav, b. uzroci, c. zla, d. lijekovi.</p>
+</li></ol></li><li><p id="k1-a356" class="o o1"><span class="ilab he">ג.</span>čuvstva, gdje se raspravlja o:</p>
+<ol class="d6"><li><p id="k1-a357" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab">(1)</span>strahu Božjem i omalovažavanju Boga, napose o:</p>
+<ol class="d7"><li><p id="k1-a358" class="o o1"><span class="ilab">(a)</span>strahu, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a359" class="o o1"><span class="ilab">(b)</span>omalovažavanju Boga, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a360" class="o o1 tw2"><span class="oref">(pogl. 7)</span><span class="ilab">(2)</span>revnosti i mlakosti. Ovdje se raspravlja o:</p>
+<ol class="d7"><li><p id="k1-a361" class="o o1"><span class="ilab">(a)</span>revnosti, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a362" class="o o1"><span class="ilab">(b)</span>mlakosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li></ol></li><li><p id="k1-a363" class="o o1 tw2"><span class="oref">(pogl. 8)</span><span class="ilab he">ד.</span>cijeloga čovjeka, u iskrenosti i licemjerju.</p>
+<ol class="d6"><li><p id="k1-a364" class="o o1"><span class="ilab">(1)</span>Iskrenosti se predaje: a. narav, b. razdioba, c. znakovi, d. dobra, e. sredstva.</p>
+</li><li><p id="k1-a365" class="o o1"><span class="ilab">(2)</span>Licemjerja: a. narav, b. zla, c. uzroci, d. liječenje.</p>
+</li></ol></li></ol></li><li><p id="k1-a366" class="o o1"><span class="ilab">δ)</span>dijelovi, naime:</p>
+<ol class="d5"><li><p id="k1-a367" class="o o1 tw2"><span class="oref">(pogl. 9)</span><span class="ilab he">א.</span>krepost i porok. Ovdje se pojavljuje:</p>
+<ol class="d6"><li><p id="k1-a368" class="o o1"><span class="ilab">(1)</span>krepost, i njezina: a. narav, b. razdioba, c. znakovi, d. dobra, e. sredstva.</p>
+</li><li><p id="k1-a369" class="o o1"><span class="ilab">(2)</span>porok, i njegova: a. narav, b. zla, c. uzroci, d. lijekovi.</p>
+</li></ol></li><li><p id="k1-a370" class="o o1"><span class="ilab he">ב.</span>svojstva kreposti, naime:</p>
+<ol class="d6"><li><p id="k1-a371" class="o o1 tw2"><span class="oref">(pogl. 10)</span><span class="ilab">(1)</span>razboritost i nerazboritost. Ovdje se tumači:</p>
+<ol class="d7"><li><p id="k1-a372" class="o o1"><span class="ilab">(a)</span>razboritost: a. narav, b. razdioba, c. dobra, d. sredstva.</p>
+</li><li><p id="k1-a373" class="o o1"><span class="ilab">(b)</span>nerazboritost: a. narav, b. znakovi, c. zla, d. uzroci, e. lijekovi.</p>
+</li></ol></li><li><p id="k1-a374" class="o o1"><span class="oref">(pogl. 11)</span><span class="ilab">(2)</span>budnost i pospanost. Napose:</p>
+<ol class="d7"><li><p id="k1-a375" class="o o1"><span class="ilab">(a)</span>budnost, i njezina: a. narav, b. razdioba, c. dobra, d. pomagala.</p>
+</li><li><p id="k1-a376" class="o o1"><span class="ilab">(b)</span>pospanost, i njezina: a. narav, b. zla, c. uzroci, d. lijekovi.</p>
+</li></ol></li><li><p id="k1-a377" class="o o1"><span class="ilab">(3)</span>jakost; o njoj se raspravlja:</p>
+<ol class="d7"><li><p id="k1-a378" class="o o1"><span class="oref">(pogl. 12)</span><span class="ilab">(a)</span>općenito. I ondje:</p>
+<ol class="d8"><li><p id="k1-a379" class="o o1"><span class="ilab">(α)</span>o jakosti, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a380" class="o o1"><span class="ilab">(β)</span>o slabosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a381" class="o o1"><span class="ilab">(b)</span>posebno, naime o:</p>
+<ol class="d8"><li><p id="k1-a382" class="o o1 tw2"><span class="oref">(pogl. 13)</span><span class="ilab">(α)</span>pouzdanju i bojažljivosti. Ovdje o:</p>
+<ol class="d9"><li><p id="k1-a383" class="o o1"><span class="ilab">(A)</span>pouzdanju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</p>
+</li><li><p id="k1-a384" class="o o1"><span class="ilab">(B)</span>bojažljivosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a385" class="o o1 tw2"><span class="oref">(pogl. 14)</span><span class="ilab">(β)</span>postojanosti i nestalnosti. Pojedinačno o:</p>
+<ol class="d9"><li><p id="k1-a386" class="o o1"><span class="ilab">(A)</span>postojanosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</p>
+</li><li><p id="k1-a387" class="o o1"><span class="ilab">(B)</span>nestalnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a388" class="o o1 tw2"><span class="oref">(pogl. 15)</span><span class="ilab">(γ)</span>strpljivosti i nestrpljivosti. Poimence o:</p>
+<ol class="d9"><li><p id="k1-a389" class="o o1"><span class="ilab">(A)</span>strpljivosti, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a390" class="o o1"><span class="ilab">(B)</span>nestrpljivosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li></ol></li></ol></li><li><p id="k1-a391" class="o o1"><span class="oref">(pogl. 16)</span><span class="ilab">(4)</span>umjerenost i neumjerenost. Pojedinačno o:</p>
+<ol class="d7"><li><p id="k1-a392" class="o o1"><span class="ilab">(a)</span>umjerenosti, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a393" class="o o1"><span class="ilab">(b)</span>neumjerenosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a394" class="o o1"><span class="oref">(pogl. 17)</span><span class="ilab">(5)</span>dobro i zlo djelovanje. Poimence:</p>
+<ol class="d7"><li><p id="k1-a395" class="o o1"><span class="ilab">(a)</span>dobro, i njegova: a. narav, b. razdioba, c. dobra, d. način djelovanja.</p>
+</li><li><p id="k1-a396" class="o o1"><span class="ilab">(b)</span>zlo, odnosno grijeh, i njegova: a. narav, b. zla, c. uzroci, d. lijekovi.</p>
+</li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a397" class="o o1"><span class="ilab">b)</span>posebno, naime o:</p>
+<ol class="d4"><li><p id="k1-a398" class="o o1"><span class="ilab">α)</span>religiji. Poimence o:</p>
+<ol class="d5"><li><p id="k1-a399" class="o o1"><span class="oref">(mor. teol., knj. 2, pogl. 1)</span><span class="ilab he">א.</span>pobožnosti i bezbožnosti. Pojedinačno o:</p>
+<ol class="d6"><li><p id="k1-a400" class="o o1"><span class="ilab">(1)</span>pobožnosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</p>
+</li><li><p id="k1-a401" class="o o1"><span class="ilab">(2)</span>bezbožnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a402" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab he">ב.</span>vjeri i nevjeri. Poimence o:</p>
+<ol class="d6"><li><p id="k1-a403" class="o o1"><span class="ilab">(1)</span>vjeri, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a404" class="o o1"><span class="ilab">(2)</span>nevjeri, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a405" class="o o1 tw2"><span class="oref">(pogl. 3)</span><span class="ilab he">ג.</span>ispovijedanju i zatajivanju vjere. Poimence o:</p>
+<ol class="d6"><li><p id="k1-a406" class="o o1"><span class="ilab">(1)</span>ispovijedanju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. svojstvima.</p>
+</li><li><p id="k1-a407" class="o o1"><span class="ilab">(2)</span>zatajivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a408" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab he">ד.</span>ufanju i očaju. Poimence o:</p>
+<ol class="d6"><li><p id="k1-a409" class="o o1"><span class="ilab">(1)</span>ufanju, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a410" class="o o1"><span class="ilab">(2)</span>očaju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a411" class="o o1"><span class="oref">(pogl. 5)</span><span class="ilab he">ה.</span>ljubavi prema Bogu i mržnji na Boga. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a412" class="o o1"><span class="ilab">(1)</span>o ljubavi, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a413" class="o o1"><span class="ilab">(2)</span>o mržnji, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a414" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab he">ו.</span>slušanju i zanemarivanju božanske riječi. Poimence o:</p>
+<ol class="d6"><li><p id="k1-a415" class="o o1"><span class="ilab">(1)</span>slušanju, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a416" class="o o1"><span class="ilab">(2)</span>zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a417" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab he">ז.</span>molitvi i njezinu zanemarivanju. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a418" class="o o1"><span class="ilab">(1)</span>o molitvi, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. načinu, e. pomagalima.</p>
+</li><li><p id="k1-a419" class="o o1"><span class="ilab">(2)</span>o zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a420" class="o o1"><span class="oref">(pogl. 8)</span><span class="ilab he">ח.</span>priznavanju i prikrivanju grijeha. Poimence:</p>
+<ol class="d6"><li><p id="k1-a421" class="o o1"><span class="ilab">(1)</span>o priznavanju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. svojstvima, e. pomagalima.</p>
+</li><li><p id="k1-a422" class="o o1"><span class="ilab">(2)</span>o prikrivanju grijeha, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a423" class="o o1"><span class="oref">(pogl. 9)</span><span class="ilab he">ט.</span>uporabi i zloupotrebi zavjeta. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a424" class="o o1"><span class="ilab">(1)</span>o uporabi, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. načinu.</p>
+</li><li><p id="k1-a425" class="o o1"><span class="ilab">(2)</span>o zloupotrebi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a426" class="o o1"><span class="oref">(pogl. 10)</span><span class="ilab he">י.</span>prisezi i krivokletstvu. Poimence:</p>
+<ol class="d6"><li><p id="k1-a427" class="o o1"><span class="ilab">(1)</span>o prisezi, i njezinoj: a. naravi, b. razdiobi, c. uporabi.</p>
+</li><li><p id="k1-a428" class="o o1"><span class="ilab">(2)</span>o krivokletstvu, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a429" class="o o1 tw2"><span class="oref">(pogl. 11)</span><span class="ilab he">כ.</span>uporabi i zloupotrebi ždrijeba. Poimence o:</p>
+<ol class="d6"><li><p id="k1-a430" class="o o1"><span class="ilab">(1)</span>ždrijebu, i njegovoj: a. naravi, b. razdiobi, c. uporabi.</p>
+</li><li><p id="k1-a431" class="o o1"><span class="ilab">(2)</span>zloupotrebi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a432" class="o o1"><span class="oref">(pogl. 12)</span><span class="ilab he">ל.</span>zajedništvu s Bogom i otuđenju od njega. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a433" class="o o1"><span class="ilab">(1)</span>o zajedništvu, i njegovoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a434" class="o o1"><span class="ilab">(2)</span>o otuđenju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a435" class="o o1"><span class="oref">(pogl. 13)</span><span class="ilab he">מ.</span>ustanovljenom bogoštovlju i praznovjerju. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a436" class="o o1"><span class="ilab">(1)</span>o bogoštovlju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. vršenju.</p>
+</li><li><p id="k1-a437" class="o o1"><span class="ilab">(2)</span>o praznovjerju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a438" class="o o1"><span class="oref">(pogl. 14)</span><span class="ilab he">נ.</span>uporabi i zloupotrebi ustanovljenoga bogoštovlja. Poimence:</p>
+<ol class="d6"><li><p id="k1-a439" class="o o1"><span class="ilab">(1)</span>o uporabi, i njezinoj: a. naravi, b. razdiobi, c. dobrima.</p>
+</li><li><p id="k1-a440" class="o o1"><span class="ilab">(2)</span>o zloupotrebi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a441" class="o o1"><span class="oref">(pogl. 15)</span><span class="ilab he">ס.</span>posvećivanju i oskvrnjivanju subote. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a442" class="o o1 tw1"><span class="ilab">(1)</span>o posvećivanju, i njegovoj: a. naravi, b. razdiobi, c. posvećivanju, d. dobrima.</p>
+</li><li><p id="k1-a443" class="o o1"><span class="ilab">(2)</span>o oskvrnjivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li></ol></li><li><p id="k1-a444" class="o o1"><span class="ilab">β)</span>pravednosti i nepravdi prema bližnjemu. Poimence:</p>
+<ol class="d5"><li><p id="k1-a445" class="o o1"><span class="oref">(mor. teol., knj. 3, pogl. 1)</span><span class="ilab he">א.</span>o pravednosti i nepravdi općenito. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a446" class="o o1"><span class="ilab">(1)</span>o pravednosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima.</p>
+</li><li><p id="k1-a447" class="o o1"><span class="ilab">(2)</span>o nepravdi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a448" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab he">ב.</span>o ljubavi i zlonamjernosti prema bližnjemu. Poimence o:</p>
+<ol class="d6"><li><p id="k1-a449" class="o o1"><span class="ilab">(1)</span>ljubavi, i njezinoj: a. naravi, b. razdiobi, c. znakovima, d. dobrima, e. sredstvima.</p>
+</li><li><p id="k1-a450" class="o o1"><span class="ilab">(2)</span>zlonamjernosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a451" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab he">ג.</span>o poštovanju i omalovažavanju bližnjega. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a452" class="o o1"><span class="ilab">(1)</span>o poštovanju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. pomagalima.</p>
+</li><li><p id="k1-a453" class="o o1"><span class="ilab">(2)</span>o omalovažavanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a454" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab he">ד.</span>o čovječnosti i ubojstvu. Poimence:</p>
+<ol class="d6"><li><p id="k1-a455" class="o o1"><span class="ilab">(1)</span>o čovječnosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. pomagalima.</p>
+</li><li><p id="k1-a456" class="o o1"><span class="ilab">(2)</span>o ubojstvu, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a457" class="o o1 tw2"><span class="oref">(pogl. 5)</span><span class="ilab he">ה.</span>o čistoći i bludnosti. Pojedinačno o:</p>
+<ol class="d6"><li><p id="k1-a458" class="o o1"><span class="ilab">(1)</span>čistoći, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. pomagalima.</p>
+</li><li><p id="k1-a459" class="o o1"><span class="ilab">(2)</span>bludnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a460" class="o o1 tw2"><span class="oref">(pogl. 6)</span><span class="ilab he">ו.</span>o razmjenskoj pravednosti i krađi. Poimence:</p>
+<ol class="d6"><li><p id="k1-a461" class="o o1"><span class="ilab">(1)</span>o pravednosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. pomagalima.</p>
+</li><li><p id="k1-a462" class="o o1"><span class="ilab">(2)</span>o krađi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a463" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab he">ז.</span>o istinoljubivosti i laži. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a464" class="o o1"><span class="ilab">(1)</span>o istinoljubivosti, i njezinoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</p>
+</li><li><p id="k1-a465" class="o o1"><span class="ilab">(2)</span>o laži, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a466" class="o o1"><span class="oref">(pogl. 8)</span><span class="ilab he">ח.</span>o zadovoljstvu i požudi. Poimence:</p>
+<ol class="d6"><li><p id="k1-a467" class="o o1"><span class="ilab">(1)</span>o zadovoljstvu, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. sredstvima.</p>
+</li><li><p id="k1-a468" class="o o1"><span class="ilab">(2)</span>o požudi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a469" class="o o1"><span class="ilab">2.</span>asketskim stvarima, o vježbanju kreposti, odnosno o praksi pobožnosti i bezbožnosti, u četiri knjige. Naime:</p>
+<ol class="d3"><li><p id="k1-a470" class="o o1"><span class="ilab">a)</span>općenito. Poimence:</p>
+<ol class="d4"><li><p id="k1-a471" class="o o1"><span class="oref">(asket. teol., knj. 1, pogl. 1)</span><span class="ilab">α)</span>o naravi prakse pobožnosti i o tromosti. Pojedinačno:</p>
+<ol class="d5"><li><p id="k1-a472" class="o o1"><span class="ilab he">א.</span>o praksi pobožnosti, i njezinoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a473" class="o o1"><span class="ilab he">ב.</span>o praksi bezbožnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a474" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab">β)</span>o napretku u praksi pobožnosti i o zasićenosti. Pojedinačno:</p>
+<ol class="d5"><li><p id="k1-a475" class="o o1"><span class="ilab he">א.</span>o napretku, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a476" class="o o1"><span class="ilab he">ב.</span>o duhovnoj zasićenosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a477" class="o o1 tw2"><span class="oref">(pogl. 3)</span><span class="ilab">γ)</span>o praksi bezbožnosti i njezinu odricanju. Pojedinačno:</p>
+<ol class="d5"><li><p id="k1-a478" class="o o1"><span class="ilab he">א.</span>o praksi bezbožnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima.</p>
+</li><li><p id="k1-a479" class="o o1"><span class="ilab he">ב.</span>o odricanju od bezbožnosti.</p>
+</li></ol></li></ol></li><li><p id="k1-a480" class="o o1"><span class="ilab">b)</span>duhovno: o praksi pobožnosti:</p>
+<ol class="d4"><li><p id="k1-a481" class="o o1"><span class="ilab">α)</span>prema Bogu. Ondje se raspravlja o:</p>
+<ol class="d5"><li><p id="k1-a482" class="o o1"><span class="oref">(asket. teol., knj. 2, pogl. 1)</span><span class="ilab he">א.</span>priznavanju i odbacivanju Boga. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a483" class="o o1"><span class="ilab">(1)</span>o priznavanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a484" class="o o1"><span class="ilab">(2)</span>o odbacivanju Boga, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a485" class="o o1 tw2"><span class="oref">(pogl. 2)</span><span class="ilab he">ב.</span>traženju Boga i bijegu od njega. Pojedinačno o:</p>
+<ol class="d6"><li><p id="k1-a486" class="o o1"><span class="ilab">(1)</span>traženju, i njegovoj: a. naravi, b. razdiobi, c. dobrima, d. načinu i sredstvima.</p>
+</li><li><p id="k1-a487" class="o o1"><span class="ilab">(2)</span>bijegu od Boga, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a488" class="o o1 tw2"><span class="oref">(pogl. 3)</span><span class="ilab he">ג.</span>sviđanju i nesviđanju u Bogu. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a489" class="o o1"><span class="ilab">(1)</span>o sviđanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a490" class="o o1"><span class="ilab">(2)</span>o nesviđanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a491" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab he">ד.</span>hodu s Bogom i zastranjivanju od njega. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a492" class="o o1"><span class="ilab">(1)</span>o hodu, i njegovoj: a. naravi, b. znakovima, c. dobrima, d. načinu, e. pomagalima.</p>
+</li><li><p id="k1-a493" class="o o1"><span class="ilab">(2)</span>o zastranjivanju od Boga, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a494" class="o o1"><span class="oref">(pogl. 5)</span><span class="ilab he">ה.</span>dobrohotnosti i zlohotnosti prema Bogu. Poimence o:</p>
+<ol class="d6"><li><p id="k1-a495" class="o o1"><span class="ilab">(1)</span>dobrohotnosti, i njezinoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a496" class="o o1"><span class="ilab">(2)</span>zlohotnosti, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a497" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab he">ו.</span>privatnom bogoštovlju, u slavljenju Boga.</p>
+</li><li><p id="k1-a498" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab he">ז.</span>javnom ili crkvenom bogoštovlju:</p>
+<ol class="d6"><li><p id="k1-a499" class="o o1"><span class="ilab">(1)</span>općenito, i njegovim sastojcima.</p>
+</li><li><p id="k1-a500" class="o o1"><span class="ilab">(2)</span>posebno, s obzirom na sve njegove dužnosti.</p>
+</li><li><p id="k1-a501" class="o o1"><span class="ilab">(3)</span>najposebnije, s obzirom na: a. slušanje božanske riječi, b. molitve, c. pjevanje psalama, d. sakramente općenito, e. krštenje, f. Gospodnju večeru, g. milostinju.</p>
+</li></ol></li><li><p id="k1-a502" class="o o1"><span class="oref">(pogl. 8)</span><span class="ilab he">ח.</span>kućnom bogoštovlju i njegovu zanemarivanju. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a503" class="o o1"><span class="ilab">(1)</span>o kućnom bogoštovlju, i njegovoj: a. naravi i sastojcima, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a504" class="o o1"><span class="ilab">(2)</span>o zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a505" class="o o1"><span class="oref">(pogl. 9)</span><span class="ilab he">ט.</span>svakodnevnom bogoštovlju i njegovu zanemarivanju. Pojedinačno:</p>
+<ol class="d6"><li><p id="k1-a506" class="o o1"><span class="ilab">(1)</span>o bogoštovlju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a507" class="o o1"><span class="ilab">(2)</span>o zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a508" class="o o1"><span class="oref">(pogl. 10)</span><span class="ilab he">י.</span>bogoštovlju u postu, i njegovoj: a. naravi, b. dobrima, c. načinu.</p>
+</li><li><p id="k1-a509" class="o o1"><span class="oref">(pogl. 11)</span><span class="ilab he">כ.</span>euharistijskom bogoštovlju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a510" class="o o1"><span class="oref">(pogl. 12)</span><span class="ilab he">ל.</span>ispitivanju samoga sebe i njegovu zanemarivanju. Pojedinačno o:</p>
+<ol class="d6"><li><p id="k1-a511" class="o o1"><span class="ilab">(1)</span>ispitivanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a512" class="o o1"><span class="ilab">(2)</span>zanemarivanju, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li></ol></li><li><p id="k1-a513" class="o o1"><span class="ilab">β)</span>prema bližnjemu. Ondje o:</p>
+<ol class="d5"><li><p id="k1-a514" class="o o1"><span class="oref">(asket. teol., knj. 3, pogl. 1)</span><span class="ilab he">א.</span>uporabi i zloupotrebi samoće. Poimence o:</p>
+<ol class="d6"><li><p id="k1-a515" class="o o1"><span class="ilab">(1)</span>uporabi, i njezinoj: a. naravi, b. dobrima, c. načinu.</p>
+</li><li><p id="k1-a516" class="o o1"><span class="ilab">(2)</span>zloupotrebi, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a517" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab he">ב.</span>pobožnom i bezbožnom ophođenju s bližnjim općenito. Pojedinačno o:</p>
+<ol class="d6"><li><p id="k1-a518" class="o o1"><span class="ilab">(1)</span>pobožnom, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a519" class="o o1"><span class="ilab">(2)</span>bezbožnom, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a520" class="o o1"><span class="ilab he">ג.</span>posebno, o ophođenju u:</p>
+<ol class="d6"><li><p id="k1-a521" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab">(1)</span>gozbama, i njihovoj:</p>
+<ol class="d7"><li><p id="k1-a522" class="o o1"><span class="ilab">(a)</span>uporabi, i njezinoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a523" class="o o1"><span class="ilab">(b)</span>zloupotrebi, s obzirom na: a. narav, b. zla, c. uzroke, d. lijekove.</p>
+</li></ol></li><li><p id="k1-a524" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab">(2)</span>trgovini:</p>
+<ol class="d7"><li><p id="k1-a525" class="o o1"><span class="ilab">(a)</span>pravednoj, i njezinoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a526" class="o o1"><span class="ilab">(b)</span>nepravednoj, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a527" class="o o1"><span class="oref">(pogl. 5)</span><span class="ilab">(3)</span>s nevoljnicima, tješenjem, te se o tješenju govori:</p>
+<ol class="d7"><li><p id="k1-a528" class="o o1"><span class="ilab">(a)</span>vršenje, s obzirom na njegovu: a. narav, b. dobra, c. pomagala.</p>
+</li><li><p id="k1-a529" class="o o1"><span class="ilab">(b)</span>zanemarivanje, i njegova: a. narav, b. zla, c. uzroci, d. lijekovi.</p>
+</li></ol></li><li><p id="k1-a530" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab">(4)</span>s palima, njihovu ukoravanju i zajedništvu s njihovim grijesima. Pojedinačno:</p>
+<ol class="d7"><li><p id="k1-a531" class="o o1"><span class="ilab">(a)</span>o ukoravanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a532" class="o o1"><span class="ilab">(b)</span>o zajedništvu s grijesima, i njegovoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a533" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab">(5)</span>s dobrima, ljubavlju i prijateljstvom. Toga se predaje: a. narav, b. dobra, c. pomagala.</p>
+</li><li><p id="k1-a534" class="o o1"><span class="oref">(pogl. 8)</span><span class="ilab">(6)</span>sa zlima i neprijateljima, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a535" class="o o1"><span class="oref">(pogl. 9)</span><span class="ilab">(7)</span>s nadređenima, podređenima i jednakima. Pojedinačno, među:</p>
+<ol class="d7"><li><p id="k1-a536" class="o o1"><span class="ilab">(a)</span>jednakima.</p>
+</li><li><p id="k1-a537" class="o o1"><span class="ilab">(b)</span>nejednakima. U staležu:</p>
+<ol class="d8"><li><p id="k1-a538" class="o o1"><span class="ilab">(α)</span>kućnom, gdje o dužnostima:</p>
+<ol class="d9"><li><p id="k1-a539" class="o o1"><span class="ilab">(A)</span>muža prema ženi.</p>
+</li><li><p id="k1-a540" class="o o1"><span class="ilab">(B)</span>žene prema mužu.</p>
+</li><li><p id="k1-a541" class="o o1"><span class="ilab">(C)</span>roditelja prema djeci.</p>
+</li><li><p id="k1-a542" class="o o1"><span class="ilab">(D)</span>djece prema roditeljima.</p>
+</li><li><p id="k1-a543" class="o o1"><span class="ilab">(E)</span>gospodara prema slugama.</p>
+</li><li><p id="k1-a544" class="o o1"><span class="ilab">(F)</span>slugu prema gospodarima.</p>
+</li></ol></li><li><p id="k1-a545" class="o o1"><span class="ilab">(β)</span>političkom. Ovdje se raspravlja o dužnostima:</p>
+<ol class="d9"><li><p id="k1-a546" class="o o1"><span class="ilab">(A)</span>vlasti prema podanicima.</p>
+</li><li><p id="k1-a547" class="o o1"><span class="ilab">(B)</span>podanika prema vlasti.</p>
+</li></ol></li><li><p id="k1-a548" class="o o1"><span class="ilab">(γ)</span>crkvenom, naime:</p>
+<ol class="d9"><li><p id="k1-a549" class="o o1"><span class="ilab">(A)</span>pastira prema slušateljima.</p>
+</li><li><p id="k1-a550" class="o o1"><span class="ilab">(B)</span>prezbitera koji upravljaju.</p>
+</li><li><p id="k1-a551" class="o o1"><span class="ilab">(C)</span>slušatelja i podložnih. Tome se pridodaju: a. dobra ovoga ophođenja, b. pomagala.</p>
+</li></ol></li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a552" class="o o1"><span class="ilab">γ)</span>prema nama samima, i to:</p>
+<ol class="d5"><li><p id="k1-a553" class="o o1"><span class="ilab he">א.</span>u životu. O njegovim se dužnostima raspravlja:</p>
+<ol class="d6"><li><p id="k1-a554" class="o o1"><span class="ilab">(1)</span>općenitije, s obzirom na njegovo:</p>
+<ol class="d7"><li><p id="k1-a555" class="o o1"><span class="oref">(asket. teol., knj. 4, pogl. 1)</span><span class="ilab">(a)</span>zanimanje i dokolicu. Pojedinačno o:</p>
+<ol class="d8"><li><p id="k1-a556" class="o o1"><span class="ilab">(α)</span>životnom zanimanju, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a557" class="o o1"><span class="ilab">(β)</span>dokolici, i njezinoj: a. naravi, b. zlima, c. uzrocima, d. lijekovima.</p>
+</li></ol></li><li><p id="k1-a558" class="o o1"><span class="oref">(pogl. 2)</span><span class="ilab">(b)</span>uzdržavanje, odnosno hrane:</p>
+<ol class="d8"><li><p id="k1-a559" class="o o1"><span class="ilab">(α)</span>uporabu, i njezinu: a. narav, b. dobra, c. pomagala.</p>
+</li><li><p id="k1-a560" class="o o1"><span class="ilab">(β)</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</p>
+</li></ol></li><li><p id="k1-a561" class="o o1"><span class="oref">(pogl. 3)</span><span class="ilab">(c)</span>zaštitu, odjećom:</p>
+<ol class="d8"><li><p id="k1-a562" class="o o1"><span class="ilab">(α)</span>njezinu uporabu, i njezinu: a. narav, b. dobra, c. pomagala.</p>
+</li><li><p id="k1-a563" class="o o1"><span class="ilab">(β)</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</p>
+</li></ol></li><li><p id="k1-a564" class="o o1"><span class="oref">(pogl. 4)</span><span class="ilab">(d)</span>okrepu, odnosno razonode:</p>
+<ol class="d8"><li><p id="k1-a565" class="o o1"><span class="ilab">(α)</span>uporabu, i njezinu: a. narav, b. dobra.</p>
+</li><li><p id="k1-a566" class="o o1"><span class="ilab">(β)</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</p>
+</li></ol></li></ol></li><li><p id="k1-a567" class="o o1"><span class="ilab">(2)</span>posebnije, s obzirom na stanje:</p>
+<ol class="d7"><li><p id="k1-a568" class="o o1"><span class="ilab">(a)</span>sretno. Ondje o blagostanju:</p>
+<ol class="d8"><li><p id="k1-a569" class="o o1 tw2"><span class="oref">(pogl. 5)</span><span class="ilab">(α)</span>općenito, s obzirom na njegovu:</p>
+<ol class="d9"><li><p id="k1-a570" class="o o1"><span class="ilab">(A)</span>uporabu, i njezinu: a. narav, b. dobra, c. pomagala.</p>
+</li><li><p id="k1-a571" class="o o1"><span class="ilab">(B)</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</p>
+</li></ol></li><li><p id="k1-a572" class="o o1"><span class="ilab">(β)</span>posebno, s obzirom na svijet i svjetovne stvari:</p>
+<ol class="d9"><li><p id="k1-a573" class="o o1"><span class="oref">(pogl. 6)</span><span class="ilab">(A)</span>uporabu i zloupotrebu. Pojedinačno svijeta:</p>
+<ol class="d10"><li><p id="k1-a574" class="o o1"><span class="ilab">[1]</span>uporabu, i njezinu: a. narav, b. dobra, c. pomagala.</p>
+</li><li><p id="k1-a575" class="o o1"><span class="ilab">[2]</span>zloupotrebu, i njezinu: a. narav, b. zla, c. uzroke, d. lijekove.</p>
+</li></ol></li><li><p id="k1-a576" class="o o1"><span class="oref">(pogl. 7)</span><span class="ilab">(B)</span>ispraznost ljudskih stvari, i njezinu: a. narav, b. uporabu.</p>
+</li></ol></li></ol></li><li><p id="k1-a577" class="o o1"><span class="ilab">(b)</span>nesretno, i njegovu:</p>
+<ol class="d8"><li><p id="k1-a578" class="o o1"><span class="oref">(pogl. 8)</span><span class="ilab">(α)</span>narav, gdje o podnošenju križa, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li><li><p id="k1-a579" class="o o1 tw2"><span class="oref">(pogl. 9)</span><span class="ilab">(β)</span>podrijetlo, iz kušnji, kojih se tumači:</p>
+<ol class="d9"><li><p id="k1-a580" class="o o1"><span class="ilab">(A)</span>uporaba, i njezina: a. narav, b. utjeha, c. pomagala.</p>
+</li><li><p id="k1-a581" class="o o1"><span class="ilab">(B)</span>zloupotreba, i njezina: a. narav, b. zla, c. uzroci, d. lijekovi.</p>
+</li></ol></li><li><p id="k1-a582" class="o o1"><span class="ilab">(γ)</span>vrste, gdje o križu:</p>
+<ol class="d9"><li><p id="k1-a583" class="o o1"><span class="oref">(pogl. 10)</span><span class="ilab">(A)</span>tjelesnom, i njegovoj: a. naravi, b. utješnim razlozima, c. pomagalima.</p>
+</li><li><p id="k1-a584" class="o o1"><span class="ilab">(B)</span>duhovnom, naime o:</p>
+<ol class="d10"><li><p id="k1-a585" class="o o1"><span class="oref">(pogl. 11)</span><span class="ilab">[1]</span>smetenim i melankoličnim strahovima, i njihovoj: a. naravi, b. uzrocima, c. lijekovima.</p>
+</li><li><p id="k1-a586" class="o o1"><span class="oref">(pogl. 12)</span><span class="ilab">[2]</span>hulnim napastima, i njihovoj: a. naravi, b. utjehama, c. liječenju ili pomagalima.</p>
+</li><li><p id="k1-a587" class="o o1"><span class="oref">(pogl. 13)</span><span class="ilab">[3]</span>duhovnoj napuštenosti, i njezinoj: a. naravi, b. liječenju, c. utjesi.</p>
+</li><li><p id="k1-a588" class="o o1"><span class="oref">(pogl. 14)</span><span class="ilab">[4]</span>dvojbama raznih vrsta. Njihovi su: a. opći lijekovi, b. vrste.</p>
+</li></ol></li></ol></li></ol></li></ol></li></ol></li><li><p id="k1-a589" class="o o1"><span class="oref">(pogl. 15)</span><span class="ilab he">ב.</span>u smrti, gdje o umijeću dobre smrti, i njegovoj: a. naravi, b. dobrima, c. pomagalima.</p>
+</li></ol></li></ol></li></ol></li></ol></li></ol></li></ol>
 </div>
 
 <p id="k1-a590">Podrobniji raspored crkvene povijesti nalazi se na početku osme knjige.</p>
