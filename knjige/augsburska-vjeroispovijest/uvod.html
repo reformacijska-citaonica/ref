@@ -96,6 +96,11 @@ div.tpage p.motto .mref { font-style:normal; font-size:0.9em; }
 p.sig-head { text-indent:0; margin-top:1.6rem; font-style:italic; text-align:left; }
 ul.signers { list-style:none; padding:0; margin:0.5rem 0 1.5rem 1.2em; }
 ul.signers li { margin:0.2rem 0; }
+
+/* t274u: zajednički obrazac vjeroispovijesti (prema Westminsterskoj) */
+div.tpage.tp-first { padding-top:2rem; }
+div.tpage h1.tp-title { font-size:1.5rem; font-weight:700; line-height:1.25; margin:0.9rem 0 0.4rem; text-align:center; border:0; padding:0; letter-spacing:0; }
+div.tpage p.tp-author { margin-top:0.2rem; }
 </style>
 
 </head>
@@ -132,30 +137,24 @@ ul.signers li { margin:0.2rem 0; }
     <a class="brand brand-fraktur" href="../../index.html">Reformacijska čitaonica</a>
     <button type="button" class="tts-toggle-nav" id="tts-toggle-nav" aria-controls="tts-bar" title="Aktiviraj čitanje naglas">Aktiviraj čitanje naglas</button>
   </div>
-  <nav class="chapbar" id="chapbar" aria-label="Poglavlja"><a href="#naslovnica">Naslovnica</a><a href="#napomena">Napomena urednika</a></nav>
+  <nav class="chapbar" id="chapbar" aria-label="Poglavlja"><a href="#napomena">Napomena urednika</a></nav>
 </div>
 <main class="wrap">
-<header class="titlepage" id="top">
-  <h1>Augsburška vjeroispovijest</h1>
-  <p class="subtitle">Uvod</p>
-  <p class="author">Filip Melanchthon</p>
-  <p class="role">Confessio Augustana, 1530.</p>
-  <p class="t-tr">Priredio Boris Dželajlija, 2026.</p>
-</header>
-<div class="tpage" id="naslovnica">
-<p class="tp-title">Augsburška<br/>vjeroispovijest</p>
-<p class="subtitle">Confessio Augustana, 1530.</p>
+<div class="tpage tp-first" id="top">
+<p class="tp-top">1530.</p>
+<h1 class="tp-title">Augsburška<br/>vjeroispovijest</h1>
+<p class="subtitle">Confessio Augustana</p>
 <p class="ornament">✜</p>
 <p class="tp-small">Ispovijest vjere predana nepobjedivome caru Karlu V.<br/>na carskoj skupštini u Augsburgu godine 1530.</p>
 <p class="motto">„Govorio sam o tvojim svjedočanstvima pred kraljevima<br/>i nisam se postidio.“<br/><span class="mref">Ps 119,46</span></p>
+<p class="tp-small tp-author">Filip Melanchthon</p>
 <p class="tp-small">Priredio Boris Dželajlija, 2026.<br/>uz usporedbu s njemačkim izvornikom</p>
 </div>
 <h2 class="sec" id="napomena"><span class="ttl">Napomena urednika</span></h2>
 <p>Ovaj je prijevod izradio Boris Dželajlija uz pomoć Groka, programa umjetne inteligencije. Grok je preveo latinsko izdanje Knjige sloge (<i>Concordia</i>, Leipzig 1584.), koje je javno dostupno na la.wikisource.org, uz usporedbu s njemačkim izvornikom prema izdanju <i>Concordia Triglotta</i> (St. Louis 1921.). Prijevod je zatim uspoređen s izvornikom kako bi se osiguralo da ništa nije izostavljeno. Boris Dželajlija potom je pregledao prijevod i priredio ga za objavu.</p>
 <p>Augsburška vjeroispovijest (<i>Confessio Augustana</i>) pročitana je pred carem Karlom V. na carskoj skupštini u Augsburgu 25. lipnja 1530. i predana mu je na njemačkom i latinskom jeziku. Sastavio ju je Filip Melanchthon, a potpisali su je saski izbornik Ivan, šestorica knezova i dva carska grada. Ovo je prijevod izvornoga, nepreinačenoga teksta (<i>Invariata</i>), a ne Melanchthonove kasnije preinake iz 1540. (<i>Variata</i>).</p>
 <p>Prevedeno je s latinskoga izvornika prema latinskom izdanju Knjige sloge (<i>Concordia</i>, Leipzig 1584.; prijepis na la.wikisource.org), uz stalnu usporedbu s njemačkim izvornikom prema izdanju <i>Concordia Triglotta</i> (St. Louis 1921.). Oba su teksta jednako izvorna i oba su predana caru, ali nisu doslovni prijevodi jedan drugoga. Gdje se njemački tekst sadržajno razlikuje od latinskoga, glavni tekst slijedi latinski, a bilješka na kraju knjige donosi u prijevodu smisao njemačkoga teksta. Sitnije razlike u izrazu nisu bilježene. Bilješke koje počinju riječju „Napomena“ ne donose razlike, nego objašnjavaju pojedine navode ili pojmove.</p>
-<p>Male brojke u tekstu označuju odlomke prema uobičajenom znanstvenom brojenju, pa se tekst može navoditi kao CA IV,2 i slično. Biblijska mjesta navedena su hrvatskim kraticama. Ono što stoji u uglatim zagradama dodano je radi lakšega snalaženja jer latinski tekst to ne donosi, a psalmi su brojeni prema hebrejskom tekstu.</p>
-<p>Prijevod je načinjen s latinskoga izvornika i uspoređen s njemačkim.</p>
+<p>Male brojke u tekstu označuju odlomke prema uobičajenom znanstvenom brojenju, pa se tekst može navoditi kao CA IV,2 i slično. Biblijska mjesta koja latinski tekst navodi ili na koja upućuje bez oznake mjesta dodana su radi lakšega snalaženja kao upute na mjesta, bez samih redaka: malo slovo u tekstu upućuje na popis biblijskih mjesta na kraju svakoga članka, a brojka na bilješku na kraju knjige. Gdje tekst sam navodi knjigu i glavu, dodani redak stoji u uglatim zagradama. Psalmi su brojeni prema hebrejskom tekstu.</p>
 <p class="footer-nav"><a href="#top">↑ Na vrh</a> <span>Augsburška vjeroispovijest · Confessio Augustana, 1530. · prir. Boris Dželajlija</span></p>
 </main>
 </div>
@@ -187,7 +186,7 @@ ul.signers li { margin:0.2rem 0; }
   </div>
 </div>
 
-<script type="application/json" id="tts-sections">[{"id": "top", "label": "Uvod"}, {"id": "naslovnica", "label": "Naslovnica"}, {"id": "napomena", "label": "Napomena urednika"}]</script>
+<script type="application/json" id="tts-sections">[{"id": "top", "label": "Uvod"}, {"id": "napomena", "label": "Napomena urednika"}]</script>
 <script src="../../assets/config.js"></script>
 <script src="../../assets/vendor/supabase.js"></script>
 <script src="../../assets/auth.js"></script>

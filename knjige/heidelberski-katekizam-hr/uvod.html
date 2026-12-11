@@ -77,6 +77,19 @@ div.source { margin:1.4rem auto 0.4rem; max-width:34em; text-align:center; font-
 div.source p { text-indent:0; margin:0.15rem 0; text-align:center; }
 div.source p.k { font-variant:small-caps; letter-spacing:0.06em; }
 p.credit { font-style:normal; text-indent:0; margin-top:1.6rem; font-size:0.95em; }
+
+/* t274u: zajednički obrazac vjeroispovijesti (prema Westminsterskoj) */
+div.tpage { text-align:center; margin:0.6rem 0 2.2rem; }
+div.tpage p { text-align:center !important; text-indent:0 !important; margin:0.25rem 0; }
+div.tpage p.tp-top { letter-spacing:0.12em; font-size:0.95em; }
+div.tpage p.tp-title { font-size:1.5rem; font-weight:700; line-height:1.25; margin:0.9rem 0 0.4rem; }
+div.tpage p.subtitle { font-style:italic; font-size:1.08em; }
+div.tpage p.ornament { color:var(--accent); margin:1rem 0; }
+div.tpage p.motto { font-style:italic; margin:1.2rem auto; max-width:28em; }
+div.tpage p.motto .mref { font-style:normal; font-size:0.9em; }
+div.tpage.tp-first { padding-top:2rem; }
+div.tpage h1.tp-title { font-size:1.5rem; font-weight:700; line-height:1.25; margin:0.9rem 0 0.4rem; text-align:center; border:0; padding:0; letter-spacing:0; }
+div.tpage p.tp-author { margin-top:0.2rem; }
 </style>
 
 </head>
@@ -114,20 +127,22 @@ p.credit { font-style:normal; text-indent:0; margin-top:1.6rem; font-size:0.95em
     <a class="brand brand-fraktur" href="../../index.html">Reformacijska čitaonica</a>
     <button type="button" class="tts-toggle-nav" id="tts-toggle-nav" aria-controls="tts-bar" title="Aktiviraj čitanje naglas">Aktiviraj čitanje naglas</button>
   </div>
-  <nav class="chapbar" id="chapbar" aria-label="Poglavlja"><a href="#uvod">Uvod</a><a href="#izdanje">O ovom izdanju</a></nav>
+  <nav class="chapbar" id="chapbar" aria-label="Poglavlja"><a href="#napomena">Napomena urednika</a><a href="#uvod">Uvod</a></nav>
 </div>
 <main class="wrap">
-<header class="titlepage" id="top">
-  <h1>Katekizam Reformirane Crkve</h1>
-  <p class="subtitle">Uvod</p>
-  <p class="author">Heidelberški katekizam</p>
-  <p class="role">Izvor: PDF „Katekizam Reformirane Crkve“ s www.reformator.hr</p>
-</header>
-<div class="source" id="izvor">
-<p class="k">Izvor teksta</p>
-<p>PDF „Katekizam Reformirane Crkve“ (35 stranica); na dnu svake stranice: <a href="http://www.reformator.hr">www.reformator.hr</a></p>
-<p>U PDF-u nisu navedeni prevoditelj, nakladnik ni godina izdanja.</p>
+<div class="tpage tp-first" id="top">
+<p class="tp-top">1563.</p>
+<h1 class="tp-title">Katekizam<br/>Reformirane Crkve</h1>
+<p class="subtitle">Heidelberški katekizam</p>
+<p class="ornament">✜</p>
+<p class="tp-small tp-author">Zacharias Ursinus i Caspar Olevianus</p>
+<p class="tp-small">www.reformator.hr</p>
 </div>
+<h2 class="sec" id="napomena"><span class="ttl">Napomena urednika</span></h2>
+<p>Prevoditelj ovoga prijevoda nije poznat. Tekst je preuzet iz PDF datoteke „Katekizam Reformirane Crkve“ (35 stranica), na dnu svake njezine stranice otisnuta je adresa www.reformator.hr, a prevoditelj, nakladnik, godina ni mjesto izdanja nisu navedeni. Ovdje se donosi bez izmjena u tekstu prijevoda; za ovo izdanje ujednačeni su samo izgled stranica i način navođenja biblijskih mjesta, kako bi sve vjeroispovijesti i katekizmi u čitaonici imali isti oblik.</p>
+<p>Heidelberški katekizam sastavili su po nalogu izbornika Fridrika III. Falačkoga Zacharias Ursinus i Caspar Olevianus, a objavljen je u Heidelbergu 1563. Njegovih sto dvadeset i devet pitanja razdijeljeno je na pedeset i dva dana Gospodnja, kako bi se cijeli katekizam mogao protumačiti tijekom jedne godine.</p>
+<p>Zaglavlja, podnožja i brojevi stranica izostavljeni su. Uz poglavlje o povijesti katekizma u PDF-u stoji: „Članak Povijest Katekizma Reformirane Crkve preuzet je iz; Encyclopedia Of Biblical, Theological And Ecclesiastical Literature , by James Strong &amp; John McClintoc.“</p>
+<p>Biblijski dokazni tekstovi navedeni su samo kao upute na mjesta, bez samih redaka. U PDF-u stoje ispod svakog odgovora; ovdje malo slovo u odgovoru upućuje na popis dokaza na kraju svakoga dana Gospodnjeg, razvrstan po pitanjima, a brojka na bilješku na kraju stranice.</p>
 <h2 class="sec" id="uvod"><span class="ttl">Uvod</span></h2>
 <p>Katekizam je temelj nauka, prakse i teologije Reformiranih Crkava. Napisan je <b>1562.</b> godine na inicijativu Frederika III. <b>Autori su Zaharias Ursinus (1534. — 1583.) i </b> <b>Caspar Olevianus (1536. — 1584.).</b> <b>Odlukom Sinode Reformirane crkve u </b> <b>Heidelbergu (zato se još naziva i </b><b><i>Heidelberški</i></b><i> </i><b><i>katekizam</i></b><b>) dobio je potvrdu </b> <b>početkom 1563.</b> Kasnije je podijeljen na 52 cjeline, kako bi se na svaki Dan Gospodnji, tj. nedjelju, u godini studirala jedna cjelina.</p>
 <p>Pitanja su, uglavnom, postavljena u osobnom obliku, a odgovori u prvom licu jednine, čime se naglašava prisnost i osobno vjerovanje, što je i nakana katekizma.</p>
@@ -163,11 +178,6 @@ p.credit { font-style:normal; text-indent:0; margin-top:1.6rem; font-size:0.95em
 </ul>
 </li>
 </ul>
-<h2 class="sec" id="izdanje"><span class="ttl">O ovom izdanju</span></h2>
-<p class="noindent">Tekst je preuzet iz PDF datoteke „Katekizam Reformirane Crkve“ (35 stranica). Na dnu svake njezine stranice otisnuta je adresa www.reformator.hr; u metapodacima datoteke kao autor stoji „RC“.</p>
-<p class="noindent">U PDF-u nisu navedeni prevoditelj, nakladnik, godina ni mjesto izdanja.</p>
-<p class="noindent">Uz poglavlje o povijesti katekizma u PDF-u stoji: „Članak Povijest Katekizma Reformirane Crkve preuzet je iz; Encyclopedia Of Biblical, Theological And Ecclesiastical Literature , by James Strong &amp; John McClintoc.“</p>
-<p class="noindent">Biblijska mjesta koja potkrepljuju odgovore u PDF-u su ispod svakog odgovora; ovdje su pod „Bilješke“ na kraju svake stranice, razvrstana po pitanjima. Zaglavlja, podnožja i brojevi stranica izostavljeni su.</p>
 <p class="footer-nav"><a href="#top">↑ Na vrh</a> <span>Katekizam Reformirane Crkve · www.reformator.hr</span></p>
 </main>
 </div>
@@ -199,7 +209,7 @@ p.credit { font-style:normal; text-indent:0; margin-top:1.6rem; font-size:0.95em
   </div>
 </div>
 
-<script type="application/json" id="tts-sections">[{"id": "top", "label": "Uvod"}, {"id": "uvod", "label": "Uvod"}, {"id": "izdanje", "label": "O ovom izdanju"}]</script>
+<script type="application/json" id="tts-sections">[{"id": "top", "label": "Uvod"}, {"id": "napomena", "label": "Napomena urednika"}, {"id": "uvod", "label": "Uvod"}]</script>
 <script src="../../assets/config.js"></script>
 <script src="../../assets/vendor/supabase.js"></script>
 <script src="../../assets/auth.js"></script>
