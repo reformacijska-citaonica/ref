@@ -35,6 +35,11 @@ div.tpage.tp-first { padding-top:2rem; }
 div.tpage h1.tp-title { font-size:1.5rem; font-weight:700; line-height:1.25; margin:0.9rem 0 0.4rem; text-align:center; border:0; padding:0; letter-spacing:0; }
 div.tpage p.tp-author { margin-top:0.2rem; }
 h2.sec .lab { color:#7a1f1f; }  /* t275u: oznaka glave u istoj bordo boji kao span.secno */
+
+/* t291u: naslovi članaka centrirani kao u Belgijskom vjeroispovijedanju */
+h2.sec:has(> span.lab) { text-align: center; }
+h2.sec:has(> span.lab) .lab { font-size: 0.78em; letter-spacing: 0.08em; font-weight: 700; font-variant: normal; text-transform: uppercase; margin: 0 0 0.2rem; }
+h2.sec:has(> span.lab) .ttl { font-size: 1.02em; margin-top: 0; margin-bottom: 0.6rem; }
 </style>
 </head>
 <body>
