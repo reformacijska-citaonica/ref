@@ -1,7 +1,19 @@
-/* Reformacijska čitaonica — oznake na odlomcima (Moje oznake).
+/* Reformacijska čitaonica — oznake (Moje oznake).
    Gost: localStorage. Prijavljen: Supabase (tablica bookmarks),
-   a ako tablica još ne postoji, ostaje samo lokalno spremanje. */
+   a ako tablica još ne postoji, ostaje samo lokalno spremanje.
+
+   Jedinica oznake (zastavice):
+   - "sec"  = broj odjeljka (p.sec s vodećim span.secno), uključeno za Mastricht HR i SR
+              (putanja /knjige/mastricht/ i /knjige/mastricht-sr/). Stranice bez takvih
+              odjeljaka (uvod, dodatak, b9, b10) vraćaju se na "para".
+   - "para" = svaki odlomak (p, blockquote, .enote), dosadašnje ponašanje svih ostalih knjiga.
+   Uključivanje za drugu knjigu: u <head> dodati <meta name="bm-unit" content="sec">
+   (ili <body data-bm-unit="sec">), ili proširiti SEC_PATH ispod. Isključivanje: content="para".
+
+   Stare oznake na odlomcima spremaju se i dalje kao što jesu (paraId se ne mijenja ni ne briše);
+   u načinu "sec" pokazuju se na zastavici odjeljka u kojem odlomak leži (vidi enclosingUnit). */
 (function () {
+
   const sr = (document.documentElement.lang || "").indexOf("sr") === 0;
   const t = {
     marks: sr ? "Моје ознаке" : "Moje oznake",
@@ -13,10 +25,22 @@
 
   const LS_MARKS = "citaonica-bookmarks";
   const LAST_UID = "citaonica-last-uid";
+  const SEC_PATH = /\/knjige\/mastricht(?:-sr)?\//;
   let marks = load(LS_MARKS, []);
   try { localStorage.removeItem("citaonica-progress"); } catch (e) {}
   let cloudOff = false;
-  let assigned = false;
+
+  let mode = "para";            // "sec" | "para"
+  let units = [];               // elementi koji nose zastavicu, redom u dokumentu
+  let unitSet = new Set();
+  let unitById = new Map();     // paraId -> element zastavice
+  let btnOf = new Map();        // element zastavice -> gumb
+  let markIndex = new Map();    // element zastavice -> oznake koje se na njega odnose
+  let autoEls = new Set();      // elementi kojima je id dodijeljen skriptom (bm-…)
+  let legacyIds = null;         // lijeno: stari bm-… id -> element (samo ako treba)
+  let headingsCache = null;
+
+
 
   function load(key, fallback) {
     try {
@@ -24,6 +48,7 @@
       return v == null ? fallback : v;
     } catch (e) { return fallback; }
   }
+
   function save(key, val) {
     try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
   }
@@ -31,36 +56,42 @@
   function isHome() {
     return !!(document.querySelector("main.catalog-home, body.catalog"));
   }
+
   function bookTitle() {
     const m = document.querySelector('meta[name="book-title"]');
     if (m && m.content) return m.content;
     const ttl = document.querySelector("a.book-home .ttl");
     return (ttl && ttl.textContent.trim()) || document.title || "";
   }
+
   function lang() {
     return (document.documentElement.lang || "hr").split("-")[0];
   }
-  /* Stabilan ključ knjige: naslov + jezik (hr/sr/en inačice u istom direktoriju ostaju odvojene). */
+
   function bookKeyFromMeta() {
     return lang() + "|" + bookTitle();
   }
+
   function pathFromRoot() {
     const parts = location.pathname.split("/").filter(Boolean);
     const i = parts.indexOf("knjige");
     if (i >= 0) return parts.slice(i).join("/");
     return parts[parts.length - 1] || "index.html";
   }
+
   function hrefTo(rel) {
     const brand = document.querySelector("a.brand");
     const home = brand ? brand.getAttribute("href") : "index.html";
     const base = home.replace(/[^/]*$/, "");
     return base + rel;
   }
+
   function firstWords(el, n) {
     const text = (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim();
     const words = text.split(" ").filter(Boolean);
     return words.slice(0, n).join(" ") + (words.length > n ? "…" : "");
   }
+
   function chapterOf(el) {
     let n = el;
     while (n && n !== document.body) {
@@ -78,6 +109,7 @@
     const sub = document.querySelector("header.titlepage .subtitle");
     return sub ? sub.textContent.trim() : "";
   }
+
   function hashStr(s) {
     let h = 2166136261;
     for (let i = 0; i < s.length; i++) {
@@ -86,36 +118,184 @@
     }
     return (h >>> 0).toString(36);
   }
+
   function normText(el) {
-    return (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 200);
+    /* Isto što i nekadašnji innerText, ali bez prisilnog layouta: textContent vrijedi za običan
+       inline sadržaj; samo odlomci s <br> ili blokovskim potomcima idu preko innerText
+       (isti rezultat kao prije, pa stari bm-… id-ovi ostaju isti). */
+    const raw = el.querySelector("br, p, div, blockquote, ul, ol, li, table, pre, hr, h1, h2, h3, h4, h5, h6")
+      ? (el.innerText || el.textContent || "")
+      : (el.textContent || "");
+    return raw.replace(/\s+/g, " ").trim().slice(0, 200);
+  }
+
+  const EXCLUDE = ".titlepage, .tpage, .licence, .footer-nav, .toc, .tts-bar, .auth-modal, .attr, .canon, .bm-shelf, .home-bookmarks, .home-continue";
+  function eligible(el) {
+    if (el.closest(EXCLUDE)) return false;
+    if (el.classList.contains("footer-nav") || el.classList.contains("attr") || el.classList.contains("running")) return false;
+    if (!el.textContent.trim()) return false;
+    return true;
   }
 
   function targetParas() {
     const root = document.querySelector("main.wrap");
     if (!root || isHome()) return [];
-    return Array.prototype.filter.call(root.querySelectorAll("p, blockquote, .enote"), function (el) {
-      if (el.closest(".titlepage, .tpage, .licence, .footer-nav, .toc, .tts-bar, .auth-modal, .attr, .canon, .bm-shelf, .home-bookmarks, .home-continue")) return false;
-      if (el.classList.contains("footer-nav") || el.classList.contains("attr") || el.classList.contains("running")) return false;
-      if (!el.textContent.trim()) return false;
-      return true;
+    return Array.prototype.filter.call(root.querySelectorAll("p, blockquote, .enote"), eligible);
+  }
+
+  function unitMode() {
+    const meta = document.querySelector('meta[name="bm-unit"]');
+    const v = (meta && meta.content) || (document.body && document.body.getAttribute("data-bm-unit")) || "";
+    if (v === "sec" || v === "para") return v;
+    return SEC_PATH.test(location.pathname) ? "sec" : "para";
+  }
+
+  function isSecUnit(el) {
+    const f = el.firstElementChild;
+    return !!(f && f.classList.contains("secno"));
+  }
+
+  function collectUnits() {
+    mode = unitMode();
+    if (mode === "sec") {
+      const root = document.querySelector("main.wrap");
+      const secs = Array.prototype.filter.call(root.querySelectorAll("p.sec"), function (el) {
+        return isSecUnit(el) && eligible(el);
+      });
+      if (secs.length) return secs;
+      mode = "para";
+    }
+    return targetParas();
+  }
+
+  /* Daje id-ove (samo odlomcima koji ih nemaju), klasu bm-p i data-bm-id.
+     Faza 1 čita tekst (bez ikakvih upisa u DOM), faza 2 upisuje. */
+  function prepareUnits() {
+    const need = [];
+    units.forEach(function (el, i) { if (!el.id) need.push(i); });
+    const texts = {};
+    need.forEach(function (i) { texts[i] = normText(units[i]); });
+    const seen = {};
+    units.forEach(function (el, i) {
+      let id = el.id;
+      if (!id) {
+        id = "bm-" + hashStr(texts[i] + "#" + i);
+        if (document.getElementById(id) || seen[id]) id = id + "-" + i;
+        el.id = id;
+        autoEls.add(el);
+      }
+      seen[id] = true;
+      el.classList.add("bm-p");
+      el.setAttribute("data-bm-id", id);
+      unitById.set(id, el);
+      unitSet.add(el);
     });
   }
 
-  function assignIds() {
-    if (assigned) return;
-    assigned = true;
-    const seen = {};
-    targetParas().forEach(function (el, i) {
-      el.classList.add("bm-p");
-      let id = el.id;
-      if (!id) {
-        id = "bm-" + hashStr(normText(el) + "#" + i);
-        if (document.getElementById(id) || seen[id]) id = id + "-" + i;
-        el.id = id;
-      }
-      seen[id] = true;
-      el.setAttribute("data-bm-id", id);
+  /* Lijeno: stari id-ovi odlomaka (bm-hash od innerText + indeks), samo kad je oznaka
+     s takvim id-om u spremištu, a element se ne nalazi običnim putem. Čita bez pisanja,
+     pa je to jedan jedini layout. */
+  function legacyMap() {
+    if (legacyIds) return legacyIds;
+    legacyIds = new Map();
+    const paras = targetParas();
+    const texts = paras.map(function (el) {
+      return (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 200);
     });
+    paras.forEach(function (el, i) {
+      if (el.id && !autoEls.has(el)) return;
+      const base = "bm-" + hashStr(texts[i] + "#" + i);
+      if (!legacyIds.has(base)) legacyIds.set(base, el);
+      legacyIds.set(base + "-" + i, el);
+    });
+    return legacyIds;
+  }
+
+  function resolveEl(paraId) {
+    if (!paraId) return null;
+    const u = unitById.get(paraId);
+    if (u) return u;
+    const byId = document.getElementById(paraId);
+    if (byId) return byId;
+    if (/^bm-/.test(paraId)) {
+      const l = legacyMap().get(paraId);
+      if (l) return l;
+    }
+    try { return document.querySelector('[data-bm-id="' + CSS.escape(paraId) + '"]'); } catch (e) { return null; }
+  }
+
+  function headings() {
+    if (!headingsCache) {
+      const root = document.querySelector("main.wrap");
+      headingsCache = root ? Array.prototype.slice.call(root.querySelectorAll("h1, h2")) : [];
+    }
+    return headingsCache;
+  }
+
+  /* Zastavica kojoj pripada element: u načinu "para" sam element; u načinu "sec" odjeljak
+     (p.sec s brojem) u kojem element leži, tj. zadnji takav ispred njega u istom poglavlju
+     (naslov h1/h2 između prekida pripadnost). Bilješka (.enote) pripada odjeljku u kojem
+     stoji njezina oznaka u tekstu (a.backref). */
+  function enclosingUnit(el) {
+    if (unitSet.has(el)) return el;
+    if (mode !== "sec" || !units.length) return null;
+    let ref = el;
+    if (el.classList && el.classList.contains("enote")) {
+      const back = el.querySelector("a.backref");
+      const href = back && back.getAttribute("href");
+      let target = null;
+      if (href) { try { target = document.getElementById(decodeURIComponent(href.replace(/^#/, ""))); } catch (e) {} }
+      if (!target) return null;
+      ref = target;
+    }
+    let lo = 0, hi = units.length - 1, best = -1;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      if (units[mid].compareDocumentPosition(ref) & Node.DOCUMENT_POSITION_FOLLOWING) { best = mid; lo = mid + 1; }
+      else hi = mid - 1;
+    }
+    if (best < 0) return null;
+    const u = units[best];
+    const hs = headings();
+    for (let i = 0; i < hs.length; i++) {
+      if ((u.compareDocumentPosition(hs[i]) & Node.DOCUMENT_POSITION_FOLLOWING) &&
+          (hs[i].compareDocumentPosition(ref) & Node.DOCUMENT_POSITION_FOLLOWING)) return null;
+    }
+    return u;
+  }
+
+  function unitFor(paraId) {
+    const direct = unitById.get(paraId);
+    if (direct) return direct;
+    const el = resolveEl(paraId);
+    return el ? enclosingUnit(el) : null;
+  }
+
+  function indexMarks() {
+    markIndex = new Map();
+    const key = currentBookKey();
+    const url = pathFromRoot();
+    marks.forEach(function (m) {
+      if (m.bookKey !== key || (m.url || "").split("#")[0] !== url) return;
+      const u = unitFor(m.paraId);
+      if (!u) return;
+      const arr = markIndex.get(u);
+      if (arr) arr.push(m); else markIndex.set(u, [m]);
+    });
+  }
+
+  function refreshFlags() {
+    units.forEach(syncFlag);
+  }
+
+  function syncFlag(el) {
+    const btn = btnOf.get(el);
+    if (!btn) return;
+    const on = markIndex.has(el);
+    if (btn.classList.contains("is-on") === on) return;
+    btn.classList.toggle("is-on", on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    btn.setAttribute("aria-label", on ? t.remove : t.add);
   }
 
   function flagSvg() {
@@ -140,12 +320,6 @@
 
   function currentBookKey() { return bookKeyFromMeta(); }
 
-  function isMarked(paraId, key, url) {
-    const k = key || currentBookKey();
-    const u = (url || pathFromRoot()).split("#")[0];
-    return marks.some(function (m) { return m.bookKey === k && m.paraId === paraId && m.url.split("#")[0] === u; });
-  }
-
   function markRecord(el) {
     const paraId = el.id || el.getAttribute("data-bm-id");
     return {
@@ -161,19 +335,23 @@
   }
 
   function toggleMark(el) {
-    const rec = markRecord(el);
-    const idx = marks.findIndex(function (m) {
-      return m.bookKey === rec.bookKey && m.paraId === rec.paraId && m.url.split("#")[0] === rec.url;
-    });
-    if (idx >= 0) {
-      const gone = marks.splice(idx, 1)[0];
+    const existing = markIndex.get(el);
+    if (existing && existing.length) {
+      /* Zastavica je uključena (vlastita oznaka odjeljka i/ili stare oznake odlomaka u njemu):
+         isključivanje uklanja sve oznake koje se na nju odnose. */
+      const ids = {};
+      existing.forEach(function (m) { ids[m.id] = true; });
+      const gone = marks.filter(function (m) { return ids[m.id]; });
+      marks = marks.filter(function (m) { return !ids[m.id]; });
       persistMarks();
-      cloudDelete(gone);
+      gone.forEach(cloudDelete);
     } else {
+      const rec = markRecord(el);
       marks.push(rec);
       persistMarks();
       cloudUpsertMark(rec);
     }
+    indexMarks();
     syncFlag(el);
     renderShelf();
   }
@@ -182,40 +360,53 @@
     marks = marks.filter(function (m) { return m.id !== rec.id; });
     persistMarks();
     cloudDelete(rec);
-    const el = document.getElementById(rec.paraId);
-    if (el) syncFlag(el);
+    indexMarks();
+    refreshFlags();
     renderShelf();
     renderHome();
   }
 
   function persistMarks() { save(LS_MARKS, marks); }
 
-  function syncFlag(el) {
-    const btn = el.querySelector(":scope > .bm-flag");
-    if (!btn) return;
-    const on = isMarked(el.id || el.getAttribute("data-bm-id"));
-    btn.classList.toggle("is-on", on);
-    btn.setAttribute("aria-pressed", on ? "true" : "false");
-    btn.setAttribute("aria-label", on ? t.remove : t.add);
-  }
-
-  function placeFlags() {
-    targetParas().forEach(function (el) {
-      if (el.querySelector(":scope > .bm-flag")) { syncFlag(el); return; }
+  let flagTpl = null;
+  function newFlag() {
+    if (!flagTpl) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "bm-flag";
       btn.setAttribute("aria-label", t.add);
       btn.setAttribute("aria-pressed", "false");
       btn.appendChild(flagSvg());
-      btn.addEventListener("click", function (ev) {
-        ev.preventDefault();
-        ev.stopPropagation();
-        toggleMark(el);
-      });
-      el.insertBefore(btn, el.firstChild);
+      flagTpl = btn;
+    }
+    return flagTpl.cloneNode(true);
+  }
+
+  function placeFlags() {
+    units.forEach(function (el) {
+      let btn = el.firstElementChild && el.firstElementChild.classList.contains("bm-flag") ? el.firstElementChild : null;
+      if (!btn) {
+        btn = newFlag();
+        el.insertBefore(btn, el.firstChild);
+      }
+      btnOf.set(el, btn);
       syncFlag(el);
     });
+  }
+
+  /* Jedan delegirani slušatelj umjesto po jednog na svaki odlomak. */
+  function bindFlagClicks() {
+    const root = document.querySelector("main.wrap");
+    if (!root || bindFlagClicks.bound) return;
+    bindFlagClicks.bound = true;
+    root.addEventListener("click", function (ev) {
+      const b = ev.target && ev.target.closest ? ev.target.closest("button.bm-flag") : null;
+      if (!b || !root.contains(b)) return;
+      ev.preventDefault();
+      ev.stopPropagation();
+      const el = b.parentElement;
+      if (el && unitSet.has(el)) toggleMark(el);
+    }, false);
   }
 
   function isTouchFlags() {
@@ -234,17 +425,21 @@
 
   /* Cap deep outline indents (inline padding-left such as 20em on Mastricht
      kazalo) so wrap cannot be panned sideways on a narrow screen. Only
-     reduces padding; never increases it. Files stay byte-exact. */
+     reduces padding; never increases it. Files stay byte-exact.
+     Sva čitanja prije svih upisa (nema izmjeničnog čitanja i pisanja). */
   function capMobileIndents() {
     if (!isTouchFlags()) return;
     const root = document.querySelector("main.wrap");
     if (!root) return;
     const fs = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
     const cap = 4.5 * fs;
-    root.querySelectorAll("p, li, blockquote, .enote").forEach(function (el) {
-      const pl = parseFloat(getComputedStyle(el).paddingLeft) || 0;
-      if (pl > cap) el.style.paddingLeft = cap + "px";
-    });
+    const els = root.querySelectorAll("p, li, blockquote, .enote");
+    const over = [];
+    for (let i = 0; i < els.length; i++) {
+      const pl = parseFloat(getComputedStyle(els[i]).paddingLeft) || 0;
+      if (pl > cap) over.push(els[i]);
+    }
+    over.forEach(function (el) { el.style.paddingLeft = cap + "px"; });
   }
 
   /* Place each flag in the first-line indent, just left of the first word.
@@ -268,11 +463,29 @@
     return (r.width || r.height) ? r.left : null;
   }
 
+  /* Razine ugniježđenosti (npr. blockquote.motto > p, oba nose zastavicu): uvlaka roditelja
+     mijenja širinu djeteta, pa se dijete mjeri tek nakon upisa roditelja, kao i prije. */
+  function unitLevels(items, elOf) {
+    const levels = [];
+    items.forEach(function (it) {
+      const el = elOf(it);
+      let d = 0;
+      let a = el.parentElement ? el.parentElement.closest(".bm-p") : null;
+      while (a) { d++; a = a.parentElement ? a.parentElement.closest(".bm-p") : null; }
+      (levels[d] || (levels[d] = [])).push(it);
+    });
+    return levels.filter(Boolean);
+  }
+
+  /* Isti račun kao prije, ali u grupama: za svaku razinu ugniježđenosti prvo sva mjerenja,
+     zatim svi upisi (umjesto mjerenja i upisa naizmjence po odlomku). Ukupno nekoliko layouta. */
   function layoutFlags() {
     const rootFs = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
-    document.querySelectorAll(".bm-p").forEach(function (el) {
-      const btn = el.querySelector(":scope > .bm-flag");
-      if (!btn) return;
+    const list = [];
+    units.forEach(function (el) { if (btnOf.get(el)) list.push(el); });
+
+    // (0) poništi prethodnu uvlaku (samo upisi, čita se samo inline style)
+    list.forEach(function (el) {
       const prev = parseFloat(el.style.getPropertyValue("--bm-gutter")) || 0;
       if (prev) {
         const cur = parseFloat(el.style.paddingLeft) || 0;
@@ -282,9 +495,10 @@
         el.style.removeProperty("--bm-gutter");
       }
     });
-    document.querySelectorAll(".bm-p").forEach(function (el) {
-      const btn = el.querySelector(":scope > .bm-flag");
-      if (!btn) return;
+
+    const second = [];
+    function measure1(el) {
+      const btn = btnOf.get(el);
       const cs = getComputedStyle(el);
       const fs = parseFloat(cs.fontSize) || rootFs;
       const flagW = btn.getBoundingClientRect().width || 0.9 * rootFs;
@@ -295,53 +509,70 @@
       const tl = firstGlyphLeft(el);
       const align = (cs.textAlign || "").toLowerCase();
       const centered = align === "center" || align === "right";
-      btn.style.left = inset + "px";
-      if (tl == null) {
+      const pad = parseFloat(cs.paddingLeft) || 0;
+      return { el: el, btn: btn, fs: fs, flagW: flagW, inset: inset, gap: gap, need: need, box: box, tl: tl, centered: centered, pad: pad };
+    }
+    function apply1(p) {
+      const el = p.el, btn = p.btn;
+      btn.style.left = p.inset + "px";
+      if (p.tl == null) {
         el.classList.remove("bm-no-indent");
         return;
       }
-      const fromLeft = tl - box.left;
-      if (centered && fromLeft > need + 2 * fs) {
+      const fromLeft = p.tl - p.box.left;
+      if (p.centered && fromLeft > p.need + 2 * p.fs) {
         el.classList.remove("bm-no-indent");
         return;
       }
-      if (fromLeft >= need) {
+      if (fromLeft >= p.need) {
         el.classList.remove("bm-no-indent");
-        btn.style.left = (fromLeft - flagW - gap) + "px";
+        btn.style.left = (fromLeft - p.flagW - p.gap) + "px";
         return;
       }
       el.classList.add("bm-no-indent");
-      const pad = parseFloat(cs.paddingLeft) || 0;
-      const extra = need - Math.max(fromLeft, 0);
-      el.style.paddingLeft = (pad + extra) + "px";
+      const extra = p.need - Math.max(fromLeft, 0);
+      el.style.paddingLeft = (p.pad + extra) + "px";
       el.style.setProperty("--bm-gutter", extra + "px");
-      btn.style.left = inset + "px";
+      btn.style.left = p.inset + "px";
+      second.push(p);
+    }
+    // (1) mjerenja, (2) upisi, po razinama
+    unitLevels(list, function (el) { return el; }).forEach(function (lvl) {
+      lvl.map(measure1).forEach(apply1);
     });
+    if (!second.length) return;
+
     /* Second pass: hanging labels move with the extra padding; re-place flags. */
-    document.querySelectorAll(".bm-p.bm-no-indent").forEach(function (el) {
-      const btn = el.querySelector(":scope > .bm-flag");
-      if (!btn) return;
+    function measure2(p) {
+      const el = p.el;
       const cs = getComputedStyle(el);
       const fs = parseFloat(cs.fontSize) || rootFs;
-      const flagW = btn.getBoundingClientRect().width || 0.9 * rootFs;
+      const flagW = p.btn.getBoundingClientRect().width || 0.9 * rootFs;
       const inset = Math.max(1.5, 0.06 * fs);
       const gap = Math.max(1.5, 0.06 * fs);
       const box = el.getBoundingClientRect();
       const tl = firstGlyphLeft(el);
-      if (tl == null) return;
-      const fromLeft = tl - box.left;
-      if (fromLeft > flagW + gap + inset) {
-        btn.style.left = (fromLeft - flagW - gap) + "px";
+      return { p: p, fs: fs, flagW: flagW, inset: inset, gap: gap, box: box, tl: tl, pad: parseFloat(cs.paddingLeft) || 0 };
+    }
+    function apply2(q) {
+      const el = q.p.el, btn = q.p.btn;
+      if (q.tl == null) return;
+      const fromLeft = q.tl - q.box.left;
+      if (fromLeft > q.flagW + q.gap + q.inset) {
+        btn.style.left = (fromLeft - q.flagW - q.gap) + "px";
       } else {
-        const more = flagW + gap + inset - Math.max(fromLeft, 0);
+        const more = q.flagW + q.gap + q.inset - Math.max(fromLeft, 0);
         if (more > 0.25) {
           const prev = parseFloat(el.style.getPropertyValue("--bm-gutter")) || 0;
-          const pad = parseFloat(cs.paddingLeft) || 0;
-          el.style.paddingLeft = (pad + more) + "px";
+          el.style.paddingLeft = (q.pad + more) + "px";
           el.style.setProperty("--bm-gutter", (prev + more) + "px");
         }
-        btn.style.left = inset + "px";
+        btn.style.left = q.inset + "px";
       }
+    }
+    // (3) mjerenja, (4) upisi, po razinama
+    unitLevels(second, function (p) { return p.el; }).forEach(function (lvl) {
+      lvl.map(measure2).forEach(apply2);
     });
   }
 
@@ -380,9 +611,12 @@
   }
 
   function jumpTo(paraId, doFlash) {
-    const el = document.getElementById(paraId) || document.querySelector('[data-bm-id="' + CSS.escape(paraId) + '"]');
+    const el = resolveEl(paraId);
     if (!el) return false;
-    el.scrollIntoView({ block: "start", behavior: "smooth" });
+    /* Glatko pomicanje samo za bliske ciljeve; daleki skok ide odmah (inače se na vrlo dugim
+       stranicama glatko pomicanje zaustavi prije cilja). */
+    const far = Math.abs(el.getBoundingClientRect().top) > 3 * window.innerHeight;
+    el.scrollIntoView({ block: "start", behavior: far ? "instant" : "smooth" });
     if (doFlash !== false) flash(el);
     return true;
   }
@@ -461,19 +695,23 @@
   }
 
   /* —— Supabase —— */
+
   function client() {
     try { return window.CitaonicaAuth && window.CitaonicaAuth.client && window.CitaonicaAuth.client(); }
     catch (e) { return null; }
   }
+
   function userId() {
     const u = window.CitaonicaAuth && window.CitaonicaAuth.getUser && window.CitaonicaAuth.getUser();
     return u && u.id;
   }
+
   function missingTable(err) {
     if (!err) return false;
     const m = String(err.message || "") + " " + String(err.code || "") + " " + String(err.details || "");
     return /does not exist|42P01|PGRST205|schema cache|Could not find the table/i.test(m);
   }
+
   function noteCloud(err) {
     if (missingTable(err)) { cloudOff = true; return true; }
     return false;
@@ -498,6 +736,7 @@
       if (res.error) { if (!noteCloud(res.error)) console.warn("bookmarks upsert", res.error); }
     } catch (e) { if (!noteCloud(e)) console.warn("bookmarks upsert", e); }
   }
+
   async function cloudDelete(rec) {
     const c = client(), uid = userId();
     if (cloudOff || !c || !uid || !rec) return;
@@ -509,6 +748,7 @@
       if (res.error && !noteCloud(res.error)) console.warn("bookmarks delete", res.error);
     } catch (e) { if (!noteCloud(e)) console.warn("bookmarks delete", e); }
   }
+
   function markKey(m) { return (m.bookKey || "") + "\t" + (m.url || "").split("#")[0] + "\t" + (m.paraId || ""); }
 
   async function pullAndMerge() {
@@ -544,13 +784,15 @@
 
     renderShelf();
     renderHome();
-    targetParas().forEach(syncFlag);
+    indexMarks();
+    refreshFlags();
   }
 
   function clearLocal() {
     try { localStorage.removeItem(LS_MARKS); } catch (e) {}
     marks = [];
-    targetParas().forEach(syncFlag);
+    indexMarks();
+    refreshFlags();
     renderShelf();
     renderHome();
   }
@@ -574,18 +816,23 @@
 
   function boot() {
     if (!isHome()) {
-      assignIds();
-      placeFlags();
-      capMobileIndents();
-      layoutFlags();
-      bindReveal();
-      if (!layoutFlags.boundResize) {
-        layoutFlags.boundResize = true;
-        let rid = 0;
-        window.addEventListener("resize", function () {
-          clearTimeout(rid);
-          rid = setTimeout(function () { capMobileIndents(); layoutFlags(); }, 120);
-        });
+      if (document.querySelector("main.wrap")) {
+        units = collectUnits();
+        prepareUnits();
+        indexMarks();
+        placeFlags();
+        bindFlagClicks();
+        capMobileIndents();
+        layoutFlags();
+        bindReveal();
+        if (!layoutFlags.boundResize) {
+          layoutFlags.boundResize = true;
+          let rid = 0;
+          window.addEventListener("resize", function () {
+            clearTimeout(rid);
+            rid = setTimeout(function () { capMobileIndents(); layoutFlags(); }, 120);
+          });
+        }
       }
       renderShelf();
       const hash = location.hash.replace(/^#/, "");
@@ -601,6 +848,7 @@
       });
     }
   }
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
 })();
