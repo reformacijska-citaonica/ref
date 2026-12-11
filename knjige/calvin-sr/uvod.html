@@ -55,7 +55,8 @@ aside.license p { margin:0.5rem 0; }
 <style>
 /* Calvin, Temeljni nauk: dodatni stilovi (EPUB Book Translatora na Mastrichtovu predlošku) */
 .tts-pause { font-size:0; color:transparent; line-height:0; letter-spacing:0; }
-span.lead { font-variant:small-caps; letter-spacing:0.03em; }
+/* prvi odjeljak poglavlja: ista uvlaka kao §2 (reader.css postavlja h2.sec + p { text-indent:0 }) */
+h2.sec + p.sec { text-indent:1.15em; }
 p.nocont { text-indent:0; }
 div.verse { margin:1rem auto; max-width:30em; font-style:italic; }
 div.verse p { text-indent:0 !important; text-align:left; margin:0.1rem 0; }
