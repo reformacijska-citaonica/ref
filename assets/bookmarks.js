@@ -442,49 +442,21 @@
     over.forEach(function (el) { el.style.paddingLeft = cap + "px"; });
   }
 
-  /* Place each flag in the first-line indent, just left of the first word.
-     If there is no indent (heading-adjacent p, obj/ans, hanging enote/arg,
-     blockquote), add a small left gutter so the flag does not overlap text. */
-  function firstGlyphLeft(el) {
-    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
-      acceptNode: function (n) {
-        if (n.parentElement && n.parentElement.closest("button.bm-flag")) return NodeFilter.FILTER_REJECT;
-        return /\S/.test(n.textContent) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
-      }
-    });
-    const node = walker.nextNode();
-    if (!node) return null;
-    const range = document.createRange();
-    const s = node.textContent;
-    const i = s.search(/\S/);
-    range.setStart(node, Math.max(0, i));
-    range.setEnd(node, Math.min(s.length, Math.max(0, i) + 1));
-    const r = range.getBoundingClientRect();
-    return (r.width || r.height) ? r.left : null;
-  }
-
-  /* Razine ugniježđenosti (npr. blockquote.motto > p, oba nose zastavicu): uvlaka roditelja
-     mijenja širinu djeteta, pa se dijete mjeri tek nakon upisa roditelja, kao i prije. */
-  function unitLevels(items, elOf) {
-    const levels = [];
-    items.forEach(function (it) {
-      const el = elOf(it);
-      let d = 0;
-      let a = el.parentElement ? el.parentElement.closest(".bm-p") : null;
-      while (a) { d++; a = a.parentElement ? a.parentElement.closest(".bm-p") : null; }
-      (levels[d] || (levels[d] = [])).push(it);
-    });
-    return levels.filter(Boolean);
-  }
-
-  /* Isti račun kao prije, ali u grupama: za svaku razinu ugniježđenosti prvo sva mjerenja,
-     zatim svi upisi (umjesto mjerenja i upisa naizmjence po odlomku). Ukupno nekoliko layouta. */
+  /* Zastavica stoji u lijevom rubu (margini), lijevo od okvira odlomka, pa se tekst
+     nikad ne pomiče: izgled teksta je isti sa zastavicom i bez nje (t306).
+     Ranije je zastavica stajala u uvuci prvog retka, a odlomcima bez uvuce
+     (h2.sec + p, obj/ans, enote, blockquote...) dodavana je lijeva uvlaka (padding-left),
+     zbog čega je cijeli odlomak bio pomaknut udesno.
+     Ako je rub uzak (mobitel), zastavica se pomiče udesno samo toliko da ostane vidljiva
+     unutar .wrap (koji na uskim zaslonima reže vodoravni višak); tekst se ni tada ne miče. */
   function layoutFlags() {
+    const root = document.querySelector("main.wrap");
+    if (!root) return;
     const rootFs = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
     const list = [];
     units.forEach(function (el) { if (btnOf.get(el)) list.push(el); });
 
-    // (0) poništi prethodnu uvlaku (samo upisi, čita se samo inline style)
+    // (0) poništi uvlaku koju je eventualno postavila ranija verzija (samo upisi)
     list.forEach(function (el) {
       const prev = parseFloat(el.style.getPropertyValue("--bm-gutter")) || 0;
       if (prev) {
@@ -494,85 +466,26 @@
         else el.style.paddingLeft = next + "px";
         el.style.removeProperty("--bm-gutter");
       }
+      el.classList.remove("bm-no-indent");
     });
 
-    const second = [];
-    function measure1(el) {
+    // (1) mjerenja
+    const wrapLeft = root.getBoundingClientRect().left + (parseFloat(getComputedStyle(root).borderLeftWidth) || 0);
+    const m = list.map(function (el) {
       const btn = btnOf.get(el);
       const cs = getComputedStyle(el);
       const fs = parseFloat(cs.fontSize) || rootFs;
-      const flagW = btn.getBoundingClientRect().width || 0.9 * rootFs;
-      const inset = Math.max(1.5, 0.06 * fs);
-      const gap = Math.max(1.5, 0.06 * fs);
-      const need = flagW + inset + gap;
-      const box = el.getBoundingClientRect();
-      const tl = firstGlyphLeft(el);
-      const align = (cs.textAlign || "").toLowerCase();
-      const centered = align === "center" || align === "right";
-      const pad = parseFloat(cs.paddingLeft) || 0;
-      return { el: el, btn: btn, fs: fs, flagW: flagW, inset: inset, gap: gap, need: need, box: box, tl: tl, centered: centered, pad: pad };
-    }
-    function apply1(p) {
-      const el = p.el, btn = p.btn;
-      btn.style.left = p.inset + "px";
-      if (p.tl == null) {
-        el.classList.remove("bm-no-indent");
-        return;
-      }
-      const fromLeft = p.tl - p.box.left;
-      if (p.centered && fromLeft > p.need + 2 * p.fs) {
-        el.classList.remove("bm-no-indent");
-        return;
-      }
-      if (fromLeft >= p.need) {
-        el.classList.remove("bm-no-indent");
-        btn.style.left = (fromLeft - p.flagW - p.gap) + "px";
-        return;
-      }
-      el.classList.add("bm-no-indent");
-      const extra = p.need - Math.max(fromLeft, 0);
-      el.style.paddingLeft = (p.pad + extra) + "px";
-      el.style.setProperty("--bm-gutter", extra + "px");
-      btn.style.left = p.inset + "px";
-      second.push(p);
-    }
-    // (1) mjerenja, (2) upisi, po razinama
-    unitLevels(list, function (el) { return el; }).forEach(function (lvl) {
-      lvl.map(measure1).forEach(apply1);
+      return { el: el, btn: btn, fs: fs, flagW: btn.getBoundingClientRect().width || 0.9 * rootFs,
+               box: el.getBoundingClientRect(), border: parseFloat(cs.borderLeftWidth) || 0 };
     });
-    if (!second.length) return;
-
-    /* Second pass: hanging labels move with the extra padding; re-place flags. */
-    function measure2(p) {
-      const el = p.el;
-      const cs = getComputedStyle(el);
-      const fs = parseFloat(cs.fontSize) || rootFs;
-      const flagW = p.btn.getBoundingClientRect().width || 0.9 * rootFs;
-      const inset = Math.max(1.5, 0.06 * fs);
-      const gap = Math.max(1.5, 0.06 * fs);
-      const box = el.getBoundingClientRect();
-      const tl = firstGlyphLeft(el);
-      return { p: p, fs: fs, flagW: flagW, inset: inset, gap: gap, box: box, tl: tl, pad: parseFloat(cs.paddingLeft) || 0 };
-    }
-    function apply2(q) {
-      const el = q.p.el, btn = q.p.btn;
-      if (q.tl == null) return;
-      const fromLeft = q.tl - q.box.left;
-      if (fromLeft > q.flagW + q.gap + q.inset) {
-        btn.style.left = (fromLeft - q.flagW - q.gap) + "px";
-      } else {
-        const more = q.flagW + q.gap + q.inset - Math.max(fromLeft, 0);
-        if (more > 0.25) {
-          const prev = parseFloat(el.style.getPropertyValue("--bm-gutter")) || 0;
-          el.style.paddingLeft = (q.pad + more) + "px";
-          el.style.setProperty("--bm-gutter", (prev + more) + "px");
-        }
-        btn.style.left = q.inset + "px";
-      }
-    }
-    // (3) mjerenja, (4) upisi, po razinama
-    unitLevels(second, function (p) { return p.el; }).forEach(function (lvl) {
-      lvl.map(measure2).forEach(apply2);
+    // (2) upisi
+    m.forEach(function (p) {
+      const gap = Math.max(2, 0.1 * p.fs);
+      // lijevi rub zastavice u koordinatama odlomka (apsolutni položaj kreće od padding-ruba)
+      let left = -p.border - p.flagW - gap;
+      const minLeft = wrapLeft + 1 - (p.box.left + p.border);
+      if (left < minLeft) left = minLeft;
+      p.btn.style.left = left.toFixed(2) + "px";
     });
   }
 
