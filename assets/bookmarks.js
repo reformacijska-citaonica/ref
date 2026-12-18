@@ -544,6 +544,166 @@
     location.href = hrefTo(dest) + "#" + encodeURIComponent(rec.paraId);
   }
 
+  /* t309/t310: popis "Moje oznake" više nije u lijevoj traci nego u desnom panelu
+     (.notes-panel, isti panel kao "Označeno"). U lijevoj traci je umjesto popisa tipka
+     "Knjižne oznake" (SR: "Књижне ознаке"), oblikovana kao "Označeno" i vidljiva samo kad
+     knjiga ima spremljenih oznaka; otvara desni panel. */
+  const LBL_BTN = sr ? "Књижне ознаке" : "Knjižne oznake";
+
+  function notesPanel() {
+    let panel = document.getElementById("notes-panel");
+    if (!panel) {
+      // stranica bez notes.js: isti panel kao u notes.js
+      panel = document.createElement("aside");
+      panel.id = "notes-panel";
+      panel.className = "notes-panel";
+      const head = document.createElement("div");
+      head.className = "notes-panel-head";
+      const h = document.createElement("p");
+      h.className = "notes-panel-title";
+      h.textContent = sr ? "Означено" : "Označeno";
+      const close = document.createElement("button");
+      close.type = "button";
+      close.className = "notes-panel-x";
+      close.setAttribute("aria-label", sr ? "Затвори" : "Zatvori");
+      close.textContent = "×";
+      close.addEventListener("click", function () { document.body.classList.remove("notes-open"); });
+      head.appendChild(h);
+      head.appendChild(close);
+      panel.appendChild(head);
+      document.body.appendChild(panel);
+    }
+    return panel;
+  }
+
+  /* notes.js pri svakom iscrtavanju briše sadržaj panela (innerHTML = ""), auth.js ispisuje
+     lijevu traku iznova: vrati popis i tipku na mjesto kad nestanu. */
+  function keepPlaced(target, fix) {
+    if (!target || typeof MutationObserver === "undefined") return;
+    new MutationObserver(function () { fix(); }).observe(target, { childList: true, subtree: target.id === "account-slot" });
+  }
+
+  function placeBox(box) {
+    // notes.js pri ponovnom iscrtavanju može ostaviti stari čvor; zadrži samo jedan popis
+    const live = document.getElementById("bm-shelf");
+    if (live && live !== box) box = live;
+    document.querySelectorAll(".bm-shelf").forEach(function (b) { if (b !== box) b.remove(); });
+    const panel = notesPanel();
+    const head = panel.querySelector(".notes-panel-head");
+    if (head ? box.previousElementSibling !== head || box.parentElement !== panel : box.parentElement !== panel) {
+      if (head) head.insertAdjacentElement("afterend", box);
+      else panel.insertBefore(box, panel.firstChild);
+    }
+    if (!box.dataset.bmKept) {
+      box.dataset.bmKept = "1";
+      keepPlaced(panel, function () { placeBox(box); });
+    }
+  }
+
+  function leftButton() {
+    let btn = document.getElementById("bm-open");
+    if (!btn) {
+      btn = document.createElement("button");
+      btn.type = "button";
+      btn.id = "bm-open";
+      btn.className = "markup-link bm-open";
+      btn.textContent = LBL_BTN;
+      btn.setAttribute("aria-controls", "notes-panel");
+      btn.hidden = true;
+      btn.addEventListener("click", function () {
+        // isto kao "Označeno": na dodirnom zaslonu zatvori lijevu traku, otvori desni panel
+        if (isTouchFlags()) document.body.classList.remove("shelf-open");
+        notesPanel();
+        document.body.classList.add("notes-open");
+        const box = document.getElementById("bm-shelf");
+        if (box && !box.hidden) { try { box.scrollIntoView({ block: "nearest" }); } catch (e) {} }
+      });
+    }
+    const acc = document.getElementById("account-slot");
+    if (acc) {
+      const tools = document.getElementById("markup-tools");
+      if (tools && acc.contains(tools)) {
+        // prijavljen: odmah iza "Označeno" (zadnje tipke u #markup-tools)
+        if (btn.parentElement !== tools) tools.appendChild(btn);
+      } else {
+        // gost: iza "Prijava", u istom bloku
+        const block = acc.querySelector(".markup-block") || acc;
+        if (btn.parentElement !== block) block.appendChild(btn);
+      }
+      if (!acc.dataset.bmKept) {
+        acc.dataset.bmKept = "1";
+        keepPlaced(acc, function () { leftButton(); });
+      }
+    }
+    decorateLeftIcons();
+    btn.hidden = !marks.some(function (m) { return m.bookKey === currentBookKey(); });
+    return btn;
+  }
+
+  /* t311/t312: ikonice u lijevom sidebaru (OZNAČAVANJE), u boji teksta (currentColor):
+     "Označi" = marker, "Označeno" = oblačić za poruku/komentar, "Knjižne oznake" = ista
+     zastavica kao uz odlomke u knjizi. Ikonica stoji odmah iza natpisa. Stil je inline
+     (reader.css ostaje netaknut). */
+  function iconSvg(kind) {
+    if (kind === "flag") {
+      const f = flagSvg();
+      f.setAttribute("class", "bm-ico");
+      return f;
+    }
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 16 16");
+    svg.setAttribute("width", "16");
+    svg.setAttribute("height", "16");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("focusable", "false");
+    svg.setAttribute("class", "bm-ico");
+    const p = document.createElementNS(ns, "path");
+    if (kind === "marker") {
+      // marker (highlighter): koso tijelo s vrhom dolje lijevo i crta ispod
+      p.setAttribute("d", "M9.6 1.9l4.5 4.5-6.3 6.3-3.1.8-1.4-1.4.8-3.1zM3.3 12.1l1.6 1.6M1.5 14.8h6");
+    } else {
+      // oblačić za poruku/komentar
+      p.setAttribute("d", "M2.2 3.1h11.6v7.3H7.1l-3.3 2.8v-2.8H2.2z");
+    }
+    p.setAttribute("fill", "none");
+    p.setAttribute("stroke", "currentColor");
+    p.setAttribute("stroke-width", "1.35");
+    p.setAttribute("stroke-linejoin", "round");
+    p.setAttribute("stroke-linecap", "round");
+    svg.appendChild(p);
+    return svg;
+  }
+
+  function setIcon(btn, kind) {
+    if (!btn) return;
+    const have = btn.querySelector(":scope > svg.bm-ico");
+    if (have && have.getAttribute("data-ico") === kind && btn.lastElementChild === have) return;
+    if (have) have.remove();
+    const svg = iconSvg(kind);
+    svg.setAttribute("data-ico", kind);
+    svg.style.width = "0.95em";
+    svg.style.height = "0.95em";
+    svg.style.marginLeft = "0.4em";
+    svg.style.verticalAlign = "-0.12em";
+    svg.style.display = "inline-block";
+    svg.style.flex = "none";
+    svg.style.color = "currentColor";
+    btn.appendChild(svg);
+  }
+
+  function decorateLeftIcons() {
+    const tools = document.getElementById("markup-tools");
+    if (tools) {
+      setIcon(document.getElementById("notes-toggle"), "marker");
+      Array.prototype.forEach.call(tools.querySelectorAll("button.markup-link"), function (b) {
+        if (b.id === "bm-open" || b.id === "notes-toggle") return;
+        setIcon(b, "comment");
+      });
+    }
+    setIcon(document.getElementById("bm-open"), "flag");
+  }
+
   function renderShelf() {
     if (isHome()) return;
     const side = document.querySelector(".shelfbar");
@@ -554,13 +714,13 @@
       box.id = "bm-shelf";
       box.className = "bm-shelf";
       box.setAttribute("hidden", "");
-      const acc = document.getElementById("account-slot") || side.querySelector(".account-slot");
-      if (acc) side.insertBefore(box, acc);
-      else side.appendChild(box);
     }
+    placeBox(box);
+    const btn = leftButton();
     const mine = marks.filter(function (m) { return m.bookKey === currentBookKey(); })
       .slice().sort(function (a, b) { return (b.at || 0) - (a.at || 0); });
     box.innerHTML = "";
+    btn.hidden = !mine.length;
     if (!mine.length) { box.hidden = true; return; }
     box.hidden = false;
     const kicker = document.createElement("p");
