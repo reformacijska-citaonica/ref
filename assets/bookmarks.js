@@ -16,7 +16,7 @@
 
   const sr = (document.documentElement.lang || "").indexOf("sr") === 0;
   const t = {
-    marks: sr ? "Моје ознаке" : "Moje oznake",
+    marks: sr ? "Књижне ознаке" : "Knjižne oznake",  // t313: naslov popisa u desnom panelu
     add: sr ? "Додај ознаку" : "Dodaj oznaku",
     remove: sr ? "Уклони ознаку" : "Ukloni oznaku",
     del: sr ? "Уклони" : "Ukloni",
@@ -735,7 +735,25 @@
       a.href = hrefTo(rec.url) + "#" + encodeURIComponent(rec.paraId);
       a.className = "bm-link";
       const chap = rec.chapterTitle ? rec.chapterTitle + " · " : "";
-      a.textContent = chap + rec.label;
+      // t313: mala zastavica (ista kao uz odlomke) lijevo od teksta, u boji teksta;
+      // flex: zastavica u svom stupcu, tekst se prelama uz nju. Stil inline (reader.css netaknut).
+      a.style.display = "flex";
+      a.style.alignItems = "flex-start";
+      a.style.gap = "0.35rem";
+      const fl = flagSvg();
+      fl.setAttribute("class", "bm-li-flag");
+      fl.style.flex = "none";
+      fl.style.width = "0.8rem";
+      fl.style.height = "0.9rem";
+      fl.style.marginTop = "0.12rem";
+      fl.style.color = "currentColor";
+      const tx = document.createElement("span");
+      tx.className = "bm-link-text";
+      tx.style.flex = "1 1 auto";
+      tx.style.minWidth = "0";
+      tx.textContent = chap + rec.label;
+      a.appendChild(fl);
+      a.appendChild(tx);
       a.addEventListener("click", function (ev) {
         ev.preventDefault();
         goTo(rec);
