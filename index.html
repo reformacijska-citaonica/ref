@@ -47,6 +47,7 @@
       <div class="tag-filter-group" data-group="kind" role="group" aria-label="Vrsta">
         <button type="button" class="shelf-item tag-filter-btn" data-value="vjeroispovijedi" aria-pressed="false">Vjeroispovijedi i katekizmi</button>
         <button type="button" class="shelf-item tag-filter-btn" data-value="sustavna" aria-pressed="false">Sustavna teologija</button>
+        <button type="button" class="shelf-item tag-filter-btn" data-value="biblijska" aria-pressed="false">Biblijska teologija</button>
         <button type="button" class="shelf-item tag-filter-btn" data-value="poboznost" aria-pressed="false">Pobožnost</button>
         <button type="button" class="shelf-item tag-filter-btn" data-value="rasprave" aria-pressed="false">Rasprave i apologetika</button>
         <button type="button" class="shelf-item tag-filter-btn" data-value="povijest" aria-pressed="false">Povijest</button>
@@ -292,6 +293,25 @@
         <p class="sub">Theoretico-practica theologia</p>
         <p class="meta">Petrus van Mastricht · 1682–1687</p>
       </a>
+
+      <a class="book-card" data-lang="en" data-trad="reformirani" data-kind="biblijska" href="knjige/vos-teaching-of-jesus/uvod.html">
+        <h2>The Teaching of Jesus Concerning the Kingdom of God and the Church</h2>
+        <p class="meta">Geerhardus Vos · 1903</p>
+      </a>
+      <a class="book-card" data-lang="en" data-trad="reformirani" data-kind="biblijska" href="knjige/vos-self-disclosure/uvod.html">
+        <h2>The Self-Disclosure of Jesus</h2>
+        <p class="sub">The Modern Debate about the Messianic Consciousness</p>
+        <p class="meta">Geerhardus Vos · 1926</p>
+      </a>
+      <a class="book-card" data-lang="en" data-trad="reformirani" data-kind="biblijska" href="knjige/vos-pauline-eschatology/uvod.html">
+        <h2>The Pauline Eschatology</h2>
+        <p class="meta">Geerhardus Vos · 1930</p>
+      </a>
+      <a class="book-card" data-lang="en" data-trad="reformirani" data-kind="biblijska" href="knjige/vos-biblical-theology/uvod.html">
+        <h2>Biblical Theology</h2>
+        <p class="sub">Old and New Testaments</p>
+        <p class="meta">Geerhardus Vos · 1948</p>
+      </a>
 </div>
     <p class="filter-empty" id="filter-empty" hidden>Nema knjiga za odabrane filtre.</p>
   </main>
@@ -374,7 +394,7 @@
   if (m) state.lang = m[1];
   m = h.match(/(?:^#|&)trad=(anglikanci|baptisti|luterani|reformirani)(?:&|$)/);
   if (m) state.trad = m[1];
-  m = h.match(/(?:^#|&)kind=(vjeroispovijedi|sustavna|poboznost|rasprave|povijest)(?:&|$)/);
+  m = h.match(/(?:^#|&)kind=(vjeroispovijedi|sustavna|biblijska|poboznost|rasprave|povijest)(?:&|$)/);
   if (m) state.kind = m[1];
   apply(false);
 })();
