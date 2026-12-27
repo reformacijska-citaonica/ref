@@ -101,6 +101,60 @@ p.speaker { text-indent:0; font-style:italic; font-weight:600; margin:1.1rem 0 0
 p.ded.addr { font-variant:small-caps; font-style:normal; letter-spacing:0.04em; font-size:1.05em; }
 p.verse { text-indent:0; }
 h3.notesgroup { text-align:center; font-size:0.95em; margin:1.8rem 0 0.6rem; color:var(--muted,#666); }
+
+/* Chemnitz 27. 12. 2026.: strukturna hijerarhija naslova (samo ove stranice) */
+h1.chap { font-size: 1.8rem; }
+h1.chap .lab, h2.caput .lab { color: #7a1f1f; }
+h2.caput, p.caputlvl { font-size: 1.6rem; font-weight: 700; line-height: 1.25; }
+p.caputlvl { text-align: center; text-indent: 0; border-top: 1px solid var(--rule, #ddd); padding-top: 1.6rem; margin: 2.4rem 0 0.7rem; }
+h2.sec.major, p.majorlvl { font-size: 1.34rem; font-weight: 700; }
+p.majorlvl, p.chlvl { text-align: center; text-indent: 0; border-top: 1px solid var(--rule, #ddd); padding-top: 1.6rem; margin: 2.4rem 0 0.85rem; line-height: 1.35; }
+p.chlvl { font-size: 1.12rem; font-weight: 700; }
+h2.sec.major .mlab, p.majorlvl .mlab { display: block; font-size: 0.62em; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #7a1f1f; margin: 0 0 0.3rem; }
+h2.sec .lab { color: #7a1f1f; }
+p.subhead { text-align: center; text-indent: 0; font-style: italic; font-weight: 600; margin: 1.6rem 0 0.6rem; }
+p.subttl { text-align: center; text-indent: 0; font-style: italic; margin: -0.2rem 1.5rem 1.2rem; }
+p.sechead + p.subttl { margin-top: -0.2rem; }
+h3.sub.lvl3 { font-style: normal; font-weight: 700; font-size: 1.12rem; margin: 2rem 0 0.8rem; }
+@media (max-width: 600px) {
+  h1.chap { font-size: 1.5rem; }
+  h2.caput, p.caputlvl { font-size: 1.38rem; }
+  h2.sec.major, p.majorlvl { font-size: 1.22rem; }
+}
+
+/* Chemnitz 27. 12. 2026.: usklađivanje izgleda s PDF izdanjem (samo ove stranice) */
+/* razina 1: naslov u kapitelima, obične težine; oznaka razmaknuti crveni kapiteli */
+h1.chap .ttl, h2.caput .ttl, p.caputlvl { font-weight: 400; font-variant: small-caps; letter-spacing: 0.035em; }
+h1.chap .lab, h2.caput .lab { font-weight: 400; letter-spacing: 0.2em; color: #6a1b1b; }
+/* razina 2: kapiteli, obične težine; oznaka (Drugi nauk itd.) crveni razmaknuti kapiteli */
+h2.sec.major, p.majorlvl, h2.sec.major .ttl, p.majorlvl .ttl { font-weight: 400; font-variant: small-caps; letter-spacing: 0.04em; }
+h2.sec.major .mlab, p.majorlvl .mlab { font-weight: 400; letter-spacing: 0.2em; color: #6a1b1b; }
+/* razina 3: poglavlja i ostali naslovi te razine u kurzivu; oznaka poglavlja crveni razmaknuti kapiteli */
+h2.sec:not(.major) .ttl, p.chlvl { font-weight: 400; font-style: italic; }
+h2.sec .lab { font-weight: 400; letter-spacing: 0.2em; color: #6a1b1b; }
+/* razina 4: crveni kapiteli, bez kurziva */
+h3.sub:not(.lvl3), p.subhead { font-style: normal; font-weight: 400; font-variant: small-caps; letter-spacing: 0.07em; color: #6a1b1b; }
+h3.sub.lvl3 { font-weight: 400; font-style: italic; }
+h3.sub .gr, p.subhead .gr, h2.caput .gr, h2.sec .gr, p.sechead .gr { font-variant: normal; letter-spacing: 0; }
+/* odjeljci: centrirano; s1 kapiteli, s2 kurziv; broj crven, uspravno */
+p.sechead { text-align: center; text-align-last: center; text-indent: 0; font-weight: 400; line-height: 1.35; margin: 1.7rem 0 0.6rem; hyphens: manual; -webkit-hyphens: manual; }
+p.sechead.s1 { font-variant: small-caps; letter-spacing: 0.035em; font-size: 1.06em; }
+p.sechead.s2 { font-style: italic; }
+p.sechead .snum { font-weight: 400; font-style: normal; font-variant: normal; letter-spacing: 0.03em; color: #6a1b1b; }
+p.lvl2 { text-align: center; text-align-last: center; text-indent: 0; font-weight: 400; margin: 1.25rem 0 0.45rem; }
+/* stihovi: lijevo, uvučeno, uspravno; kurziv samo gdje ga izvor ima (<em>) */
+p.verse { text-align: left; font-style: normal; margin-left: 2em; text-indent: 0; }
+/* posvete: centrirani kapiteli */
+p.ded { font-style: normal; font-variant: small-caps; letter-spacing: 0.04em; }
+/* sheme: razina d1 crveni kapiteli */
+p.sch.d1 { font-variant: small-caps; letter-spacing: 0.03em; color: #6a1b1b; }
+/* potpisi: kurziv, desno */
+p.sig { font-variant: normal; letter-spacing: 0; font-style: italic; }
+@media (max-width: 600px) {
+  p.verse { margin-left: 1.1em; }
+  p.sechead { margin-top: 1.4rem; }
+  h1.chap .lab, h2.caput .lab, h2.sec .lab, h2.sec.major .mlab, p.majorlvl .mlab { letter-spacing: 0.14em; }
+}
 </style>
 
 </head>
