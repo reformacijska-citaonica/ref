@@ -29,12 +29,13 @@
 .titleblock .t-main { font-size:1.85em; font-weight:500; margin:0.3rem 0; }
 .titleblock .t-sub { font-style:italic; color:var(--muted,#555); margin:0.35rem 0 0.8rem; }
 .titleblock .t-orig { font-size:0.92em; margin:0.4rem 0 1.2rem; }
-.titleblock .t-seal { margin:1.1rem 0; }
+.titleblock .t-seal { margin:1.8rem 0; }
 .titleblock .t-seal img { width:118px; height:auto; }
 .titleblock .t-tr { margin:1.1rem 0 0.4rem; }
 aside.license { margin:1.6rem auto; max-width:42em; padding:1rem 1.2rem; border:1px solid var(--rule,#ddd); border-radius:6px; background:rgba(0,0,0,0.025); font-size:0.9em; line-height:1.5; }
 aside.license p { margin:0.5rem 0; }
-.epigraph { text-align:center; margin:1.8rem auto 0.6rem; }
+.epigraph { text-align:center; margin:1.8rem auto; }
+.titleblock + .license { margin-top:2.2rem; }
 .epigraph .ep-verse { font-style:italic; margin:0; }
 /* Globalno p postavlja text-align:justify i text-indent:1.15em, pa .epigraph nije centrirao ime i stih. */
 .epigraph p,
@@ -122,12 +123,12 @@ span.he { unicode-bidi:isolate; }
   <h1 class="t-main">Pet dekada propovijedi</h1>
   <p class="t-sub">O najvažnijim poglavljima kršćanske vjere</p>
   <p class="t-orig">Sermonum Decades quinque · Zürich, 1557.</p>
-  <p class="t-seal"><img src="vdma-bullinger.png" alt="VDMA"/></p>
-  <p class="t-tr">Priredio<br/>Boris Dželajlija</p>
-</div>
-<div class="epigraph">
-    <p class="ep-verse">„Ovo je Sin moj, Ljubljeni! U njemu mi sva milina! Slušajte ga!“<br/>(Mt 17,5)</p>
+  <div class="epigraph">
+    <p class="ep-verse" id="bm-iutqz9">„Ovo je Sin moj, Ljubljeni! U njemu mi sva milina! Slušajte ga!“<br/>(Mt 17,5)</p>
   </div>
+  <p class="t-seal"><img src="vdma-bullinger.png" alt="VDMA"/></p>
+  <p class="t-tr" id="bm-wo6noi">Priredio<br/>Boris Dželajlija</p>
+</div>
 <aside class="license" id="biljeska">
 <p>© 2026 Boris Dželajlija (izdanje). Sva prava pridržana.</p>
 <p>Ova digitalna verzija dostupna je besplatno pod licencom Creative Commons Imenovanje – Nekomercijalno – Bez prerada 4.0 Međunarodna (CC BY-NC-ND 4.0), <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.hr">https://creativecommons.org/licenses/by-nc-nd/4.0/deed.hr</a></p>
